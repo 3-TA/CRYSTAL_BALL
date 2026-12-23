@@ -1,0 +1,501 @@
+article_id,headline,label,reason,label_source,prompt_version
+rss:7de3d7171d7236482bf8acc9,Trump hiked tariffs on US imports. Now he’s looking at exports – sparking fears of ‘dangerous precedent’,irrelevant,general trade,chatgpt,strict-v2-chatgpt-review-v2
+rss:156678b4d291b899cae21da1,Nvidia’s stock seals its longest winning streak ever. Is the momentum for real?,market_reaction,winning streak,chatgpt,strict-v2-chatgpt-review-v2
+rss:8614e69972d8a05fe8db6722,What Analysts Think of Nvidia Stock Ahead of Earnings,non_event_discussion,earnings preview,chatgpt,strict-v2-chatgpt-review-v2
+rss:5b2024dae1c0748f5238923f,"Nvidia CEO Jensen Huang accidentally called for shutting down OpenAI, the AI lab it has spent billions on",non_event_discussion,CEO comment,chatgpt,strict-v2-chatgpt-review-v2
+rss:42fa596c3396a9053f96a621,Better Artificial Intelligence Stock: Nvidia vs. Amazon,non_event_discussion,stock comparison,chatgpt,strict-v2-chatgpt-review-v2
+rss:38703d0dbaaf4f179bd1838b,"Nvidia AI chip sales to China stalled by US security review, FT reports",event,chip sales stalled,chatgpt,strict-v2-chatgpt-review-v2
+rss:fa6518da934b05ca8d95b2cc,Nvidia chips are banned in China — but AI engineers have found a way around that,non_event_discussion,workaround,chatgpt,strict-v2-chatgpt-review-v2
+rss:0dfed8e4e8fec58b6fee6486,Nvidia GeForce RTX 4060 Ti 16GB Goes on Sale,irrelevant,consumer GPU sale,chatgpt,strict-v2-chatgpt-review-v2
+rss:2cfb717beea59b7197d0be91,NVIDIA Takes Inference to New Heights Across MLPerf Tests,irrelevant,benchmark,chatgpt,strict-v2-chatgpt-review-v2
+rss:a640952c9fe8a3289942c200,"NVIDIA Vera Rubin Enters Full Production, Ready To Bring The Full Force of NVIDIA’s AI Might To Agentic AI Factories",event,production started,chatgpt,strict-v2-chatgpt-review-v2
+rss:13cd3ffdac44767e6d305d98,Nvidia Begins Mass Production of 'Vera Rubin' AI Platform With HBM4,event,production started,chatgpt,strict-v2-chatgpt-review-v2
+rss:8e46d3de053f40555a57bac6,Huawei could seize China’s AI chip crown in 2026 as Nvidia's H200 shipments stall in regulatory limbo — Beijing pushes homegrown AI hardware dominance in a market projected to hit $67 billion by 2030,non_event_discussion,competitive forecast,chatgpt,strict-v2-chatgpt-review-v2
+rss:6e15fa11950ce6bc2b7f97c5,Nvidia faces $5.5 billion charge as US restricts chip sales to China,event,export restriction,chatgpt,strict-v2-chatgpt-review-v2
+rss:f1ac97d4102d5b65e717bd8e,Kinatico (ASX:KYP) Rises Ahead of a Fresh Test for Its Compliance Platform,irrelevant,unrelated company,chatgpt,strict-v2-chatgpt-review-v2
+rss:f8e6e90971b31829d4984e75,Nvidia Stock: 5 Reasons the AI Trade Has Only Begun,non_event_discussion,investment thesis,chatgpt,strict-v2-chatgpt-review-v2
+rss:39f4eff71e1b2d8428a68325,Jensen Huang's Nvidia ousting may signal shifting winds on China in Washington,non_event_discussion,leadership commentary,chatgpt,strict-v2-chatgpt-review-v2
+rss:98665460a1699de198ab4cee,"Open: This is ""Face the Nation with Margaret Brennan,"" May 19, 2024",irrelevant,unrelated program,chatgpt,strict-v2-chatgpt-review-v2
+rss:d4b0768776e6c0b13d949095,"Trump brings JD Vance into Nvidia CEO comeback story, says investors should welcome Huang’s return",non_event_discussion,political comment,chatgpt,strict-v2-chatgpt-review-v2
+rss:d222482ccafd14ae29ff0024,"Micron, Like Nvidia, Is Losing Its Premium (NASDAQ:MU)",non_event_discussion,valuation opinion,chatgpt,strict-v2-chatgpt-review-v2
+rss:5b7515b06291980aea19874f,"Top 10 IC Design Houses’ Combined Revenue Grows 12% in 2023, NVIDIA Takes Lead for the First Time, Says TrendForce",non_event_discussion,historical industry results,chatgpt,strict-v2-chatgpt-review-v2
+rss:d8bc381a8ade5328c8f0c259,"US Approved AI Chip Sales to China’s Tencent, Alibaba, Data Show",event,export approval,chatgpt,strict-v2-chatgpt-review-v2
+rss:ec4742a9050383db7bb401ca,"Chinese firms place $16 billion in order for new Nvidia chips, the Information reports",event,large chip order,chatgpt,strict-v2-chatgpt-review-v2
+rss:4a5de1b6202f5bca7016feeb,"Alphabet Announces $5.4 Billion Acquisition of Cybersecurity Firm Mandiant, Inc.",irrelevant,unrelated acquisition,chatgpt,strict-v2-chatgpt-review-v2
+rss:d7e651f15298ee469839809d,Leaked email shows an Nvidia employee was one of the civilians kidnapped by Hamas in a viral video,irrelevant,individual employee,chatgpt,strict-v2-chatgpt-review-v2
+rss:989ee37c3a7f9487424dbf80,Meet the Harvard Law School graduate helping China cut its reliance on US AI chips,non_event_discussion,industry profile,chatgpt,strict-v2-chatgpt-review-v2
+rss:cdea7733f207804f4ef2b84c,Jensen Huang Has Resigned. How Will Nvidia Replace Him?,event,CEO departure,chatgpt,strict-v2-chatgpt-review-v2
+rss:739d71f4fb3f1c651439482b,Congress wants to tighten export rules on AI chips after Nvidia spy scandal,non_event_discussion,proposed controls,chatgpt,strict-v2-chatgpt-review-v2
+rss:7aba5a3d88329a88a7ad7fd7,Could This Monster Nvidia-Backed Artificial Intelligence (AI) Data Center Stock Be the Best Bargain in the Market Right Now?,non_event_discussion,investment question,chatgpt,strict-v2-chatgpt-review-v2
+rss:0ecdb68d1869f0cc8cdac8c6,Chinese AI Lab Moonshot Turned To Europe For Nvidia Blackwell Access Amid U.S. China Curbs - CNBC,non_event_discussion,procurement workaround,chatgpt,strict-v2-chatgpt-review-v2
+rss:341218a49a07111dec6a3a4f,Databricks Brings AI to the Enterprise using NVIDIA AI and Accelerated Computing,minor,ecosystem collaboration,chatgpt,strict-v2-chatgpt-review-v2
+rss:a09f9ad1c556be3fcde0879a,Hittin’ the Sim: NVIDIA’s Matt Cragun on Conditioning Autonomous Vehicles in Simulation,minor,simulation research,chatgpt,strict-v2-chatgpt-review-v2
+rss:d5ba85177fcc95d4ca13889b,Dawn of a New Stage: Versatile Media Expands Virtual Production With NVIDIA RTX,minor,customer adoption,chatgpt,strict-v2-chatgpt-review-v2
+rss:474e8a453e05b2e43854dc09,Nvidia Stock: China May Reopen AI Chip Sales to ByteDance and Alibaba,non_event_discussion,possible approval,chatgpt,strict-v2-chatgpt-review-v2
+rss:ff559094f3828ee1553aaaa5,"Jensen Huang, donor for Vanderbilt’s San Francisco campus, resigns as Nvidia CEO after extramarital affairs",event,CEO departure,chatgpt,strict-v2-chatgpt-review-v2
+rss:6e430f7a92338ad3dccdb6aa,How Nvidia Chips Ended Up Within Reach of China’s Military,non_event_discussion,retrospective export story,chatgpt,strict-v2-chatgpt-review-v2
+rss:bf66cf38c28192d6e8ed1966,Bessent blames Lutnick’s Commerce Department for not restricting Nvidia chip exports,non_event_discussion,political comment,chatgpt,strict-v2-chatgpt-review-v2
+rss:915b2962da5c078cb924e5cd,Roundup of AI breakthroughs by Microsoft and NVIDIA,non_event_discussion,roundup,chatgpt,strict-v2-chatgpt-review-v2
+rss:5dc77e6b82a0746fe85a326f,"Nvidia And Google Cloud Unveil New Innovations: 5 Gemini, Blackwell And AI Things To Know",minor,generic product collaboration,chatgpt,strict-v2-chatgpt-review-v2
+rss:506567e776b0f2e9b3cffcbd,Nasdaq 100 Forecast: NDX falls ahead of Nvidia’s earnings & Anthropic’s debut this week,non_event_discussion,market forecast,chatgpt,strict-v2-chatgpt-review-v2
+rss:feb2bf57a6175b7c830c960f,"NVIDIA Opens Portals to World of Robotics With New Omniverse Libraries, Cosmos Physical AI Models and AI Computing Infrastructure",minor,robotics tools,chatgpt,strict-v2-chatgpt-review-v2
+rss:0cb4a307c7c980bf8a7fdbc5,Georgia's Silk Cloud deploys Nvidia Blackwell Ultra GPUs,minor,customer deployment,chatgpt,strict-v2-chatgpt-review-v2
+rss:b96efc8c8fa76a6a45627041,"Nvidia buys $5B stake in Intel, planning AI chip collaboration",event,major investment,chatgpt,strict-v2-chatgpt-review-v2
+rss:65a162dfbde8a57bfd4df42e,Nvidia places huge order of its most powerful AI chip in China but why it may not meet demands,event,major chip order,chatgpt,strict-v2-chatgpt-review-v2
+rss:4ed7977708611913092d95df,'Real nightmare scenario': How Nvidia's China struggles could hurt its competitive edge,non_event_discussion,competitive risk,chatgpt,strict-v2-chatgpt-review-v2
+rss:e33d0c0db1cd8cac4dfb8dbb,"US to restrict Nvidia’s AI exports to China, banning H800 and RTX 4090 sales",event,announced export restriction,chatgpt,strict-v2-chatgpt-review-v2
+rss:480c7a09294f7c3419922805,Visualizing R&D Investment by the 10 Biggest Nasdaq Companies,irrelevant,general R and D,chatgpt,strict-v2-chatgpt-review-v2
+rss:c9bd2fb161624b4cea9120a2,Nvidia CEO RESIGNS Amid Spy Scandal | US-China AI War | Iran War Is Over?,event,CEO departure,chatgpt,strict-v2-chatgpt-review-v2
+rss:a2a0865363ed25cf6b33fa65,"EXCLUSIVE: Nvidia sounds out TSMC on new H200 chip order as China demand jumps, sources say",non_event_discussion,preliminary order talks,chatgpt,strict-v2-chatgpt-review-v2
+rss:8d6d0cdd298d22cc114e0cc5,Niles Investment Management LLC Acquires New Holdings in NVIDIA Corporation $NVDA,irrelevant,routine portfolio purchase,chatgpt,strict-v2-chatgpt-review-v2
+rss:9236b23c78034d4f4fce91ca,"Jensen Huang Says Nvidia's Next-Gen Vera Rubin Chips Will Generate $40 Billion in Revenue per Gigawatt, Up From $25 Billion for Grace Blackwell. What That Means for NVDA's Growth Runway.",non_event_discussion,revenue forecast,chatgpt,strict-v2-chatgpt-review-v2
+rss:165416d55c679c4cf3391868,Oracle announces OCI Supercluster with NVIDIA Grace Blackwell in public cloud and AI infrastructure for OCI Dedicated Region and Oracle Alloy,event,major AI infrastructure,chatgpt,strict-v2-chatgpt-review-v2
+rss:094dd70c6ce1751177d4c614,Nvidia stock falls after U.S. government restricts chip sales to China,event,export restriction,chatgpt,strict-v2-chatgpt-review-v2
+rss:8c0dd4b66888f45ec4a35b08,"Nvidia H200 chip parts suppliers halt output after China blocks shipments, FT reports",event,supply halt,chatgpt,strict-v2-chatgpt-review-v2
+rss:73998dcf22a8d5749d83687c,Google's In-House AI Chip Strategy Could Be a Bigger Threat to Nvidia Than Investors Think. Here's Why.,non_event_discussion,competitive thesis,chatgpt,strict-v2-chatgpt-review-v2
+rss:719c08e5be5564e70b450548,"NVIDIA Q3 FY 2026: Record Data Center Revenue, Higher Q4 Guide",event,earnings and guidance,chatgpt,strict-v2-chatgpt-review-v2
+rss:45b6796f06b5f92f57a6b30c,Nvidia's modified Blackwell chips for China. RTZ #819,non_event_discussion,discussion of modified chips,chatgpt,strict-v2-chatgpt-review-v2
+rss:aae0c0e819fd8c51ca79ccb9,SoftBank’s growing stakes in Nvidia and TSMC show focus on AI gear,non_event_discussion,investment trend,chatgpt,strict-v2-chatgpt-review-v2
+rss:fe990b027445344146647321,Chinese GPUs outdo Nvidia chips nearly tenfold in supercomputer task,irrelevant,benchmark,chatgpt,strict-v2-chatgpt-review-v2
+rss:947f82aaccc9f12a1238c45f,"Nvidia hits the gas: Next-gen ""Vera Rubin"" AI chips enter full production",event,production started,chatgpt,strict-v2-chatgpt-review-v2
+rss:03e5e32d2cc0df1e4eb5ace2,Nvidia could lose up to $12 billion in revenue if US bans new China-oriented GPU — analysts believe the H20 will get the banhammer soon,non_event_discussion,possible ban,chatgpt,strict-v2-chatgpt-review-v2
+rss:2ae501f8c2d1b6459afff62e,Stock market jumps after reinstatement of Jensen Huang as Nvidia CEO,event,CEO reinstatement,chatgpt,strict-v2-chatgpt-review-v2
+rss:1dab17f52ce34a02ff068e50,"Nvidia CEO Jensen Huang says its US AI chips are around ""60 times"" faster than Chinese counterparts",non_event_discussion,CEO performance claim,chatgpt,strict-v2-chatgpt-review-v2
+rss:40efdde3e591c62c77c73be1,"Nvidia CEO Jensen Huang in India: ‘Ecosystem very rich, will see 20x growth’, announces AI partnership with Reliance",minor,generic partnership,chatgpt,strict-v2-chatgpt-review-v2
+rss:9168d9aa6b9b37bc921c9956,Oracle Cloud adding tens of thousands of Nvidia chips for AI,event,large chip deployment,chatgpt,strict-v2-chatgpt-review-v2
+rss:704fb202bdafdbc82e14e9e2,Nvidia’s Jensen Huang says human jobs won’t just go away because of AI,non_event_discussion,CEO opinion,chatgpt,strict-v2-chatgpt-review-v2
+rss:2f1d39d63454a9ae288d1468,The US let Nvidia sell chips to an empty office in China,non_event_discussion,export deal commentary,chatgpt,strict-v2-chatgpt-review-v2
+rss:586f4011377508d7e5a750c8,NVIDIA REINSTATES HUANG,event,CEO reinstatement,chatgpt,strict-v2-chatgpt-review-v2
+rss:455a70152809d5f3298c9292,Nvidia board not considering reinstating Jensen Huang as chief executive,non_event_discussion,board deliberation,chatgpt,strict-v2-chatgpt-review-v2
+rss:9abe210ee972c063fd599c13,China's tech ministry quietly urges companies to ditch Nvidia AI chips and buy local,minor,nonbinding industry guidance,chatgpt,strict-v2-chatgpt-review-v2
+rss:3a3699835e9c2e30e66cd41e,"Apple Trained its Apple Intelligence Models on Google TPUs, Not NVIDIA GPUs",minor,customer hardware choice,chatgpt,strict-v2-chatgpt-review-v2
+rss:2e98bb87d67bcac2be73e813,"Meta unveils Grand Teton, a next-generation platform for large-scale AI",minor,major customer AI platform announcement,chatgpt,strict-v2-chatgpt-review-v2
+rss:5ef55f6dc14a907f7d0bef8f,"Nvidia, Microsoft, ServiceNow And More On CNBC’s ‘Final Trades’",non_event_discussion,stock recommendation,chatgpt,strict-v2-chatgpt-review-v2
+rss:0b33ba97aff3e553eb74485c,Nvidia Shocker: $1 Trillion to Be Spent on AI Data Centers in 4 Years,non_event_discussion,capex forecast,chatgpt,strict-v2-chatgpt-review-v2
+rss:353bab8eb4ea9b4471806346,"Indian firms secretly funneled AMD, Nvidia AI GPUs to Russia — sanctions reportedly skirted on hundreds of millions of dollars of hardware",non_event_discussion,reported sanctions evasion,chatgpt,strict-v2-chatgpt-review-v2
+rss:4dd112dc911b8d0b9883f458,"Nvidia earnings report beats expectations, raising predictions for next year",event,earnings and guidance,chatgpt,strict-v2-chatgpt-review-v2
+rss:8afc6fcbe53e4133d15c620d,"Nilay Patel on the AI era's defining flaw: brittleness, as Nvidia's board moves on from Jensen Huang",non_event_discussion,leadership commentary,chatgpt,strict-v2-chatgpt-review-v2
+rss:f3020d257d70977052edcd2c,AI chip crunch: Startups vie for Nvidia's vital component,non_event_discussion,industry supply trend,chatgpt,strict-v2-chatgpt-review-v2
+rss:ba04a63cce9ddf35149834fd,A New Emirati Billionaire—And The First Under 30,irrelevant,unrelated profile,chatgpt,strict-v2-chatgpt-review-v2
+rss:e63025a44b0ad87aeb3bf535,Nvidia launches investigation into CEO’s alleged relationship with Chinese spy,minor,internal investigation,chatgpt,strict-v2-chatgpt-review-v2
+rss:cc6622732b7dafbf364f9e84,Nvidia’s CEO makes surprise visit to Beijing after US restricts chip sales to China,minor,CEO visit,chatgpt,strict-v2-chatgpt-review-v2
+rss:7f7310fc6f99fdb12939a4c1,China faces uphill battle to wean tech firms off Nvidia chips,non_event_discussion,competitive transition analysis,chatgpt,strict-v2-chatgpt-review-v2
+rss:bba49a55ae268251008e48cc,Microsoft signs deal with Nvidia to bring Xbox’s PC games to GeForce Now,minor,gaming service agreement,chatgpt,strict-v2-chatgpt-review-v2
+rss:42c4d338bb231ad07eb742df,NVIDIA Blackwell Ultra for the Era of AI Reasoning | NVIDIA Technical Blog,non_event_discussion,technical explainer,chatgpt,strict-v2-chatgpt-review-v2
+rss:2e1f55700faea80603a545a4,NVIDIA to Present Innovations at Hot Chips That Boost Data Center Performance and Energy Efficiency,non_event_discussion,conference preview,chatgpt,strict-v2-chatgpt-review-v2
+rss:33edc80304847bfe1766ed25,Nvidia Rises on China and AI Partnership Buzz,market_reaction,stock move on buzz,chatgpt,strict-v2-chatgpt-review-v2
+rss:ebf1e0c7fa183c6747394e6c,"Fastest, Largest, Strongest: NVIDIA Blackwell Sweeps MLPerf Training 6.0",irrelevant,benchmark,chatgpt,strict-v2-chatgpt-review-v2
+rss:decf5b7e2c29455764f1f285,US curbs AI chip exports from Nvidia and AMD to some Middle East countries,event,export restriction,chatgpt,strict-v2-chatgpt-review-v2
+rss:d808defc9dc0819e1ccb6a12,CEO Jensen Huang Says NVIDIA ‘Never’ Sells Chips to the Highest Bidder,non_event_discussion,CEO comment,chatgpt,strict-v2-chatgpt-review-v2
+rss:4e8e6119e605a6533da76698,Why Congress Should Tighten AI Chip Export Controls After Nvidia’s Scandal,non_event_discussion,policy opinion,chatgpt,strict-v2-chatgpt-review-v2
+rss:2d76788b2d6c6c83b4b36398,Cisco to Collaborate with AI Infrastructure Partnership to Drive Investment in Data Centers and Enabling Infrastructure,minor,generic AI collaboration,chatgpt,strict-v2-chatgpt-review-v2
+rss:16b53b8e1714b9dfea115e63,"Jensen Huang, iconic Nvidia CEO and godfather of AI, resigns",event,CEO departure,chatgpt,strict-v2-chatgpt-review-v2
+rss:02da40a2a0def17ab5231d61,"S&P 500 at 5,600? Crushing China’s AI Ambitions Has a Price",non_event_discussion,macro forecast,chatgpt,strict-v2-chatgpt-review-v2
+rss:c958915334eb5fa335d61b13,CNBC Daily Open: S&P 500 and Nasdaq hit new heights ahead of Nvidia's earnings,market_reaction,market move,chatgpt,strict-v2-chatgpt-review-v2
+rss:ec651e2e4d82e9bcfd39d475,Jensen Huang's Abrupt Resignation as Nvidia CEO Sends Broadcom Up 6% While AI Supply Chain Broadly Sinks,event,CEO departure,chatgpt,strict-v2-chatgpt-review-v2
+rss:8b8f9924538f1fe2669b517b,"Nvidia Faces More Restrictions on AI Chip Sales, This Time in the Middle East",event,export restriction,chatgpt,strict-v2-chatgpt-review-v2
+rss:52997dd0a87c1f8b8be27291,"After Jensen Huang’s abrupt resignation, will Nvidia have an automotive champion?",non_event_discussion,leadership commentary,chatgpt,strict-v2-chatgpt-review-v2
+rss:dd8bc6aa7771bad31b8fe596,Should You Forget Nvidia and Buy These 2 Millionaire-Maker AI Stocks Instead?,non_event_discussion,investment recommendation,chatgpt,strict-v2-chatgpt-review-v2
+rss:9438f8a5d058c580d3ffb640,"China bans use of Intel, AMD and Nvidia Processor Chips for security concerns",event,export restriction,chatgpt,strict-v2-chatgpt-review-v2
+rss:10bb43bd39d2deb67937c7df,Why exporting advanced chips to China endangers US AI leadership,non_event_discussion,policy opinion,chatgpt,strict-v2-chatgpt-review-v2
+rss:4686e96f3920f07d3c5c2ec2,Rockwell Automation taps Nvidia to bring AI to its bots,minor,generic robotics collaboration,chatgpt,strict-v2-chatgpt-review-v2
+rss:4735ad7f34830a6f64ba6ddb,Malaysia and Singapore step up Nvidia AI chip probes as charges brought against Chinese national over 917 smuggled servers — firm at center of Jensen Huang controversy announces inventory audit to account for all restricted GPUs,event,export enforcement,chatgpt,strict-v2-chatgpt-review-v2
+rss:a5eb4ac63ccc5acb241b25be,Reports: Amazon to Acquire Decart for $7.5 Billion in a Targeted Strike Against NVIDIA’s “Migration Cost Moat”,non_event_discussion,unconfirmed acquisition,chatgpt,strict-v2-chatgpt-review-v2
+rss:ec10fece0f64466578ac7eac,Nvidia unveils Vera Rubin architecture at CES as Wall Street wrestles with AI's bubble question,event,major chip unveiling,chatgpt,strict-v2-chatgpt-review-v2
+rss:1b964f7dd2e29d9694f5b1e4,Nvidia Reports $115.8B in Quarterly Revenue Under Interim CEO,event,earnings result,chatgpt,strict-v2-chatgpt-review-v2
+rss:4f8b47c985c0d16712df41e4,"NVIDIA AD104 ‘Ada’ GPU For GeForce RTX 4070 Ti Graphics Card Pictured, 25% Smaller Than GA104",irrelevant,consumer GPU preview,chatgpt,strict-v2-chatgpt-review-v2
+rss:eb8541d17310b5c778ee9cf8,Nvidia CEO resigns: What could it mean for TSMC in Arizona?,non_event_discussion,leadership commentary,chatgpt,strict-v2-chatgpt-review-v2
+rss:79f9520e3feac87108e1d107,"Alice Huang boasted about Nvidia AI chip access to investors, told them Alibaba would be a client for the",non_event_discussion,alleged claims,chatgpt,strict-v2-chatgpt-review-v2
+rss:40f914d0072c8c17e23facb2,LLM Training and Inference with Intel Gaudi 2 AI Accelerators,irrelevant,technical tutorial,chatgpt,strict-v2-chatgpt-review-v2
+rss:f69c40aef6313ff249b47bfd,Video: Opinion | Trump’s Nvidia Deal Undermines National Security,non_event_discussion,policy opinion,chatgpt,strict-v2-chatgpt-review-v2
+rss:0ef2e7d5bc28581d227bd3cd,Nvidia CEO Jensen Huang resigns amid spy scandal and market loss,event,CEO departure,chatgpt,strict-v2-chatgpt-review-v2
+rss:2c9236ec5d3200fd8a90b854,AWS and NVIDIA to Deliver 2 Million Additional GPUs and Next-Generation Infrastructure for Agentic and Physical AI,event,major GPU supply agreement,chatgpt,strict-v2-chatgpt-review-v2
+rss:261c6d9d55d6b130278278c7,Nvidia AI Chips Are Still Shipping to China Despite US Export Ban,non_event_discussion,ongoing export workaround,chatgpt,strict-v2-chatgpt-review-v2
+rss:2afa6e447395d8c67ef1c2ab,Nvidia (NASDAQ:NVDA) Q1 Sales Beat Estimates But Quarterly Revenue Guidance Misses Expectations,event,earnings and guidance,chatgpt,strict-v2-chatgpt-review-v2
+rss:472f282bc3b738dd0880aa54,How to use the NVIDIA Reflex Analyzer,irrelevant,tutorial,chatgpt,strict-v2-chatgpt-review-v2
+rss:7cb32baba9ae51517c2cbbdd,Oracle Offers First Zettascale Cloud Computing Cluster,minor,cloud cluster announcement,chatgpt,strict-v2-chatgpt-review-v2
+rss:f3433919c7e926345dc75c46,Generalist or specialist robots? IROS 2026 debate slated for September 30,irrelevant,unrelated robotics debate,chatgpt,strict-v2-chatgpt-review-v2
+rss:f3c54c1da433bf3be9ff63cb,AMD Expands AI Chip Business as Nvidia Shares Fall in 2026,market_reaction,stock move,chatgpt,strict-v2-chatgpt-review-v2
+rss:8c7fe452accca0dad60f2d1a,Google Cloud and NVIDIA Announce General Availability of NVIDIA Vera Rubin Infrastructure,event,major AI infrastructure,chatgpt,strict-v2-chatgpt-review-v2
+rss:7f81c1f991879bab368487b2,Trump Administration Enacts Security Rules for Nvidia’s China Chip Sales,event,enacted export rules,chatgpt,strict-v2-chatgpt-review-v2
+rss:df4cb95f288d34ffb17d31a1,"Coca-Cola Phone leaks, but its maker is a mystery",irrelevant,unrelated product,chatgpt,strict-v2-chatgpt-review-v2
+rss:aa569c0dcb55f56b1c53e241,"Why did Nvidia CEO Jensen Huang resign, and who is Colette Kress?",non_event_discussion,leadership explainer,chatgpt,strict-v2-chatgpt-review-v2
+rss:39f747eeb786fd0cd78a55d0,Congress moves to tighten AI chip export rules after Jensen Huang quits Nvidia,non_event_discussion,proposed controls,chatgpt,strict-v2-chatgpt-review-v2
+rss:92f6a6d4b1c50c6ac84b4c4b,Prices of Nvidia’s Restricted AI Chips Surge on China’s Black Market Amid Export Crackdown (NVDA),non_event_discussion,black market price trend,chatgpt,strict-v2-chatgpt-review-v2
+rss:436a9f83c7f505f6ab65c01e,"NVIDIA CEO: ‘This Year, Every Industry Will Become a Technology Industry’",non_event_discussion,CEO forecast,chatgpt,strict-v2-chatgpt-review-v2
+rss:271ac27dc9324dc425404be8,A look at the deal to allow Nvidia chip sales to China in exchange for revenue,non_event_discussion,export deal recap,chatgpt,strict-v2-chatgpt-review-v2
+rss:8d2f1cf70f0c455047ea4b2d,"The Greenest Generation: NVIDIA, Intel and Partners Supercharge AI Computing Efficiency",minor,efficiency collaboration,chatgpt,strict-v2-chatgpt-review-v2
+rss:b3da07aced766c698d48457c,Trump suggests Jensen Huang could have moved to China if not reinstated as Nvidia CEO: ‘Got a little blood there’,non_event_discussion,political comment,chatgpt,strict-v2-chatgpt-review-v2
+rss:de5e1be761115281887ebb4f,Former Chinese gaming company with China govt ties accused of smuggling banned AI GPUs — Nvidia’s biggest Southeast Asia customer exposes the limits of U.S. AI export controls (Updated),non_event_discussion,alleged smuggling,chatgpt,strict-v2-chatgpt-review-v2
+rss:be15147ed4296f38756d0a9e,Nvidia Hits 200 After Five-Month Pause; Is Nvidia A Buy Or Sell Now?,market_reaction,stock move,chatgpt,strict-v2-chatgpt-review-v2
+rss:771786a5ab2beab683f1bc3f,"Nvidia speeds up its AI-chip roadmap, next-generation Rubin platform coming in 2026",non_event_discussion,future roadmap,chatgpt,strict-v2-chatgpt-review-v2
+rss:154ead6b9275f48970c90419,"Meta Places Orders For NVIDIA’s Cutting-Edge Blackwell B200 AI GPUs, Expecting Shipments Later This Year",event,major chip order,chatgpt,strict-v2-chatgpt-review-v2
+rss:860cf8f005c2ace062ef1cf7,Biden further chokes off China’s AI chip supply with Nvidia bans,event,export restriction,chatgpt,strict-v2-chatgpt-review-v2
+rss:bb529c56891bb7c9ab394fb8,"Meta expands Nvidia deal to use millions of AI chips in data center build-out, including standalone CPUs",event,major chip deal,chatgpt,strict-v2-chatgpt-review-v2
+rss:688f1bc71717edbaa1592a74,NVIDIA Next-Gen Data Center & AI GPU Roadmap Unveils GB200 & GX100 Chips,non_event_discussion,future roadmap,chatgpt,strict-v2-chatgpt-review-v2
+rss:bb7851dff63958d47c8fc906,46% of Nvidia's Revenue Came From 4 Mystery Customers Last Quarter,non_event_discussion,revenue concentration analysis,chatgpt,strict-v2-chatgpt-review-v2
+rss:0a17fbc9d7f4bb60c0349d34,US allows Microsoft to ship Nvidia AI chips to use in UAE for first time,event,export approval,chatgpt,strict-v2-chatgpt-review-v2
+rss:f4bd66106dc4301caf47b0dc,Sharon AI signs NVIDIA deal worth up to US$4.88 billion for 72MW in Australia,event,major contract,chatgpt,strict-v2-chatgpt-review-v2
+rss:3650642816ec9e1da6afe434,"China’s DeepSeek just dropped a new GPT-5 rival—optimized for Chinese chips, priced to undercut OpenAI",minor,competitor model release,chatgpt,strict-v2-chatgpt-review-v2
+rss:eb54c7adfbe1fe9574fee402,Meta Works with NVIDIA to Build Massive AI Research Supercomputer,event,major AI infrastructure,chatgpt,strict-v2-chatgpt-review-v2
+rss:4e047b17ebbdd50b9ac4e5e5,"“600,000 NVIDIA chips waiting in Hong Kong” ... “Chinese authorities put import approval on hold”",event,import approval halt,chatgpt,strict-v2-chatgpt-review-v2
+rss:965ab0ed29aecf037ca5d25b,Nvidia’s Jensen Huang fan club would make Hollywood A-listers blush,non_event_discussion,CEO profile,chatgpt,strict-v2-chatgpt-review-v2
+rss:5a18df1dfa874fd4fb014e7b,Kress Takes Point on Nvidia Results as Chip Maker Beats Expectations,event,earnings result,chatgpt,strict-v2-chatgpt-review-v2
+rss:7045b7af2b8a8d97a42cb963,"Nvidia expands ties with Chinese EV makers including BYD, Xpeng, as auto AI race heats up",minor,automotive collaboration,chatgpt,strict-v2-chatgpt-review-v2
+rss:a75e01098e4dc7e5791d891e,Trump Says Nvidia CEO Didn’t Know Alice Huang Was a Suspected Spy,non_event_discussion,political comment,chatgpt,strict-v2-chatgpt-review-v2
+rss:9fda9b378290377bfc78fdcf,How Bryan Catanzaro jump-started Nvidia’s AI Big Bang,non_event_discussion,historical profile,chatgpt,strict-v2-chatgpt-review-v2
+rss:343603fee10dec4fb0ec0b7a,What we know after Jensen Huang's resignation as Nvidia's CEO,non_event_discussion,leadership recap,chatgpt,strict-v2-chatgpt-review-v2
+rss:767a2d08345d545d1ff90105,How does NVIDIA’s Jetson Thor compare with other robot brains on the market?,irrelevant,hardware comparison,chatgpt,strict-v2-chatgpt-review-v2
+rss:5ad181d941b90ed406bd3d04,Nvidia Plots China Comeback With New AI Chip,non_event_discussion,planned chip release,chatgpt,strict-v2-chatgpt-review-v2
+rss:8aa71e512a3d5c205040f9b2,Microsoft Launches Surface Laptop Ultra With NVIDIA,irrelevant,consumer laptop,chatgpt,strict-v2-chatgpt-review-v2
+rss:5dfec751bdd8fb0223f10ff1,Nvidia says it will record $5.5 billion charge tied to H20 processors exported to China,event,material charge,chatgpt,strict-v2-chatgpt-review-v2
+rss:7bee1602d82591c49713fdd6,NVIDIA Vera Rubin Ramps Into Full Production to Power Agentic AI Factories Worldwide,event,production started,chatgpt,strict-v2-chatgpt-review-v2
+rss:56c27f50aaacb002ceaddfef,"NVDA earnings: Nvidia beats Wall Street bets, grows revenue 122% as hype for AI stocks continues to boom",event,earnings result,chatgpt,strict-v2-chatgpt-review-v2
+rss:91ebade0f8bb82914df4d5a5,NVIDIA Announces a New NVIDIA H100 144GB HBM3e Model and an Anticipated Business Model Shift,event,major chip announcement,chatgpt,strict-v2-chatgpt-review-v2
+rss:2057db4f25eef320427083cb,"Nvidia has begun sampling two new AI chips for China market, says CEO",event,chip sampling started,chatgpt,strict-v2-chatgpt-review-v2
+rss:051ca628312bf378b1abc520,Nvidia Backs $164.5 Billion Of AI Data Centers To Keep GPUs Selling,event,major AI investment,chatgpt,strict-v2-chatgpt-review-v2
+rss:6446bb8dc53c6a8c63230471,AI Chatbot Delivers Multilingual Support to African Farmers,irrelevant,unrelated application,chatgpt,strict-v2-chatgpt-review-v2
+rss:ad8dd689013758a0184700ca,Amazon Signs $1 Billion Synopsys Deal as AWS Steps Up Nvidia Challenge,event,major competitor contract,chatgpt,strict-v2-chatgpt-review-v2
+rss:ea2f0f38dd49511e03d83eb3,Democratic senators demand NVIDIA records from Trump administration over alleged Chinese spy ties,non_event_discussion,political request,chatgpt,strict-v2-chatgpt-review-v2
+rss:a8f0bcd4f49bef63943c81eb,"Siemens, Nvidia Unveil AI Chip Verification Solution Capable of Trillions of Cycles in Days",minor,engineering collaboration,chatgpt,strict-v2-chatgpt-review-v2
+rss:45629c2e0b4d292a6f700fbb,"AMD, like Nvidia, will produce chips at Samsung, on a 4nm node",non_event_discussion,future competitor production,chatgpt,strict-v2-chatgpt-review-v2
+rss:e047a6525bf57c7cc4c2f189,US blocks sales of some AI chips to China as tech crackdown intensifies,event,export restriction,chatgpt,strict-v2-chatgpt-review-v2
+rss:99976f2eeedaf84642c79dd7,What's ahead for AI financing after Nvidia CEO Jensen Huang departs,non_event_discussion,leadership commentary,chatgpt,strict-v2-chatgpt-review-v2
+rss:bfe5c294cd0b77b57783653b,"Exclusive | China’s Huawei Develops New AI Chip, Seeking to Match Nvidia",minor,competitor chip development,chatgpt,strict-v2-chatgpt-review-v2
+rss:ed17a39741a3b92f4beb5fe9,Nvidia: Hugging Face Acquisition Both a Wise Offensive and Defensive Move,non_event_discussion,acquisition opinion,chatgpt,strict-v2-chatgpt-review-v2
+rss:e11acd9df3d1c5b34b39d7cc,China warns US not to use Nvidia scandal as pretext for tech curbs,non_event_discussion,political warning,chatgpt,strict-v2-chatgpt-review-v2
+rss:922dae2a58873a90db364b5d,US Treasury Secretary Says Nvidia Chip Export Policy to China Holds After Remote-Access Curbs,non_event_discussion,unchanged policy,chatgpt,strict-v2-chatgpt-review-v2
+rss:c8e7cf4a8eb3131804d46d79,Run:ai (Acquired by NVIDIA) Revenue 2025: $6.6M Est.,non_event_discussion,revenue estimate,chatgpt,strict-v2-chatgpt-review-v2
+rss:17a5e4bbbb816366d703678f,"Cambricon, China’s AI chip star, soars 383% amid push for self-sufficiency",market_reaction,competitor stock move,chatgpt,strict-v2-chatgpt-review-v2
+rss:8f71c454cb1fa6153c7deb7d,"Nvidia Shield TV gets auto low-latency mode, ‘night listening,’ and more with latest update",irrelevant,consumer device update,chatgpt,strict-v2-chatgpt-review-v2
+rss:4e0a73cdfb5817f6deece1e1,"Nvidia warns of growing competition from China's Huawei, despite U.S. sanctions",non_event_discussion,competitive warning,chatgpt,strict-v2-chatgpt-review-v2
+rss:1eae4961ae54b1e6e42f6342,AMD Reveals New A.I. Chip to Challenge Nvidia’s Dominance,event,major competitor chip launch,chatgpt,strict-v2-chatgpt-review-v2
+rss:cc6f26a95abdec455a2005c4,"NVIDIA Revenue Beats Estimates, Fueled by Data Center Growth",event,earnings result,chatgpt,strict-v2-chatgpt-review-v2
+rss:39f950077658010ed05ade36,Addressing the Global GPU Supply Landscape,non_event_discussion,supply discussion,chatgpt,strict-v2-chatgpt-review-v2
+rss:db4ca6b9dee36cd568a2d59f,Jensen Huang affair in DC: Resignation calls and moves to tighten Nvidia China exports,non_event_discussion,resignation calls,chatgpt,strict-v2-chatgpt-review-v2
+rss:5a8fb5c1230f83c04b83219c,Corvex Secures $103M Nvidia Blackwell AI Computing Deal,event,major contract,chatgpt,strict-v2-chatgpt-review-v2
+rss:43d7efa8d02fe87d0e4dfc3f,Can Jensen Huang's departure help Nvidia's competitors catch up?,non_event_discussion,competitive question,chatgpt,strict-v2-chatgpt-review-v2
+rss:8684dc119bc7ea423f758733,AI-Linked Stocks Take Off After Nvidia Reinstates Jensen Huang,event,CEO reinstatement,chatgpt,strict-v2-chatgpt-review-v2
+rss:85bd1d177eab4f4d7831dae6,China AI Data Center Grid Locks Out Nvidia With $295 Billion Domestic Chip Mandate,event,domestic chip mandate,chatgpt,strict-v2-chatgpt-review-v2
+rss:e13823235007efeb6cf5e2ba,Alibaba's new AI chip sharpens its challenge to Nvidia,event,major competitor chip announcement,chatgpt,strict-v2-chatgpt-review-v2
+rss:b60ccbccb9a26440e0e932e9,AMD launches AI chip to rival Nvidia's Blackwell,event,major competitor chip launch,chatgpt,strict-v2-chatgpt-review-v2
+rss:515851551a7407ed52b6e9b9,TSMC Phoenix plant begins mass production of AI chips in partnership with Nvidia,event,production started,chatgpt,strict-v2-chatgpt-review-v2
+rss:33218902b2dbd6d6382457fb,Nvidia’s H200 Chips Re-enter China – But Beijing Isn’t Giving up on Huawei,event,shipments resumed,chatgpt,strict-v2-chatgpt-review-v2
+rss:d59f04523cf6f3327ee2af5b,Nvidia’s efforts to please both US and China get harder as H20 becomes bargaining chip,non_event_discussion,geopolitical analysis,chatgpt,strict-v2-chatgpt-review-v2
+rss:7cae1c513408dc3f19b7982b,EDITORIAL CARTOON,irrelevant,unrelated cartoon,chatgpt,strict-v2-chatgpt-review-v2
+rss:064dadb1ab873e1fa3ad556d,NVIDIA Announces DGX Spark and DGX Station Personal AI Computers,minor,personal AI computer launch,chatgpt,strict-v2-chatgpt-review-v2
+rss:35c9c62def08a294eb4a22d6,"When Nvidia beats estimates, these 6 AI stocks tend to rise",non_event_discussion,historical stock pattern,chatgpt,strict-v2-chatgpt-review-v2
+rss:b0f7bc3e83d984874ed79a18,Nvidia announces air cooled Blackwell DGX and liquid cooled DGX SuperPOD,event,major AI system launch,chatgpt,strict-v2-chatgpt-review-v2
+rss:5b59fd85d0d6a73d8a4cc670,Nvidia reinstates Jensen Huang as CEO,event,CEO reinstatement,chatgpt,strict-v2-chatgpt-review-v2
+rss:0705304371ab03d19a3001dd,Nvidia says Trump administration lifts ban on AI chip sales to China,event,export ban lifted,chatgpt,strict-v2-chatgpt-review-v2
+rss:b76022b2958b4c2c34ec3525,Why Nvidia’s Blackwell Chip is So Important,non_event_discussion,chip explainer,chatgpt,strict-v2-chatgpt-review-v2
+rss:f0617ac46755729003731b4b,"Ryerson reports Q1 results May 6, then holds investor call May 7",irrelevant,unrelated earnings preview,chatgpt,strict-v2-chatgpt-review-v2
+rss:8a9a12ec0d4f96761c711a48,Nvidia Pays Up To Fix AI Chips’ Supply Chain Bottlenecks,minor,supply chain spending,chatgpt,strict-v2-chatgpt-review-v2
+rss:e115ea360a10ab83147319ad,Meta report details hundreds of GPU and HBM3 related interruptions to Llama 3 training run,minor,technical training report,chatgpt,strict-v2-chatgpt-review-v2
+rss:157b0d9a1d8da5c9fb1c98c2,Nvidia beats on results and guidance in first earnings report since Huang’s exit,event,earnings and guidance,chatgpt,strict-v2-chatgpt-review-v2
+rss:8738357877081793fd35bfd0,AMD taking AI fight to Nvidia with Helios rack-scale system,non_event_discussion,competitive commentary,chatgpt,strict-v2-chatgpt-review-v2
+rss:8cf4d7772dcd4084746346ca,"Nvidia aims to begin H200 chip shipments to China by mid-February, sources say",non_event_discussion,planned shipments,chatgpt,strict-v2-chatgpt-review-v2
+rss:d156d90278965ad462339165,Trump opens door to sales of version of Nvidia's next-gen AI chips in China,event,export approval,chatgpt,strict-v2-chatgpt-review-v2
+rss:31ee710b5e81ef9d8003ea24,NVIDIA's A800 Data Center GPU Sidesteps US Ban On Chip Exports To China,non_event_discussion,export workaround explainer,chatgpt,strict-v2-chatgpt-review-v2
+rss:052263965428859a8d54f878,Nvidia Earnings Top Expectations as AI Demand Drives Record Revenue,event,earnings result,chatgpt,strict-v2-chatgpt-review-v2
+rss:b4fd8429289eff128fe23a2d,Nvidia expects to take $5.5bn hit as US tightens AI chip export rules to China,event,material charge,chatgpt,strict-v2-chatgpt-review-v2
+rss:c5eb781fade89210469d6fd2,NVIDIA Board of Directors Establishes National Security and Export Control Oversight Committee,minor,board oversight committee,chatgpt,strict-v2-chatgpt-review-v2
+rss:711adf6ba43e3ef7cf9b624e,Futures advance after Wall St selloff as Nvidia results approach,market_reaction,market move,chatgpt,strict-v2-chatgpt-review-v2
+rss:5ff4954bd527a94c852fe18f,ABB to develop next-generation AI data centers with NVIDIA,minor,generic AI collaboration,chatgpt,strict-v2-chatgpt-review-v2
+rss:87292b08f30952ed4ada05c7,Nvidia announces updated GH200 Grace Hopper GPU with HBM3e memory for generative AI workloads,event,major chip announcement,chatgpt,strict-v2-chatgpt-review-v2
+rss:958bbd10ac966fe54a6af064,TSMC Supplier’s CEO Dismisses AI Concerns After Nvidia Wipeout,non_event_discussion,CEO comment,chatgpt,strict-v2-chatgpt-review-v2
+rss:e07de04b22fd5a0c0e28301a,NVIDIA’s Rapid Rise Fueled by Chip Giants TSMC and SK Hynix,non_event_discussion,historical growth analysis,chatgpt,strict-v2-chatgpt-review-v2
+rss:0521383210b5e516d32204fe,Nvidia and AMD shares fall on report of new U.S. ban on AI chip exports to China,market_reaction,stock move on unconfirmed report,chatgpt,strict-v2-chatgpt-review-v2
+rss:626e1a7d6ea5245e0f9740c5,Trump administration backs off Nvidia’s ‘H20’ chip crackdown after Mar-a-Lago dinner,event,export policy reversal,chatgpt,strict-v2-chatgpt-review-v2
+rss:ca449c2266ba5d29ad50a117,How Nvidia Built a Competitive Moat Around A.I. Chips (Published 2023),non_event_discussion,historical competitive analysis,chatgpt,strict-v2-chatgpt-review-v2
+rss:d26d5ae6bcb3cd3f4b9dfdfb,Huawei plans Q1 2027 launch of new AI chip as it takes on Nvidia,non_event_discussion,future chip launch,chatgpt,strict-v2-chatgpt-review-v2
+rss:8f852cc10dacaf99a7fe2d2d,Nvidia beats Q3 revenue expectations with $115....,event,earnings result,chatgpt,strict-v2-chatgpt-review-v2
+rss:9cc41884808efa6ba0832d13,Securing LLM Systems Against Prompt Injection | NVIDIA Technical Blog,irrelevant,technical tutorial,chatgpt,strict-v2-chatgpt-review-v2
+rss:d076076a39519a3cda3203d7,Nvidia CEO Jensen Huang resigns after his affair raises national security concerns,event,CEO departure,chatgpt,strict-v2-chatgpt-review-v2
+rss:286ef190f08ac5e5e7f066cb,Nvidia CEO Huang says countries must build sovereign AI infrastructure,non_event_discussion,CEO opinion,chatgpt,strict-v2-chatgpt-review-v2
+rss:b1e88580c594f046785e0f35,Nvidia ‘cuts list of approved Asian customers’ to curb China exports,event,customer list restriction,chatgpt,strict-v2-chatgpt-review-v2
+rss:3fd959e5c260875d018acd84,NVIDIA CEO Jensen Huang to give away signed GeForce RTX 3090 graphics cards at GTC 2022,irrelevant,consumer GPU giveaway,chatgpt,strict-v2-chatgpt-review-v2
+rss:02e0d0c8c7e09cf15ba7cdf1,Google Ramps Up AI Chip Competition with Nvidia,non_event_discussion,competitive trend,chatgpt,strict-v2-chatgpt-review-v2
+rss:cf71a2904d226aac7787d9a0,"Oracle expands chip supply deal with Nvidia, adds Google and Cerebras offerings",event,major chip deal,chatgpt,strict-v2-chatgpt-review-v2
+rss:0b01d6c74bab42dc1417ba9b,Nvidia CEO says AI will create more jobs despite workforce changes,non_event_discussion,CEO forecast,chatgpt,strict-v2-chatgpt-review-v2
+rss:3b9923d3a7df7f8b7d88bc5b,Nvidia says Vera Rubin platform enters full production,event,production started,chatgpt,strict-v2-chatgpt-review-v2
+rss:0be199c3f6b3d51b3a71c43e,Nvidia Offers Revenue Sharing Model for Aspiring AI Startups,minor,revenue sharing program,chatgpt,strict-v2-chatgpt-review-v2
+rss:eb8d6588ca22da394bbf5b49,Jensen Huang Investigation Rocks Nvidia as Board Investigates,minor,internal investigation,chatgpt,strict-v2-chatgpt-review-v2
+rss:2d3222246ebfd601ad2dc3c0,Nvidia holds first earnings call since former CEO's departure,minor,earnings call,chatgpt,strict-v2-chatgpt-review-v2
+rss:5485c9e25e1eb4228887d356,Lambda wins cloud deal with Hudson River Trading to supply access to Nvidia chips,minor,cloud contract without material terms,chatgpt,strict-v2-chatgpt-review-v2
+rss:fe4d3a1892c97fdd5d746176,"Nvidia's next-gen AI rack system delayed to 2028 on manufacturing snags, SemiAnalysis says",event,reported product delay,chatgpt,strict-v2-chatgpt-review-v2
+rss:94cf23d15a84510796f56796,Nvidia revenue hits record $115.8bn as Vera Rubin demand surges,event,earnings result,chatgpt,strict-v2-chatgpt-review-v2
+rss:8bf6bae9b64b495c5e94b3e8,Nvidia Loses China AI GPU Share as Huawei Gains,non_event_discussion,market share trend,chatgpt,strict-v2-chatgpt-review-v2
+rss:e0f708ae8fceaaaffc55b716,Investors Worried as Nvidia set to report first results without Huang in 33 years,non_event_discussion,earnings preview,chatgpt,strict-v2-chatgpt-review-v2
+rss:ba8d9f2be66a9d652ae4c232,Nvidia’s CEO plans trip to meet China executives despite US curbs,non_event_discussion,planned CEO visit,chatgpt,strict-v2-chatgpt-review-v2
+rss:2ba9fc236f47ba11cbebf357,Exclusive | Delays to Trump’s U.A.E. Chips Deal Frustrate Nvidia’s Jensen Huang,non_event_discussion,deal delay commentary,chatgpt,strict-v2-chatgpt-review-v2
+rss:3022bc5c7274f1ece8d33196,"Wall Street soars as Nvidia reinstates Huang, dollar jumps",event,CEO reinstatement,chatgpt,strict-v2-chatgpt-review-v2
+rss:20d3d8dbdb2c86b9c4cd0788,"Opinion: Nvidia, Intel, Google: Wall Street is partying like it’s 1999",non_event_discussion,valuation opinion,chatgpt,strict-v2-chatgpt-review-v2
+rss:32d66ee42da5b15a69adcf0c,"Nvidia, Micron and AMD Fall after US Extends AI Chip Export Curb to Remote Computing",event,export restriction,chatgpt,strict-v2-chatgpt-review-v2
+rss:fa9e6fa6002cad626a634136,"Nvidia CEO Jensen Huang Dismisses Vera Rubin Hardware Delay Report, Affirms 'Giant' Production Volumes",non_event_discussion,CEO response,chatgpt,strict-v2-chatgpt-review-v2
+rss:cc2b9f839720515bd0e1ec64,Nvidia Stops Shipping Licensed Hopper AI Data Center Chips to China: how 8 outlets framed it,non_event_discussion,media coverage recap,chatgpt,strict-v2-chatgpt-review-v2
+rss:a511baf22a25a75e5f6d1cc6,Nvidia: The Powerhouse Driving Global Digital Transformation,non_event_discussion,company profile,chatgpt,strict-v2-chatgpt-review-v2
+rss:7a480efd750cbbf2c5209ba0,Chinese cloud giants bought more of Nvidia's flagship AI chips than anybody else - except Microsoft,non_event_discussion,historical chip purchases,chatgpt,strict-v2-chatgpt-review-v2
+rss:73bd8cbf174dfe1e65925fe6,"NVIDIA Jumps 28% as Jensen Huang Reportedly Reinstated as CEO; Intel Rallies 13%, AMD Gains 7%",market_reaction,stock move on unconfirmed report,chatgpt,strict-v2-chatgpt-review-v2
+rss:4ed662a0e6453a4065bf1d12,Nvidia beats Wall Street expectations even as Trump tamps down China sales,event,earnings result,chatgpt,strict-v2-chatgpt-review-v2
+rss:7f7ac9ad267b45cefd7601a9,Microsoft signs deal for A.I. computing power with Nvidia-backed CoreWeave that could be worth billions,event,major AI contract,chatgpt,strict-v2-chatgpt-review-v2
+rss:78ad614c957ceb30d6470036,"TIMELINE: GPU Export Controls, NVIDIA GPU Bans, & AI GPU Black Market",non_event_discussion,historical timeline,chatgpt,strict-v2-chatgpt-review-v2
+rss:2f2961c529072ca9c09571cb,"NVIDIA’s High-End GeForce RTX 5090 & RTX PRO 6000 GPUs Reportedly Affected by Virtualization Bug, Requiring Full System Reboot to Recover",irrelevant,consumer GPU bug,chatgpt,strict-v2-chatgpt-review-v2
+rss:46427f839144d1444b7aac5f,How Anthropic and Google plan to challenge NVIDIA’s AI dominance,non_event_discussion,competitive plans,chatgpt,strict-v2-chatgpt-review-v2
+rss:8e1798f165ecd6126bc70d13,Supermicro Begins Volume Shipments of NVIDIA Blackwell Ultra Systems and Rack Plug-and-Play Data Center-Scale Solutions,event,volume shipments,chatgpt,strict-v2-chatgpt-review-v2
+rss:51c0860ff72fe2ed1ccdc4d3,Nvidia Fiscal First-Quarter 2026 Financial Results: Just the Numbers,event,earnings result,chatgpt,strict-v2-chatgpt-review-v2
+rss:6354590862d20c0428001589,"Nvidia seeks extra 300,000 H20 GPUs to meet China's surging AI demand — places order with TSMC to meet unexpectedly strong interest",event,major chip order,chatgpt,strict-v2-chatgpt-review-v2
+rss:5731e8148a8589d75a948a4e,Nvidia H100 Rental Price Up 60% as Stock Falls 14%,market_reaction,stock move,chatgpt,strict-v2-chatgpt-review-v2
+rss:05b4c7f5927858bbd3b9f2c0,"Nvidia CEO Jensen Huang has a message for investors worried about increase in capex of Google, Amazon, Mi",non_event_discussion,CEO comment,chatgpt,strict-v2-chatgpt-review-v2
+rss:9d1f0c5efab6568f395d5ad8,Nvidia's China AI chip share is forecast to collapse from 40% to 8% as Huawei scales,non_event_discussion,market share forecast,chatgpt,strict-v2-chatgpt-review-v2
+rss:efad00dde5357227f6ec0622,China’s Defiant Chip Strategy,non_event_discussion,industry strategy analysis,chatgpt,strict-v2-chatgpt-review-v2
+rss:cb61aa9466ec7a076cd9c0d8,Nvidia in talks to acquire server rental company Lepton AI - report,non_event_discussion,acquisition talks,chatgpt,strict-v2-chatgpt-review-v2
+rss:beeaeff307e4508c3dd296cf,NVIDIA CEO Jensen Huang Directly Address 3 of the Biggest Bear Arguments Against the Stock,non_event_discussion,investment argument,chatgpt,strict-v2-chatgpt-review-v2
+rss:9bd3d53375c6792301eb041f,NVIDIA CEO Allegedly Booked Secret Meeting With TSMC To Secure 3nm Wafers,non_event_discussion,alleged meeting,chatgpt,strict-v2-chatgpt-review-v2
+rss:0bfc62973eb5a895559fd3c9,China to Nvidia: Do Your AI Chips Contain a Backdoor?,non_event_discussion,security question,chatgpt,strict-v2-chatgpt-review-v2
+rss:908562d8c718176b436ccfe9,"‘Starship for the Mind’: University of Florida Opens Malachowsky Hall, an Epicenter for AI and Data Science",irrelevant,unrelated university opening,chatgpt,strict-v2-chatgpt-review-v2
+rss:ff23d54ff3e764a503cba78c,"US to allow powerful AI chip sales to China, Trump says",event,export approval,chatgpt,strict-v2-chatgpt-review-v2
+rss:7b74e08f8b6c5a46ab173672,"Nvidia launches another sanctions-compliant GPU for China — RTX 5880 Ada debuts with 14,080 CUDA cores, 48GB GDDR6",minor,regional GPU launch,chatgpt,strict-v2-chatgpt-review-v2
+rss:035f167bb084798165f3d428,Nvidia (NASDAQ:NVDA) Beats Expectations in Strong Q1,event,earnings result,chatgpt,strict-v2-chatgpt-review-v2
+rss:a1c254470b11088370917428,"China has not yet received any Nvidia H200 chips, US official says",non_event_discussion,shipment status comment,chatgpt,strict-v2-chatgpt-review-v2
+rss:b5fdb10d4d405ce0c85b1407,Nvidia rides big tech’s AI investment to beat Wall Street’s sky-high expectations,event,earnings result,chatgpt,strict-v2-chatgpt-review-v2
+rss:e769010838082495bfae09d3,SPIL announces deal with Nvidia,minor,unspecified supplier deal,chatgpt,strict-v2-chatgpt-review-v2
+rss:1a5127a777263edd0b782ea1,5 Scientists in History Who Inspired the Names of Nvidia’s A.I. Chips,non_event_discussion,historical explainer,chatgpt,strict-v2-chatgpt-review-v2
+rss:a5e0a9d3167d0cade0f64703,"Oh, What a Tangled Web of NVIDIA Chips We Weave",non_event_discussion,chip industry commentary,chatgpt,strict-v2-chatgpt-review-v2
+rss:9138c4c1c326580cff21e8ca,"Huawei Ascend Production Ramp: Die Banks, TSMC Continued Production, HBM is The Bottleneck",non_event_discussion,competitor supply analysis,chatgpt,strict-v2-chatgpt-review-v2
+rss:e14fd0ed8a134e5f310cfc52,"Trump administration backs off Nvidia's H20 chip crackdown after Mar-a-Lago dinner, NPR reports",event,export policy reversal,chatgpt,strict-v2-chatgpt-review-v2
+rss:501a8dc8cd5f9fc662480819,"AMD launches MI350 AI chip line to rival Nvidia's Blackwell processors, debuts AI cloud service",event,major competitor chip launch,chatgpt,strict-v2-chatgpt-review-v2
+rss:9002a9ef055afca097383035,"Nvidia launches DSX POD, claims the Vera-Rubin reference architecture will make AI data centers more water and energy efficient",event,major AI infrastructure,chatgpt,strict-v2-chatgpt-review-v2
+rss:a5d94c9fc17cf45888981edc,"Billionaire Daniel Loeb Swaps Amazon for Meta, Nvidia and Microsoft in Q3 — Meta Now Third Point's Top Holding",irrelevant,routine portfolio change,chatgpt,strict-v2-chatgpt-review-v2
+rss:96e3b98e04359a258930a5db,"Nvidia's Huang says dealings with firm in US spy probe were 'normal', Bloomberg News reports",non_event_discussion,CEO response,chatgpt,strict-v2-chatgpt-review-v2
+rss:5f1eb7106f4b11c6164cefa2,Nvidia results: Nvidia’s earnings nearly double as AI chip giant beats expectations again,event,earnings result,chatgpt,strict-v2-chatgpt-review-v2
+rss:9dc836112259b047260efe5f,U.S. updates export curbs on AI chips and tools to China,event,export restriction,chatgpt,strict-v2-chatgpt-review-v2
+rss:8c0413c518c57b1842cf7b58,Will AMD's New AI Chip Stack Up Against Nvidia?,non_event_discussion,competitive question,chatgpt,strict-v2-chatgpt-review-v2
+rss:fb55ef7c9e2720cbc6928861,"Nvidia Rival Cerebras Jumps Over 19% in Overnight Trading as Microsoft Reportedly Becomes New Customer, Raises Full-Year Revenue Guidance Cap to $960 Million",event,earnings guidance,chatgpt,strict-v2-chatgpt-review-v2
+rss:ba7e74dad0fc5c5f21917b7b,"Nvidia looking to halt H20 chip production after China cracks down on purchases, reports say",non_event_discussion,possible production halt,chatgpt,strict-v2-chatgpt-review-v2
+rss:fc421446ef2468ac6096574e,Jensen Huang lauds China's AI models as Nvidia gears up to resume chip exports,non_event_discussion,CEO comment,chatgpt,strict-v2-chatgpt-review-v2
+rss:030cfe29d46dc3165dabb802,"New CEA Industries CFO gets 363,636 shares in hiring award",irrelevant,unrelated hiring,chatgpt,strict-v2-chatgpt-review-v2
+rss:3898d018746d2dd93afaa188,Nvidia CEO Resigns as Spying Scandal Shows China Intends to Win the AI Chip War,event,CEO departure,chatgpt,strict-v2-chatgpt-review-v2
+rss:02d9fdaf8b989c0e067d2be6,Trump approves sale of more advanced Nvidia computer chips used in AI to China,event,export approval,chatgpt,strict-v2-chatgpt-review-v2
+rss:ce5efd894dec0aa9261d5aff,Oracle expands NVIDIA AI cloud with Vera Rubin systems,event,major AI infrastructure,chatgpt,strict-v2-chatgpt-review-v2
+rss:7a68683f93cd17c6168c339c,Senator calls for Nvidia CEO to testify on Trump approval for China chip sales,non_event_discussion,political request,chatgpt,strict-v2-chatgpt-review-v2
+rss:bf0b5b028ca7bedf81e39092,"NVIDIA's Jensen Huang Resigns, a Third of Market Value Wiped Out: No Successor and Neo-Cloud 15% Yields Expose the Blind Spot of ""Circular Deals""",event,CEO departure,chatgpt,strict-v2-chatgpt-review-v2
+rss:b249cfa0eec4d6c524215621,"Google Gemini Eats The World – Gemini Smashes GPT-4 By 5X, The GPU-Poors",non_event_discussion,competitive commentary,chatgpt,strict-v2-chatgpt-review-v2
+rss:988fc7ddbc45d5dbb7c64d33,"AI giant Nvidia rockets to $1.72 trillion, just shy of Amazon as fourth most valuable",market_reaction,market cap move,chatgpt,strict-v2-chatgpt-review-v2
+rss:b1b3fd3b4ca2d5cc7a594399,"Nvidia announces next GPU generation, Blackwell, to be used by OpenAI, Google, Amazon, Microsoft, and Meta",event,major chip announcement,chatgpt,strict-v2-chatgpt-review-v2
+rss:1e2c0b47be5e2967537e9c46,"EXCLUSIVE: China acquired recently banned Nvidia chips in Super Micro, Dell servers, tenders show",non_event_discussion,export workaround,chatgpt,strict-v2-chatgpt-review-v2
+rss:03a7a1b18ba15405a01d099b,"Nvidia board prepares to oust CEO, name interim chief",non_event_discussion,pending board action,chatgpt,strict-v2-chatgpt-review-v2
+rss:d0b3a08cb13d866ba4a15991,Nvidia chief still hopes to sell Blackwell chips to China,non_event_discussion,CEO aspiration,chatgpt,strict-v2-chatgpt-review-v2
+rss:067a864068841ce91cf0db5c,Nvidia details advanced AI chips blocked by new export controls,event,export restriction,chatgpt,strict-v2-chatgpt-review-v2
+rss:b3fa274075d7e7bc3dbe03e3,Alibaba unveils new AI chip to rival Nvidia,event,major competitor chip launch,chatgpt,strict-v2-chatgpt-review-v2
+rss:45386f2ee786d0f4708e673f,Taiwan Semiconductor Manufacturing Signs Major AI Deal With Nvidia,event,major supplier deal,chatgpt,strict-v2-chatgpt-review-v2
+rss:8b9c5f04cf5dce3637096abc,Nvidia fined $5.5M by SEC over failing to disclose crypto as revenue generator,event,regulatory penalty,chatgpt,strict-v2-chatgpt-review-v2
+rss:947d780dda2034056974e3ac,"reServer Industrial J501 – An NVIDIA Jetson AGX Orin carrier board with 10GbE, 8K video output, GMSL camera support",irrelevant,developer board specs,chatgpt,strict-v2-chatgpt-review-v2
+rss:6648f73757a0afbfaa13e51a,Nvidia's $22.1B Q4 revenue driven by AI,event,earnings result,chatgpt,strict-v2-chatgpt-review-v2
+rss:99bd279369e306f5143a2b49,China's Moonshot AI reportedly used Nvidia Blackwell chips for training Kimi K3 — company circumvented both U.S. export and Chinese import controls to acquire compute,non_event_discussion,unconfirmed chip procurement,chatgpt,strict-v2-chatgpt-review-v2
+rss:d7682c92078ea46c438700f2,"Nvidia, AMD Sell Chips to Saudi Arabia for AI Data Centers",event,major AI chip sales,chatgpt,strict-v2-chatgpt-review-v2
+rss:031b77dfd06ea758e130cf9d,Taiwan’s Invisible AI Champions Outside of NVIDIA｜Industry｜2023-06-28,non_event_discussion,industry profile,chatgpt,strict-v2-chatgpt-review-v2
+rss:ec2a9b722b5a12fa2d46c7cf,Nvidia Gets a China Boost but the Stock Is Still Falling,market_reaction,stock move,chatgpt,strict-v2-chatgpt-review-v2
+rss:c09804731be4303c7815dc05,Nvidia beats third quarter expectations as tech world welcomes Blackwell,event,earnings result,chatgpt,strict-v2-chatgpt-review-v2
+rss:a3a7ee657a0d712f0491e10a,Telecom operator Orange denies the sale of physical network,irrelevant,unrelated company,chatgpt,strict-v2-chatgpt-review-v2
+rss:f80d4db8e5569f8cc0ffeaa7,Nvidia CEO Jensen Huang completes US$1 billion share sale,minor,insider share sale,chatgpt,strict-v2-chatgpt-review-v2
+rss:26650c9c551089fe326bd935,Nvidia reportedly plans to release new AI chip designed for China,non_event_discussion,planned chip release,chatgpt,strict-v2-chatgpt-review-v2
+rss:610f1185573fc17144f9aa65,Nvidia jumps on Super Micro saying Blackwell-based system ready,market_reaction,stock move,chatgpt,strict-v2-chatgpt-review-v2
+rss:40ad6c3f1675562589ccbfa4,"Microsoft to invest over $15 billion in UAE, secures US export licenses for Nvidia chips",event,major AI investment and licenses,chatgpt,strict-v2-chatgpt-review-v2
+rss:e308c66f63fa3d40e63e3897,"Chip Manufacturing ‘Ideal Application’ for AI, NVIDIA CEO Says",non_event_discussion,CEO opinion,chatgpt,strict-v2-chatgpt-review-v2
+rss:b860dea2c3ea7c212251cd05,Long-Term Support for NVIDIA DOCA 1.5,minor,software support update,chatgpt,strict-v2-chatgpt-review-v2
+rss:72ade10b788999d700de1ab4,"Should You Look for the ""Next Nvidia"" or Just Buy the Real Thing?",non_event_discussion,investment question,chatgpt,strict-v2-chatgpt-review-v2
+rss:2ff8fa220a2b34c3a2fbd2e1,Nvidia Reports Tomorrow Without Jensen Huang: Can a $108 Billion Quarter Stop the Stock From Falling?,non_event_discussion,earnings preview,chatgpt,strict-v2-chatgpt-review-v2
+rss:08b0b8dceae1c3503b9e1c9d,Jensen Huang Is Back for Nvidia—and for US National Security,non_event_discussion,leadership commentary,chatgpt,strict-v2-chatgpt-review-v2
+rss:68895c2bb8cede4562e5b79b,"TSMC pitches Nvidia, others about joint venture to run Intel foundry",non_event_discussion,joint venture talks,chatgpt,strict-v2-chatgpt-review-v2
+rss:f7d3604512e937bf80cc2610,Dell expands AI with Nvidia and Hugging Face,minor,generic AI collaboration,chatgpt,strict-v2-chatgpt-review-v2
+rss:1c745cd0bb848da1d27cf9d8,"Chinese Regulators Announce Ban on Buying Nvidia Chips, Showcasing Confidence in Domestic Alternatives",event,export restriction,chatgpt,strict-v2-chatgpt-review-v2
+rss:3564b4e16e712ad720656bed,Zuck got so excited talking open platforms and AI with Jensen Huang that he dropped a big old F-bomb,non_event_discussion,CEO conversation,chatgpt,strict-v2-chatgpt-review-v2
+rss:5e29ec3d727191eba8085042,Aaron Rupar temporarily banned from Twitter over Elon Musk tweet,irrelevant,unrelated social media,chatgpt,strict-v2-chatgpt-review-v2
+rss:f7829ff8532f883c81faea61,Nvidia bets on new data center chips for growth as sales outlook tops estimates,event,earnings guidance,chatgpt,strict-v2-chatgpt-review-v2
+rss:943402502d01d0e379773b36,"China will open its market to AI chips from US, Nvidia’s CEO Jensen Huang says",non_event_discussion,CEO forecast,chatgpt,strict-v2-chatgpt-review-v2
+rss:4711812a4c40e9c55638a0f3,China: Chips Fall Out,non_event_discussion,chip policy commentary,chatgpt,strict-v2-chatgpt-review-v2
+rss:856502a2dbb74d31234d71fb,NVIDIA RTX Spark PCs Available Today — A New Beginning for Windows PCs,minor,consumer PC platform,chatgpt,strict-v2-chatgpt-review-v2
+rss:539f367b1036febd5f5c602f,Nvidia CEO expects to make announcements with South Korean partners this week,non_event_discussion,announcement preview,chatgpt,strict-v2-chatgpt-review-v2
+rss:4ffa5e8fa4c04e8517200061,Nvidia to sell 1 million chips to Amazon by end of 2027 in cloud deal,event,major chip contract,chatgpt,strict-v2-chatgpt-review-v2
+rss:3dd449a797d4b14a5e2af749,Run Multiple AI Models on the Same GPU with Amazon SageMaker Multi-Model Endpoints Powered by NVIDIA Triton Inference Server,irrelevant,technical tutorial,chatgpt,strict-v2-chatgpt-review-v2
+rss:77793759c9ed2ebc2a2a0c9d,Samsung Electro-Mechanics shares jump on expanded Nvidia supply deal,market_reaction,supplier stock move,chatgpt,strict-v2-chatgpt-review-v2
+rss:a22fa0033e73e6942f047302,Nvidia Stock Rises Amid New Revenue Sharing Plan for AI Startups,market_reaction,stock move,chatgpt,strict-v2-chatgpt-review-v2
+rss:e8df10c8746b2398069a5f56,"Wall St lifts, Nvidia outlook tops estimates",event,earnings guidance,chatgpt,strict-v2-chatgpt-review-v2
+rss:c1d44feedab902cfb68e18b6,Report: Nvidia asks TSMC to expand H200 production amid strong demand in China,non_event_discussion,production request,chatgpt,strict-v2-chatgpt-review-v2
+rss:66d48385ffd0a956e517a42c,Build a medical imaging AI inference pipeline with MONAI Deploy on AWS,irrelevant,technical tutorial,chatgpt,strict-v2-chatgpt-review-v2
+rss:99f4b01b3fc3b8145e070ff6,China blocks Nvidia H200 AI chips that US government cleared for export – report,event,import block,chatgpt,strict-v2-chatgpt-review-v2
+rss:2010ad62e1e544b34a06272e,"NVIDIA lowers GeForce RTX 4090 FE price in Europe, now up to 9% cheaper than original MSRP",irrelevant,consumer GPU price,chatgpt,strict-v2-chatgpt-review-v2
+rss:9ee436b06d27fb9144a5bfa2,Intel outside as Arm's data center CPU share grows to 25%,non_event_discussion,industry market share,chatgpt,strict-v2-chatgpt-review-v2
+rss:27fbde72025071009eb7280b,Bessent blames Lutnick's Commerce Department for not restricting Nvidia chips to China,non_event_discussion,political comment,chatgpt,strict-v2-chatgpt-review-v2
+rss:c4827d4cdbebff5e56dd0823,"Nvidia Ada Lovelace Leaked Specifications, Die Sizes, Architecture, Cost, And Performance Analysis",irrelevant,consumer GPU leaks,chatgpt,strict-v2-chatgpt-review-v2
+rss:098c5a9e418307f4f4adf5e5,NVIDIA Grace Hopper Superchip Sweeps MLPerf Inference Benchmarks,irrelevant,benchmark,chatgpt,strict-v2-chatgpt-review-v2
+rss:67e0c1ab1213c273cc766245,China Got a New Alternative to Nvidia after Alibaba Launched Its AI Chip,event,major competitor chip launch,chatgpt,strict-v2-chatgpt-review-v2
+rss:f8ec183bf31e4b5d1cb6b7a0,Tata Starbucks revenue up 76% to Rs 636 cr in FY22; reduces net loss significantly,irrelevant,unrelated earnings,chatgpt,strict-v2-chatgpt-review-v2
+rss:dc3f750edbb1ddc6c07641cc,Is the Nvidia Overlay Not Working on Your Windows PC? Try These 9 Fixes,irrelevant,tutorial,chatgpt,strict-v2-chatgpt-review-v2
+rss:b039c39f15c0a9726e2681e3,"Nvidia unveils flagship AI chip, the B200, aiming to extend dominance",event,major chip unveiling,chatgpt,strict-v2-chatgpt-review-v2
+rss:e28e8523c132dbf8c6e6756b,"Nvidia's new Blackwell GPU specs just leaked, including RTX 5090",irrelevant,consumer GPU leaks,chatgpt,strict-v2-chatgpt-review-v2
+rss:5908a09293eb6562031e5d36,Nvidia pays $5.5m SEC fine over crypto-mining disclosures,event,regulatory penalty,chatgpt,strict-v2-chatgpt-review-v2
+rss:3ccffbc37095a1c31fb8294f,Jensen Huang Resigns From NVIDIA: What AI Infrastructure Buyers Should Watch,non_event_discussion,leadership commentary,chatgpt,strict-v2-chatgpt-review-v2
+rss:1236d1152080ca370e7ab6cd,"NVIDIA RTX 5080 Sees Over 220X FPS Boost With New DirectX Raytracing Technology, Outpaces RX 9070 XT By 3.4X",irrelevant,benchmark,chatgpt,strict-v2-chatgpt-review-v2
+rss:7e8433a62adadde951fffcb7,Nvidia is set to resume sales of its AI chips to China. Here’s who’s on the ‘whitelist’ of buyers,event,shipments resuming,chatgpt,strict-v2-chatgpt-review-v2
+rss:e4eaf7beb03a1d6ba3d727ef,Nvidia CEO Jensen Huang wants to sell more advanced chips to China after H20 ban is lifted,non_event_discussion,CEO aspiration,chatgpt,strict-v2-chatgpt-review-v2
+rss:ca1672130be2d293ee8873d3,Nvidia to record $5.5 billion in charges due to U.S. export ban on its H20 chip for China,event,material charge,chatgpt,strict-v2-chatgpt-review-v2
+rss:2b8723716beb0eab4b096a90,Investors Look Beyond TSMC as AI Boom Spreads to New Winners,non_event_discussion,investment commentary,chatgpt,strict-v2-chatgpt-review-v2
+rss:cec3d7904bdd502c45b192cb,Chinese institutions acquired Nvidia AI chips despite US export ban - report,non_event_discussion,export workaround,chatgpt,strict-v2-chatgpt-review-v2
+rss:a23ce553015fd732d0c93169,"Expanding our NVIDIA partnership: Now shipping A4X Max, Vertex AI Training, and more",event,major AI infrastructure,chatgpt,strict-v2-chatgpt-review-v2
+rss:8aa1a77ffbef80524eed6d59,Nvidia shares drop almost 7% after earnings volatility and Jensen Huang resignation,event,CEO departure,chatgpt,strict-v2-chatgpt-review-v2
+rss:c108d0b6877a00571a14cf88,"Tech giants Foxconn, Nvidia announce they are building 'AI factories'",event,major AI factory project,chatgpt,strict-v2-chatgpt-review-v2
+rss:f1e1afe48a95f0dca637ed6d,"[News] Competing with TSMC? Samsung Foundry Follows Price Cuts, Offering Discounts Up to 15%",minor,competitor foundry price change,chatgpt,strict-v2-chatgpt-review-v2
+rss:630623dee022024f369eb8f5,"Climate Week Forecast: Outlook Improving With AI, Accelerated Computing",non_event_discussion,AI application commentary,chatgpt,strict-v2-chatgpt-review-v2
+rss:2afc264478758922ce3be786,Taiwan Suspects Nvidia Chips Smuggled to China Via Japan,non_event_discussion,suspected smuggling,chatgpt,strict-v2-chatgpt-review-v2
+rss:21b93fc13d59f1e7fc8b070d,Key facts: Vertiv Holdings Reports 19.6% Revenue Growth; Partners with NVIDIA; Names New CFO,minor,generic partnership,chatgpt,strict-v2-chatgpt-review-v2
+rss:97f0dced839b7d389d25ed9f,Google Acquires Crusoe’s Wyoming Data Center Site,minor,data center site acquisition,chatgpt,strict-v2-chatgpt-review-v2
+rss:d1fa0f8f1fd58e193b17e920,Nvidia server suppliers halt Southeast Asia shipments over US curbs,event,supply halt,chatgpt,strict-v2-chatgpt-review-v2
+rss:66db3842774a0a9ade11fbb5,Intel Racks Up Another Win With Google AI Chip Deal,event,major competitor chip deal,chatgpt,strict-v2-chatgpt-review-v2
+rss:9ec4ae5c29563bd9ec330d8e,Nvidia GeForce GTX 1630 Review: Lobotomized Turing,irrelevant,consumer GPU review,chatgpt,strict-v2-chatgpt-review-v2
+rss:2ef194689d925d63480ec99d,"OpenAI and Broadcom announce first custom AI chip, in strike at Nvidia",event,major competitor chip announcement,chatgpt,strict-v2-chatgpt-review-v2
+rss:6d6100e25c8496a89b1751fb,"‘Accelerate Everything,’ NVIDIA CEO Says Ahead of COMPUTEX",non_event_discussion,conference preview,chatgpt,strict-v2-chatgpt-review-v2
+rss:0fab318ef3521fc729c5b55b,Why Nvidia’s earnings could be a positive signal for Super Micro no matter what,non_event_discussion,earnings forecast,chatgpt,strict-v2-chatgpt-review-v2
+rss:86bb50eff274086d426bb2ae,Nvidia board announces it unanimously reinstated Jensen Huang as CEO,event,CEO reinstatement,chatgpt,strict-v2-chatgpt-review-v2
+rss:c4113841f19af9f6d6b60e79,New rules affect future contracts: Nvidia orders data center clients to reduce China exposure: FT,event,customer contract restrictions,chatgpt,strict-v2-chatgpt-review-v2
+rss:78f5a8862c3384ae5eb8ce76,Nvidia Stocks Boom After Jensen Huang Is Reinstated as CEO Over a Week After Resigning Amid Affair Scandal,event,CEO reinstatement,chatgpt,strict-v2-chatgpt-review-v2
+rss:07c6059dae1fbc87ddf54f6a,"Bitcoin miners Cleanspark, IREN, and TeraWulf among those lower after NVDA/CRWV deal",market_reaction,stock move,chatgpt,strict-v2-chatgpt-review-v2
+rss:82e60ed1c50a8b6518641522,Trump’s Political Tax on Nvidia Chips to China,non_event_discussion,policy commentary,chatgpt,strict-v2-chatgpt-review-v2
+rss:0be0fd73b71e57ca6748b058,"AI Workloads Are Rising and Could Drive up Nvidia Stock, BofA Says",non_event_discussion,stock forecast,chatgpt,strict-v2-chatgpt-review-v2
+rss:aa6714d3e7429f98bc3b9132,"Nvidia, AMD Cleared to Export Downgraded AI Chips to China Under Trump Deal",event,export approval,chatgpt,strict-v2-chatgpt-review-v2
+rss:db7f83fe39cb8a38b3fb633e,"NVIDIA Being Investigated By The SEC For Accounting Issues, Says Report",non_event_discussion,unconfirmed investigation,chatgpt,strict-v2-chatgpt-review-v2
+rss:ba31de5aa4820cdd0aa55cc9,"$20 billion, all cash! Inside Nvidia's biggest Christmas shopping spree ever to acquire Trump Jr-backed AI chip maker",event,major acquisition,chatgpt,strict-v2-chatgpt-review-v2
+rss:9abd5efb71424d115c25ea8f,"Nvidia's Blackwell bucks, Huawei's chips, and AI agents: AI news roundup",non_event_discussion,news roundup,chatgpt,strict-v2-chatgpt-review-v2
+rss:2610f880b074b22a384e5027,NVIDIA RTX PRO 5500 Blackwell 84GB launches in Japan,minor,regional professional GPU launch,chatgpt,strict-v2-chatgpt-review-v2
+rss:19500f2886115df54f6848bd,Nvidia Stock Could Double to $400 by 2031 as Data Center Spending Nears $1 Trillion,non_event_discussion,stock forecast,chatgpt,strict-v2-chatgpt-review-v2
+rss:7bbfb589755316688d848a40,Nvidia unveils first Blackwell chip wafer made with TSMC in US,event,production milestone,chatgpt,strict-v2-chatgpt-review-v2
+rss:707b6f1ece3bd35585c9143c,Nvidia probe in California extends to potential criminal violations: Bloomberg,non_event_discussion,reported investigation,chatgpt,strict-v2-chatgpt-review-v2
+rss:677782f63c19ea655586182e,Yandex to sell its remaining Russian businesses for $5.2B — half its market value,irrelevant,unrelated divestiture,chatgpt,strict-v2-chatgpt-review-v2
+rss:3ecd1d2e28e186a217a92046,NSF and NVIDIA award Ai2 a combined $152M to support building a national level fully open AI ecosystem,minor,research funding,chatgpt,strict-v2-chatgpt-review-v2
+rss:3b434476b0bcd302fbfe5c76,EXCLUSIVE: China's military and government acquire Nvidia chips despite US ban,non_event_discussion,export workaround,chatgpt,strict-v2-chatgpt-review-v2
+rss:42c62a1c9a0b0b72a2822334,"Nvidia unveils H200, its newest high-end chip for training AI models",event,major chip unveiling,chatgpt,strict-v2-chatgpt-review-v2
+rss:431de549d82f2d67c5db1012,Nvidia Gets US License for Small Amount of H200 Exports to China,event,export license,chatgpt,strict-v2-chatgpt-review-v2
+rss:ea5aca21fb4063672a3484ec,Nvidia’s Hopper Architecture Leaps in With Tons of New Tech for HPC and AI,event,major chip architecture,chatgpt,strict-v2-chatgpt-review-v2
+rss:a50db4d39d9e9dbffd637620,"Nvidia finalizes payment of $1 billion, acquires over 4% stake in Naver",event,major investment,chatgpt,strict-v2-chatgpt-review-v2
+rss:4d151e8e812602bb7a3cd36a,AMD stock spikes after company launches AI chip to rival Nvidia,event,major competitor chip launch,chatgpt,strict-v2-chatgpt-review-v2
+rss:c68531986a89d862338e34a3,Alibaba Unveils New AI Chip While Nvidia Remains Locked Out,event,major competitor chip launch,chatgpt,strict-v2-chatgpt-review-v2
+rss:2e4e2bb2de1b44fbe54690cb,China’s military and government acquire Nvidia chips despite US ban,non_event_discussion,export workaround,chatgpt,strict-v2-chatgpt-review-v2
+rss:dab9366173e3947568fd4c6e,"Meta TLX Brings Warp-Group GPU Control to Triton on Hopper, Blackwell, AMD",minor,software tool release,chatgpt,strict-v2-chatgpt-review-v2
+rss:9410d488e374615340fb3cb3,Hon Hai Shipments of Next-Gen Nvidia Chips to Be Limited in 2024,non_event_discussion,shipment forecast,chatgpt,strict-v2-chatgpt-review-v2
+rss:dcfd5b0440f4b7a56eab5261,Nvidia announces plug and play Vera Rubin racks that can be shipped on a truck,event,major AI system announcement,chatgpt,strict-v2-chatgpt-review-v2
+rss:d796416d377b1f7454a2c655,A Trip Down TSMC Memory Lane – Part 2,non_event_discussion,historical profile,chatgpt,strict-v2-chatgpt-review-v2
+rss:82fbd9f34d444d0144ae86fe,Major Contraction Likely for Meta Platforms' Earnings,non_event_discussion,earnings forecast,chatgpt,strict-v2-chatgpt-review-v2
+rss:1b7a465efe95c80aea401a84,Nvidia reports $115.8 billion in quarterly revenue as Vera Rubin nears $20 billion,event,earnings result,chatgpt,strict-v2-chatgpt-review-v2
+rss:15b8ab1b6f8dbec391c9e24d,Nvidia GeForce RTX 3050 Review: Theoretically Mainstream,irrelevant,consumer GPU review,chatgpt,strict-v2-chatgpt-review-v2
+rss:cf193d276690d566c9f755ce,"NVIDIA R100 ""Rubin"" GPU with HBM4 memory reportedly enters mass production in Q4 2025",non_event_discussion,unconfirmed production timing,chatgpt,strict-v2-chatgpt-review-v2
+rss:2f5cc0625745386a1adc6294,Nvidia's board forms export oversight panel after scrutiny over China chip sales,minor,board oversight committee,chatgpt,strict-v2-chatgpt-review-v2
+rss:63c75233c56f922f2497d180,"CoreWeave, Nvidia sign $6.3 billion cloud computing capacity order",event,major cloud contract,chatgpt,strict-v2-chatgpt-review-v2
+rss:baf8e6f5637e803a866abd34,The DOJ’s Ill-Conceived Nvidia Investigation,non_event_discussion,regulatory opinion,chatgpt,strict-v2-chatgpt-review-v2
+rss:8c7feee353fe38f11a0bd0c9,Energy security and AI,irrelevant,generic energy topic,chatgpt,strict-v2-chatgpt-review-v2
+rss:131c2f5d6a182505d425a601,"Nvidia Halting Chip Production to China, Fiber in Hawaii, Broadband Data Deadline Today",event,supply halt,chatgpt,strict-v2-chatgpt-review-v2
+rss:d73502392da711730761d289,China's Cambricon posts first profit as demand for this Nvidia rival's AI processors explodes,event,competitor earnings result,chatgpt,strict-v2-chatgpt-review-v2
+rss:b0c0b303c7360b04fab4dd24,Report: China approves import of high-end Nvidia AI chips after weeks of uncertainty,event,import approval,chatgpt,strict-v2-chatgpt-review-v2
+rss:5c33d3296f79cb87b94bbd0f,Bessent wants names behind Nvidia’s export compliance,non_event_discussion,political request,chatgpt,strict-v2-chatgpt-review-v2
+rss:12116b83d491390220d72a73,"Nvidia vs. Intel: One AI Stock Is Worth the Drama, the Other Isn’t Worth the Wait, Says Investor",non_event_discussion,stock recommendation,chatgpt,strict-v2-chatgpt-review-v2
+rss:805b5e412ed70aa633f845a7,NVIDIA Data Center Roadmap with GX200NVL GX200 X100 and X40 AI Chips in 2025,non_event_discussion,future roadmap,chatgpt,strict-v2-chatgpt-review-v2
+rss:96e0c66c9d616c2c84b37681,"US Considers Capping Nvidia H200 Chips at 75,000 per Chinese Customer",non_event_discussion,possible export cap,chatgpt,strict-v2-chatgpt-review-v2
+rss:ff4d2606d37ed1347768a70c,Nvidia Reinstates Jensen Huang,event,CEO reinstatement,chatgpt,strict-v2-chatgpt-review-v2
+rss:a226e456f2d73f26be129eae,"Dell unveils PowerEdge XE8812 with NVIDIA Vera Rubin NVL4, supports up to 144 GPUs per rack",event,major AI system launch,chatgpt,strict-v2-chatgpt-review-v2
+rss:0c86a1a30100fdc1c0d574c8,"Nvidia earnings beat Wall Street’s sky-high expectations, but the stock fell because ‘there were no H20 sales to China-based customers’",event,earnings result,chatgpt,strict-v2-chatgpt-review-v2
+rss:19975fd18e2070adb1c5cb56,"NVIDIA and Google Cloud Deliver Powerful New Generative AI Platform, Built on the New L4 GPU and Vertex AI",event,major AI cloud platform,chatgpt,strict-v2-chatgpt-review-v2
+rss:832af3724dee98940e4ea80f,Nvidia Uses AI to Make Our Eyes Always Look at the Camera,minor,software feature,chatgpt,strict-v2-chatgpt-review-v2
+rss:97a70b2f522e3aea430eb8a1,"US export restrictions could cost Nvidia $5 billion in lost orders, sends share price to 5-month low",market_reaction,stock move on export risk,chatgpt,strict-v2-chatgpt-review-v2
+rss:a3fd51f1cd481405e00655bc,A timeline of Nikki Haley’s past Trump statements,irrelevant,unrelated politics,chatgpt,strict-v2-chatgpt-review-v2
+rss:f750b79db52693f4a9a0a723,Nvidia Teams Up With 6 Supply Chain Partners to Expand Its Global AI Manufacturing Capacity,minor,generic manufacturing partnership,chatgpt,strict-v2-chatgpt-review-v2
+rss:dca0b304564e66e28ae50ac2,Nvidia launched a mapping product for the autonomous vehicle industry,minor,automotive mapping product,chatgpt,strict-v2-chatgpt-review-v2
+rss:418f33c1351e913edc730322,Mistral board member and a16z VC Anjney Midha says DeepSeek won’t stop AI’s GPU hunger,non_event_discussion,GPU demand forecast,chatgpt,strict-v2-chatgpt-review-v2
+rss:74f2c7a8977d2cccdf4b2d78,"Nvidia RTX 5090 cards selling for $5,000 on China's black market as DeepSeek models drive demand",non_event_discussion,black market price trend,chatgpt,strict-v2-chatgpt-review-v2
+rss:ae08c0b3736d7634f3e11ae9,ASUS AI POD With NVIDIA GB200 NVL72 Platform Ready to Ramp-Up Production for Scheduled Shipment in March,non_event_discussion,planned shipments,chatgpt,strict-v2-chatgpt-review-v2
+rss:655b4c145e433fb82f21d9f4,"EXCLUSIVE: China's DeepSeek developing its own AI chip, sources say",non_event_discussion,unconfirmed chip development,chatgpt,strict-v2-chatgpt-review-v2
+rss:6e53c31acefb9adb2b03bfcd,"AWS and NVIDIA Announce Strategic Collaboration to Offer New Supercomputing Infrastructure, Software and Services for Generative AI",minor,generic AI collaboration,chatgpt,strict-v2-chatgpt-review-v2
+rss:a12e75e65c4568369a9a2845,Nvidia's Jensen Huang Foresees $1 Trillion in Combined Sales for Blackwell and Vera Rubin Through 2027 -- but This Is Only Half the Story,non_event_discussion,revenue forecast,chatgpt,strict-v2-chatgpt-review-v2
+rss:ca56966b57a62d83505475d7,"Nvidia’s board is still investigating Jensen Huang despite his resignation, sources say",non_event_discussion,ongoing investigation,chatgpt,strict-v2-chatgpt-review-v2
+rss:d03760771de50569c3346845,NVIDIA Hopper GPUs Expand Reach as Demand for AI Grows,non_event_discussion,adoption trend,chatgpt,strict-v2-chatgpt-review-v2
+rss:0d49023c30062700ed7693cf,Should the US Sell Blackwell Chips to China?,non_event_discussion,policy question,chatgpt,strict-v2-chatgpt-review-v2
+rss:0a7f0bee7706b9c5b36df0da,"Nvidia, Meta and SLB rank among top companies in adopting AI, new study says",non_event_discussion,survey rankings,chatgpt,strict-v2-chatgpt-review-v2
+rss:630750a5c7eef7e2b8c06298,"China acquired US-restricted Nvidia AI chips built in servers, tenders show",non_event_discussion,export workaround,chatgpt,strict-v2-chatgpt-review-v2
+rss:2206eba76e1ab36007e4adaf,Nvidia GeForce RTX 3090 Founders Edition Review,irrelevant,consumer GPU review,chatgpt,strict-v2-chatgpt-review-v2
+rss:4e1a4ab26713596ff3b4307f,"Nvidia warns chip buyers of legal risks tied to China AI access, CNBC reports",minor,legal warning,chatgpt,strict-v2-chatgpt-review-v2
+rss:874c296136b516f2b0acf52a,NVIDIA Announces Hybrid Quantum-Classical Computing Platform,minor,quantum platform announcement,chatgpt,strict-v2-chatgpt-review-v2
+rss:a7f93074e57ac190197ac892,China’s Tencent Gains Access to the “Banned” NVIDIA’s Blackwell B200 AI Chips by Leveraging the Rental Loophole in U.S. Export Controls,non_event_discussion,export workaround,chatgpt,strict-v2-chatgpt-review-v2
+rss:8b801ebc45d6a1be089a282d,"US commerce chief says no Nvidia H200 chips sold to China yet; Chinese analyst points to US policy uncertainty, security concerns",non_event_discussion,shipment status comment,chatgpt,strict-v2-chatgpt-review-v2
+rss:912cffadf0bcc984c3fa96af,Horizontal Autoscaling of NVIDIA NIM Microservices on Kubernetes | NVIDIA Technical Blog,irrelevant,technical tutorial,chatgpt,strict-v2-chatgpt-review-v2
+rss:a4226e100c3e8f88533833ed,Temasek’s China picks flop again while bets on chip maker TSMC unrewarded,irrelevant,portfolio performance,chatgpt,strict-v2-chatgpt-review-v2
+rss:f3ea2a8f84ad20b5fa47adc8,"Google announces new TPUs, rolls out Nvidia H100 GPUs, as it adds generative AI-focused cloud services",event,major AI cloud rollout,chatgpt,strict-v2-chatgpt-review-v2
+rss:3ea346475c5323b52e36da61,Nvidia launches Rubin platform to power next wave of AI,event,major chip launch,chatgpt,strict-v2-chatgpt-review-v2
+rss:f84d3dd02b3d68ec15836577,JAGUAR LAND ROVER ANNOUNCES PARTNERSHIP WITH NVIDIA,minor,generic partnership,chatgpt,strict-v2-chatgpt-review-v2
+rss:f9385afb28cc2c5139bc6f31,"Nvidia says it’s ‘delighted’ with Google’s success, but backhanded compliment says it is ‘the only platform that runs every AI model’ — statement comes soon after Meta announces proposed deal to acquire Google Cloud TPUs",non_event_discussion,CEO response,chatgpt,strict-v2-chatgpt-review-v2
+rss:2a0b5091da87a05a79c6bbea,"AM Intelligence orders 20,000 more NVIDIA Rubin GPUs for India, Malaysia AI factories",event,major chip order,chatgpt,strict-v2-chatgpt-review-v2
+rss:316cc22bfb52c3dbba636557,Nvidia launches record $150bn share buyback,event,major share buyback,chatgpt,strict-v2-chatgpt-review-v2
+rss:5007ac8b97f2384e498e0ef4,"Broadcom's Results, 4Q Guide Missed Nvidia's High Sector Bar -- Market Talk",non_event_discussion,earnings commentary,chatgpt,strict-v2-chatgpt-review-v2
+rss:a2ad218c1dbe71f495545e35,"After Nvidia, will AMD be a target as China’s ‘2nd-choice’ supplier for AI chips?",non_event_discussion,policy question,chatgpt,strict-v2-chatgpt-review-v2
+rss:a86984aebf47ff0a4c137d8d,"Huawei Now Looks to Expand AI Chip Sales Beyond China, Creating the ‘Encroaching’ Scenario NVIDIA Has Warned About",non_event_discussion,competitive expansion plans,chatgpt,strict-v2-chatgpt-review-v2
+rss:4ae8a30f3d0ca9e058b33284,Run Key Genomics and Protein Folding Workloads Faster with NVIDIA RTX PRO 4500 Blackwell,irrelevant,technical tutorial,chatgpt,strict-v2-chatgpt-review-v2
+rss:fc41b97780600d2017fe1d1b,Nvidia reportedly weighs ramping up H200 production to meet surging demand in China,non_event_discussion,possible production increase,chatgpt,strict-v2-chatgpt-review-v2
+rss:3475a9329179da4585a8a95c,OpenAI signs $38bn multi-year cloud deal with AWS for access to Nvidia GB200s and GB300s,event,major cloud contract,chatgpt,strict-v2-chatgpt-review-v2
+rss:d99007afebbdc1dbafdd64ec,Nvidia Stock In Peril After Jensen Huang Resignation; Earnings Now In Focus,non_event_discussion,investment risk commentary,chatgpt,strict-v2-chatgpt-review-v2
+rss:b10bdb5c358fcbf976c6d693,Nvidia announces its top-end AI chip H200. A look at what's changed,event,major chip announcement,chatgpt,strict-v2-chatgpt-review-v2
+rss:3f55e2d65cf76f44314f2e13,"U.S. House Releases Nvidia, AMD AI Chip Export License Data to China",minor,export data release,chatgpt,strict-v2-chatgpt-review-v2
+rss:88a41a96785f037e41d629ad,US launches review of Nvidia’s H200 chip sales to China: sources,non_event_discussion,reported regulatory review,chatgpt,strict-v2-chatgpt-review-v2
+rss:a2110c1d1f79c43620af2de8,NVIDIA Grace CPU Offers Up To 2X Performance Versus AMD Genoa & Intel Sapphire Rapids x86 Chips At Same Power,irrelevant,benchmark,chatgpt,strict-v2-chatgpt-review-v2
+rss:0a43eafb93ab05687c52c0ff,Embracing Transformation: AWS and NVIDIA Forge Ahead in Generative AI and Cloud Innovation,non_event_discussion,generic collaboration commentary,chatgpt,strict-v2-chatgpt-review-v2
+rss:16baba34fc9728c99e724b8f,AI Startup Etched Unveils Transformer ASIC Claiming 20x Speed-up Over NVIDIA H100,event,major competitor chip announcement,chatgpt,strict-v2-chatgpt-review-v2
+rss:98b4f33612f48a17f5d72b65,Announcing NVIDIA DGX GH200: The First 100 Terabyte GPU Memory System,event,major AI system announcement,chatgpt,strict-v2-chatgpt-review-v2
+rss:cb88239f426f5fce95253630,This Semiconductor Stock Is Surging After an AI Deal and Strong Earnings,irrelevant,unidentified stock,chatgpt,strict-v2-chatgpt-review-v2
+rss:d003224a3f6e9795825e0746,"The Moment Jensen Huang Realized Nvidia 'Won't Have to Die' Came After a Call From This CEO: 'For the Whole Time, 30 Years…'",non_event_discussion,historical CEO anecdote,chatgpt,strict-v2-chatgpt-review-v2
+rss:6e152bebea30643aae3bca04,CEO Jensen Huang Runs Nvidia With a Strong Hand,non_event_discussion,leadership profile,chatgpt,strict-v2-chatgpt-review-v2
+rss:b3cfb9313bdd77f5150524fe,CNBC Excerpts: Nvidia CEO Jensen Huang Speaks with CNBC’s Sara Eisen Following Release of Nvidia’s Q1 Results,non_event_discussion,interview recap,chatgpt,strict-v2-chatgpt-review-v2
+rss:6e9b9b27c6a6c8ee76f34d91,"Google reveals its newest A.I. supercomputer, says it beats Nvidia",event,major competitor AI system,chatgpt,strict-v2-chatgpt-review-v2
+rss:cc7215171e5478ad18f9a37d,"Dell Technologies launches Nvidia Blackwell PowerEdge system, new rack design",event,major AI system launch,chatgpt,strict-v2-chatgpt-review-v2
+rss:7a3eebc2b1c5abf2be480053,Treasury secretary says no further restrictions are needed for Nvidia chip exports to China,non_event_discussion,political comment,chatgpt,strict-v2-chatgpt-review-v2
+rss:392121f31f87b0d3706bc08c,Nvidia Earnings Preview: Can $108B Revenue Save NVDA Stock After Jensen Huang's Departure?,non_event_discussion,earnings preview,chatgpt,strict-v2-chatgpt-review-v2
+rss:fdc9470a0336109ebc93d2ba,"Treasury Lifts Nvidia Chip Export Restrictions to China, NVDA Sh",event,export policy reversal,chatgpt,strict-v2-chatgpt-review-v2
+rss:7d3bd554cc1ccb6a40710ed8,Modeling Earth’s Atmosphere with Spherical Fourier Neural Operators | NVIDIA Technical Blog,irrelevant,technical tutorial,chatgpt,strict-v2-chatgpt-review-v2
+rss:dfb1d8b5a09153abba2f29c9,"Nvidia rushes to deliver modified AI GPU chips to China customers, allegedly places 'Super Hot Run' priority order with TSMC",non_event_discussion,unconfirmed chip order,chatgpt,strict-v2-chatgpt-review-v2
+rss:5ea0ed1b08630541c040ade6,Nvidia announced a software tool to stop rogue AI. How would it work?,minor,software tool announcement,chatgpt,strict-v2-chatgpt-review-v2
+rss:39ee1ac609b2bfef868a6227,Should the US Sell Hopper Chips to China? | IFP,non_event_discussion,policy question,chatgpt,strict-v2-chatgpt-review-v2
+rss:142e8b1c0f2f76b66b111a46,Young adults react to Supreme Court ruling on Roe v. Wade on social media,irrelevant,unrelated politics,chatgpt,strict-v2-chatgpt-review-v2
+rss:00ec970e367d34d40af2936d,It's time for India to become the world's front office: Nvidia's Vishal Dhupar,non_event_discussion,industry opinion,chatgpt,strict-v2-chatgpt-review-v2
+rss:4ae8d1db8da226454fb513b4,Don Lemon and CNN part ways,irrelevant,unrelated media,chatgpt,strict-v2-chatgpt-review-v2
+rss:dc33d77d46c19e889c850347,Nvidia's CEO says a design flaw in its new AI chip was '100% Nvidia's fault',non_event_discussion,CEO design flaw comment,chatgpt,strict-v2-chatgpt-review-v2
+rss:e4c2d8982dcb42278fd00d46,Exclusive: Baidu placed AI chip order from Huawei in shift away from Nvidia,event,major competitor chip order,chatgpt,strict-v2-chatgpt-review-v2
+rss:5a4fbca75fd47de42695c921,"Nvidia Reports Earnings Tuesday Without Jensen Huang for the First Time. It Promised $108 Billion, and the Stock Fell After 3 of Its Last 4 Reports",non_event_discussion,earnings preview,chatgpt,strict-v2-chatgpt-review-v2
+rss:0f32e0b57931ff759620fa67,Intel unveils new AI chip to compete with Nvidia and AMD,event,major competitor chip launch,chatgpt,strict-v2-chatgpt-review-v2
+rss:b61c4f15a3805d713ed4d6c9,Nvidia Starts Vera CPU Shipments As Oracle Plans Massive 2026 Rollout,event,shipments started,chatgpt,strict-v2-chatgpt-review-v2
+rss:bf778fccf3b70550ce2773d7,What Happens to Nvidia If Jensen Huang Steps Down?,non_event_discussion,hypothetical departure,chatgpt,strict-v2-chatgpt-review-v2
+rss:2ec8d57e7fcb50b7e72f5826,"Chip giant Nvidia acquires OctoAI, a Seattle startup that helps companies run AI models",minor,startup acquisition,chatgpt,strict-v2-chatgpt-review-v2
+rss:189be621f84ccabff1e9c089,Optimizing and Serving Models with NVIDIA TensorRT and NVIDIA Triton | NVIDIA Technical Blog,irrelevant,technical tutorial,chatgpt,strict-v2-chatgpt-review-v2
+rss:3d785ee0bcf71b6063d6944d,Jensen Huang quits Nvidia as Google gives every searcher Gemini 4 Hydrogen,event,CEO departure,chatgpt,strict-v2-chatgpt-review-v2
+rss:fc6a50cb47740bdf868ee2c0,"Racing to Catch Up With Nvidia, AMD Signs Chips-for-Stock Deal With Meta",event,major competitor chip deal,chatgpt,strict-v2-chatgpt-review-v2
+rss:3fe801cc2a709eddb81ed04c,"South Korea’s Nvidia wannabe, AI chip start-up Rebellions, to begin mass production of NPUs, backed by Samsung",non_event_discussion,planned production,chatgpt,strict-v2-chatgpt-review-v2
+rss:8b1a230e0db9e40d4f1c5866,"AMD, Intel and Nvidia Fall as AI Chip Selloff Continues",market_reaction,sector stock move,chatgpt,strict-v2-chatgpt-review-v2
+rss:18fab246cb702352747a30e0,Satya Nadella says Jensen Huang is 'singular' — but founders are 'not gods',non_event_discussion,CEO opinion,chatgpt,strict-v2-chatgpt-review-v2
+rss:4fff0d49b885746339649b43,Why Google's Custom AI Chip Strategy Can't Dethrone Nvidia,non_event_discussion,competitive analysis,chatgpt,strict-v2-chatgpt-review-v2
+rss:6037b8e0abb6259150035a76,"NVIDIA Blackwell's High Power Consumption Drives Cooling Demands; Liquid Cooling Penetration Expected to Reach 10% by Late 2024, Says TrendForce",non_event_discussion,cooling demand forecast,chatgpt,strict-v2-chatgpt-review-v2
+rss:459678487b577e8a28bc9c64,Nvidia unveils powerful chip in push to extend dominance in AI market,event,major chip unveiling,chatgpt,strict-v2-chatgpt-review-v2
+rss:c2e8981016f71abc560566bc,Microsoft announces custom AI chip that could compete with Nvidia,event,major competitor chip announcement,chatgpt,strict-v2-chatgpt-review-v2
+rss:cba2df2b557cfb1c4c2965ad,"Nvidia earnings scare away AMD, Intel investors as legacy chipmakers lose ground in AI",market_reaction,investor reaction,chatgpt,strict-v2-chatgpt-review-v2
+rss:2d6a87f6bcb1aae807603dd3,Nvidia CEO Jensen Huang explains why he’s all in on humanoid robotics,non_event_discussion,CEO opinion,chatgpt,strict-v2-chatgpt-review-v2
+rss:acb8cc627122eb833e7d79c1,Nvidia revenue beats expectations in earnings report days after Jensen Huang stepped down,event,earnings result,chatgpt,strict-v2-chatgpt-review-v2
+rss:69413b921eee115c365bff3e,Nvidia Revenue Rockets 85%: 3 Undervalued Top AI Chip Stocks,event,earnings result,chatgpt,strict-v2-chatgpt-review-v2
+rss:834a837dd00f8819bae7054b,Nvidia stock falls 4% as scrutiny turns to Jensen Huang’s affair with alleged Chinese spy,market_reaction,stock move on allegations,chatgpt,strict-v2-chatgpt-review-v2
+rss:2c49a8c544022d75acd342d6,"U.S. finally grants Nvidia license to ship AI GPUs to UAE: 500,000 Blackwell GPUs coming to the Gulf region",event,export license,chatgpt,strict-v2-chatgpt-review-v2
+rss:7d50d458560456faba0938de,Why Nvidia's Earnings Report Wednesday Is More Important Than You Think,non_event_discussion,earnings preview,chatgpt,strict-v2-chatgpt-review-v2
+rss:c692d9abdfcce3029de2cc7c,Tencent uses Japan data centers to access Nvidia AI chips,non_event_discussion,export workaround,chatgpt,strict-v2-chatgpt-review-v2
+rss:0addf8d859c3cfc545c8f3bf,Jensen Huang tells Stanford students their high expectations may make it hard for them to succeed,irrelevant,personal advice,chatgpt,strict-v2-chatgpt-review-v2
+rss:846a4a3f9dd83ea18bc8b579,How to use AMD Smart Access Memory and Nvidia Resizable BAR,irrelevant,tutorial,chatgpt,strict-v2-chatgpt-review-v2
+rss:86c3a00cbf0cf01ecd96c488,NVIDIA (NVDA) Q1 2024 earnings results beat EPS & revenue expectations,event,earnings result,chatgpt,strict-v2-chatgpt-review-v2
+rss:c527b956951c04d636729def,SK hynix Begins Mass Production of 192GB SOCAMM2 for Nvidia's Vera Rubin Platform,event,production started,chatgpt,strict-v2-chatgpt-review-v2
+rss:b48cdb8d3e8e291acffc2aeb,Stefanik’s Devastating Hearing Questioning Claims Second Victim with Harvard President Claudine Gay’s Resignation,irrelevant,unrelated politics,chatgpt,strict-v2-chatgpt-review-v2
+rss:0504675c2aef8cba7b0c6aa4,"Comcast Introduces Nation’s First Ultra-Low Lag Xfinity Internet Experience with Meta, NVIDIA, and Valve",minor,consumer service launch,chatgpt,strict-v2-chatgpt-review-v2
+rss:cf6a77c2ed51c6ec1a0cd6d5,Here's How Much Nvidia Stock CEO Jensen Huang Has Sold Lately,non_event_discussion,historical insider sales,chatgpt,strict-v2-chatgpt-review-v2
+rss:30092e931eff12ea77b0e46e,What if Nvidia Misses Earnings?,non_event_discussion,earnings hypothetical,chatgpt,strict-v2-chatgpt-review-v2
+rss:c23dd9cc7e4b964b8644e390,Nvidia's Jensen Huang hauled before China's cyber cops to explain 'backdoor safety risks' in H20 chips,event,regulatory summons,chatgpt,strict-v2-chatgpt-review-v2
+rss:d1ff48fae622c1c594c6ced1,Nvidia Beat Earnings Estimates Again (15 Times Straight). History Says the Stock Will Do This Next.,event,earnings result,chatgpt,strict-v2-chatgpt-review-v2
+rss:6ff4f29a074ac14eb09acf76,Approvals for Nvidia and AMD AI chip exports to China stall under government bottleneck — 20% staff turnover hobbles Bureau of Industry and Security,event,export approval stalled,chatgpt,strict-v2-chatgpt-review-v2

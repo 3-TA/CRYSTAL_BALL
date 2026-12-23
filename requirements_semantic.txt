@@ -1,0 +1,3 @@
+# Optional experiment dependencies; install into the same interpreter as the dashboard.
+# For a CPU-only torch wheel on Windows, see README_semantic_experiment.txt.
+sentence-transformers>=3.4,<6

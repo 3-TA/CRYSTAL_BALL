@@ -1,0 +1,8 @@
+{
+  "step": "Export targeted training batch",
+  "training": "data/news/datasets/news_chatgpt_1000_labelled.csv",
+  "merge_output": "data/news/datasets/news_training_merged_20261128_230833_354942.csv",
+  "mode": "workflow",
+  "command": "Compare semantic classifiers",
+  "done_steps": {}
+}

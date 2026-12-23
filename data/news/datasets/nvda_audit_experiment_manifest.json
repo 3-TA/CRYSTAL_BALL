@@ -1,0 +1,13 @@
+{
+  "archive_count": 13600,
+  "training_before": "2026-09-17",
+  "test_from": "2026-10-01",
+  "test_seed": 20261128,
+  "files": {
+    "training_label_audit_1000.csv": "68960f6105c3afd245e0421e935a812e35d33b1e46fe6556d1092bed554fd442",
+    "news_audited_historical_train.csv": "1581c63f1c78a76cc4e893b4a13c9bb27cab5cc4d5814cea1930484781a35324",
+    "nvda_historical_development.csv": "43545e501367d1dd54ce0a61598a2584d85eb86cd669e1004d1054af8851146f",
+    "nvda_chronological_test_200.csv": "920dd7d5bd482b94b81c49b7c00fa81d641c926d8cbd9ea942837142270d2d7d",
+    "nvda_story_group_manifest.csv": "aa59f652ad737d163e277c326cce72c9065ac38edc3f598ad50471993a7ca8d8"
+  }
+}

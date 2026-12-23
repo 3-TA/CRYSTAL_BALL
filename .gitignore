@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+data/world_state/cache/
+data/news/logs/
+data/news/models/*/embedding_cache/

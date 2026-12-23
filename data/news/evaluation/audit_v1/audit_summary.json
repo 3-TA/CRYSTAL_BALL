@@ -1,0 +1,180 @@
+{
+  "training_rows": 596,
+  "development_rows": 215,
+  "test_rows": 200,
+  "models": {
+    "original_labels": {
+      "label_counts": {
+        "irrelevant": 153,
+        "non_event_discussion": 236,
+        "minor": 51,
+        "event": 119,
+        "market_reaction": 37
+      },
+      "development_default": {
+        "rows": 215,
+        "event_rows": 85,
+        "event_hits": 82,
+        "recall": 0.9412960013679375,
+        "precision": 0.2934485419681958,
+        "selected_rate": 0.36639858537380776,
+        "weighted_tp": 1052.048888888889,
+        "weighted_fp": 2533.0733333333324,
+        "weighted_fn": 65.61111111111111,
+        "weighted_tn": 6134.026666666672
+      },
+      "calibration": {
+        "event_threshold": 1.0,
+        "binary_threshold": 0.15,
+        "rows": 215,
+        "event_rows": 85,
+        "event_hits": 85,
+        "recall": 1.0,
+        "precision": 0.29184110797576124,
+        "selected_rate": 0.3913930098098128,
+        "weighted_tp": 1117.6599999999994,
+        "weighted_fp": 2712.0266666666657,
+        "weighted_fn": 0.0,
+        "weighted_tn": 5955.073333333338
+      },
+      "test_raw": {
+        "rows": 200,
+        "event_rows": 50,
+        "event_hits": 19,
+        "recall": 0.3118590174212907,
+        "precision": 0.47508101654443113,
+        "selected_rate": 0.1336144029170467,
+        "weighted_tp": 139.27,
+        "weighted_fp": 153.88000000000002,
+        "weighted_fn": 307.31000000000006,
+        "weighted_tn": 1593.5399999999968
+      },
+      "test_default": {
+        "rows": 200,
+        "event_rows": 50,
+        "event_hits": 37,
+        "recall": 0.6888127547136011,
+        "precision": 0.4200314057486175,
+        "selected_rate": 0.3337967183226984,
+        "weighted_tp": 307.61,
+        "weighted_fp": 424.7399999999999,
+        "weighted_fn": 138.97,
+        "weighted_tn": 1322.6799999999987
+      },
+      "test_calibrated": {
+        "rows": 200,
+        "event_rows": 50,
+        "event_hits": 38,
+        "recall": 0.7052263872094586,
+        "precision": 0.3614723334901925,
+        "selected_rate": 0.3971148587055607,
+        "weighted_tp": 314.94000000000005,
+        "weighted_fp": 556.33,
+        "weighted_fn": 131.64000000000001,
+        "weighted_tn": 1191.0899999999997
+      },
+      "test_calibrated_clear_only": {
+        "rows": 138,
+        "event_rows": 23,
+        "event_hits": 17,
+        "recall": 0.7308197237830174,
+        "precision": 0.29240466435549956,
+        "selected_rate": 0.3041563885942152,
+        "weighted_tp": 139.17000000000002,
+        "weighted_fp": 336.78000000000003,
+        "weighted_fn": 51.26,
+        "weighted_tn": 1037.6100000000008
+      }
+    },
+    "audited_labels": {
+      "label_counts": {
+        "irrelevant": 167,
+        "non_event_discussion": 238,
+        "minor": 35,
+        "event": 119,
+        "market_reaction": 37
+      },
+      "development_default": {
+        "rows": 215,
+        "event_rows": 85,
+        "event_hits": 82,
+        "recall": 0.9412960013679375,
+        "precision": 0.29540852651408567,
+        "selected_rate": 0.36396759404988505,
+        "weighted_tp": 1052.048888888889,
+        "weighted_fp": 2509.2866666666655,
+        "weighted_fn": 65.61111111111111,
+        "weighted_tn": 6157.813333333338
+      },
+      "calibration": {
+        "event_threshold": 1.0,
+        "binary_threshold": 0.2,
+        "rows": 215,
+        "event_rows": 85,
+        "event_hits": 83,
+        "recall": 0.988746329136072,
+        "precision": 0.3125212888305126,
+        "selected_rate": 0.3613805777783225,
+        "weighted_tp": 1105.0822222222218,
+        "weighted_fp": 2430.939999999999,
+        "weighted_fn": 12.577777777777778,
+        "weighted_tn": 6236.160000000006
+      },
+      "test_raw": {
+        "rows": 200,
+        "event_rows": 50,
+        "event_hits": 20,
+        "recall": 0.3282726499171481,
+        "precision": 0.465190074252713,
+        "selected_rate": 0.14363719234275318,
+        "weighted_tp": 146.60000000000002,
+        "weighted_fp": 168.54000000000005,
+        "weighted_fn": 299.9800000000001,
+        "weighted_tn": 1578.879999999997
+      },
+      "test_default": {
+        "rows": 200,
+        "event_rows": 50,
+        "event_hits": 38,
+        "recall": 0.7052263872094586,
+        "precision": 0.43004028128627036,
+        "selected_rate": 0.3337967183226984,
+        "weighted_tp": 314.94000000000005,
+        "weighted_fp": 417.4099999999999,
+        "weighted_fn": 131.64000000000001,
+        "weighted_tn": 1330.0099999999986
+      },
+      "test_calibrated": {
+        "rows": 200,
+        "event_rows": 50,
+        "event_hits": 35,
+        "recall": 0.6396838192485109,
+        "precision": 0.41939982969727235,
+        "selected_rate": 0.3104557885141297,
+        "weighted_tp": 285.67000000000013,
+        "weighted_fp": 395.47,
+        "weighted_fn": 160.91,
+        "weighted_tn": 1351.9499999999985
+      },
+      "test_calibrated_clear_only": {
+        "rows": 138,
+        "event_rows": 23,
+        "event_hits": 16,
+        "recall": 0.6923278895132069,
+        "precision": 0.36732419480664197,
+        "selected_rate": 0.22936823404608844,
+        "weighted_tp": 131.84,
+        "weighted_fp": 227.08000000000015,
+        "weighted_fn": 58.589999999999996,
+        "weighted_tn": 1147.3100000000002
+      }
+    }
+  },
+  "notes": [
+    "Headline labels, not verified events.",
+    "Approximate lexical groups and date embargo; paraphrased story leakage remains possible.",
+    "Test weights apply to one random representative per eligible lexical group, not all archive articles.",
+    "Test is dominated by late-2026 headlines; repeated event families remain.",
+    "Development weights inherited from original audit; calibration is diagnostic."
+  ]
+}

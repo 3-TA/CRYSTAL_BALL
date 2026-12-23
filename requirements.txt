@@ -1,0 +1,7 @@
+requests>=2.31,<3
+beautifulsoup4>=4.12,<5
+# Small, CPU-only classifier; does not need PyTorch or a GPU.
+scikit-learn==1.8.0  # matches the bundled classifier trained on the independent labels
+numpy>=1.26,<3.0
+joblib>=1.3,<2.0
+tzdata>=2024.1; platform_system == "Windows"

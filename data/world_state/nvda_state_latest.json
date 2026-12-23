@@ -1,0 +1,1161 @@
+{
+  "entity": "NVDA",
+  "asof": "2026-11-28T14:24:51+00:00",
+  "state_type": "interpretable_baseline_v1",
+  "warnings": [
+    "Not an AI-derived latent state or sentiment estimate.",
+    "SEC filing availability uses a conservative date-only fallback (+2 days).",
+    "Downloaded historic prices may be retroactively adjusted; verify for rigorous backtests.",
+    "Keyless FRED observations are current-vintage snapshots, not historical ALFRED vintages."
+  ],
+  "factors": {
+    "NVDA.close": {
+      "value": 169.164993,
+      "unit": "USD/share",
+      "source": "market",
+      "observation_date": "2026-11-23",
+      "note": ""
+    },
+    "NVDA.return_5d": {
+      "value": 8.341869,
+      "unit": "%",
+      "source": "market",
+      "observation_date": "2026-11-23",
+      "note": ""
+    },
+    "NVDA.return_20d": {
+      "value": -21.682873,
+      "unit": "%",
+      "source": "market",
+      "observation_date": "2026-11-23",
+      "note": ""
+    },
+    "NVDA.return_60d": {
+      "value": -22.240868,
+      "unit": "%",
+      "source": "market",
+      "observation_date": "2026-11-23",
+      "note": ""
+    },
+    "SOXX.close": {
+      "value": 141.100006,
+      "unit": "USD/share",
+      "source": "market",
+      "observation_date": "2026-11-23",
+      "note": ""
+    },
+    "SOXX.return_5d": {
+      "value": -0.08497,
+      "unit": "%",
+      "source": "market",
+      "observation_date": "2026-11-23",
+      "note": ""
+    },
+    "SOXX.return_20d": {
+      "value": -13.93367,
+      "unit": "%",
+      "source": "market",
+      "observation_date": "2026-11-23",
+      "note": ""
+    },
+    "SOXX.return_60d": {
+      "value": -16.774796,
+      "unit": "%",
+      "source": "market",
+      "observation_date": "2026-11-23",
+      "note": ""
+    },
+    "SPY.close": {
+      "value": 726.390015,
+      "unit": "USD/share",
+      "source": "market",
+      "observation_date": "2026-11-23",
+      "note": ""
+    },
+    "SPY.return_5d": {
+      "value": -1.832556,
+      "unit": "%",
+      "source": "market",
+      "observation_date": "2026-11-23",
+      "note": ""
+    },
+    "SPY.return_20d": {
+      "value": -5.092959,
+      "unit": "%",
+      "source": "market",
+      "observation_date": "2026-11-23",
+      "note": ""
+    },
+    "SPY.return_60d": {
+      "value": -5.58393,
+      "unit": "%",
+      "source": "market",
+      "observation_date": "2026-11-23",
+      "note": ""
+    },
+    "QQQ.close": {
+      "value": 655.370117,
+      "unit": "USD/share",
+      "source": "market",
+      "observation_date": "2026-11-23",
+      "note": ""
+    },
+    "QQQ.return_5d": {
+      "value": -0.964093,
+      "unit": "%",
+      "source": "market",
+      "observation_date": "2026-11-23",
+      "note": ""
+    },
+    "QQQ.return_20d": {
+      "value": -7.979485,
+      "unit": "%",
+      "source": "market",
+      "observation_date": "2026-11-23",
+      "note": ""
+    },
+    "QQQ.return_60d": {
+      "value": -8.522797,
+      "unit": "%",
+      "source": "market",
+      "observation_date": "2026-11-23",
+      "note": ""
+    },
+    "NVDA.volatility_20d_annualized": {
+      "value": 133.746614,
+      "unit": "%",
+      "source": "market",
+      "observation_date": "2026-11-23",
+      "note": ""
+    },
+    "NVDA_minus_SOXX.relative_return_20d": {
+      "value": -7.749203,
+      "unit": "percentage_points",
+      "source": "market",
+      "observation_date": "2026-11-28",
+      "note": ""
+    },
+    "SOXX_minus_SPY.relative_return_20d": {
+      "value": -8.840711,
+      "unit": "percentage_points",
+      "source": "market",
+      "observation_date": "2026-11-28",
+      "note": ""
+    },
+    "NVDA_minus_SPY.relative_return_20d": {
+      "value": -16.589914,
+      "unit": "percentage_points",
+      "source": "market",
+      "observation_date": "2026-11-28",
+      "note": ""
+    },
+    "NVDA.revenue_quarter": {
+      "value": 96221000000.0,
+      "unit": "USD",
+      "source": "sec_companyfacts",
+      "observation_date": "2026-07-26",
+      "note": "Period 2026-04-27 to 2026-07-26; filed 2026-08-26",
+      "accession": "0001045810-26-000075",
+      "available_at": "2026-08-28T00:00:00+00:00"
+    },
+    "NVDA.revenue_yoy_quarter": {
+      "value": 105.851143,
+      "unit": "%",
+      "source": "sec_companyfacts",
+      "observation_date": "2026-07-26",
+      "note": "Compared with 2025-07-27"
+    },
+    "MSFT.revenue_quarter": {
+      "value": 92279000000.0,
+      "unit": "USD",
+      "source": "sec_companyfacts",
+      "observation_date": "2026-09-30",
+      "note": "Period 2026-07-01 to 2026-09-30; filed 2026-10-28",
+      "accession": "0001193125-26-436133",
+      "available_at": "2026-10-30T00:00:00+00:00"
+    },
+    "MSFT.revenue_yoy_quarter": {
+      "value": 18.804475,
+      "unit": "%",
+      "source": "sec_companyfacts",
+      "observation_date": "2026-09-30",
+      "note": "Compared with 2025-09-30"
+    },
+    "GOOGL.revenue_quarter": {
+      "value": 127577000000.0,
+      "unit": "USD",
+      "source": "sec_companyfacts",
+      "observation_date": "2026-09-30",
+      "note": "Period 2026-07-01 to 2026-09-30; filed 2026-10-29",
+      "accession": "0001652044-26-000084",
+      "available_at": "2026-10-31T00:00:00+00:00"
+    },
+    "GOOGL.revenue_yoy_quarter": {
+      "value": 24.652649,
+      "unit": "%",
+      "source": "sec_companyfacts",
+      "observation_date": "2026-09-30",
+      "note": "Compared with 2025-09-30"
+    },
+    "AMZN.revenue_quarter": {
+      "value": 201944000000.0,
+      "unit": "USD",
+      "source": "sec_companyfacts",
+      "observation_date": "2026-09-30",
+      "note": "Period 2026-07-01 to 2026-09-30; filed 2026-10-30",
+      "accession": "0001018724-26-000040",
+      "available_at": "2026-11-01T00:00:00+00:00"
+    },
+    "AMZN.revenue_yoy_quarter": {
+      "value": 12.085875,
+      "unit": "%",
+      "source": "sec_companyfacts",
+      "observation_date": "2026-09-30",
+      "note": "Compared with 2025-09-30"
+    },
+    "META.revenue_quarter": {
+      "value": 64601000000.0,
+      "unit": "USD",
+      "source": "sec_companyfacts",
+      "observation_date": "2026-09-30",
+      "note": "Period 2026-07-01 to 2026-09-30; filed 2026-10-22",
+      "accession": "0001628280-26-066773",
+      "available_at": "2026-10-24T00:00:00+00:00"
+    },
+    "META.revenue_yoy_quarter": {
+      "value": 26.070411,
+      "unit": "%",
+      "source": "sec_companyfacts",
+      "observation_date": "2026-09-30",
+      "note": "Compared with 2025-09-30"
+    },
+    "ORCL.revenue_quarter": {
+      "value": 19345000000.0,
+      "unit": "USD",
+      "source": "sec_companyfacts",
+      "observation_date": "2026-08-31",
+      "note": "Period 2026-06-01 to 2026-08-31; filed 2026-09-11",
+      "accession": "0001193125-26-389274",
+      "available_at": "2026-09-13T00:00:00+00:00"
+    },
+    "ORCL.revenue_yoy_quarter": {
+      "value": 29.606057,
+      "unit": "%",
+      "source": "sec_companyfacts",
+      "observation_date": "2026-08-31",
+      "note": "Compared with 2025-08-31"
+    },
+    "AMD.revenue_quarter": {
+      "value": 13377000000.0,
+      "unit": "USD",
+      "source": "sec_companyfacts",
+      "observation_date": "2026-09-26",
+      "note": "Period 2026-06-28 to 2026-09-26; filed 2026-11-04",
+      "accession": "0000002488-26-000191",
+      "available_at": "2026-11-06T00:00:00+00:00"
+    },
+    "AMD.revenue_yoy_quarter": {
+      "value": 44.67878,
+      "unit": "%",
+      "source": "sec_companyfacts",
+      "observation_date": "2026-09-26",
+      "note": "Compared with 2025-09-27"
+    },
+    "AVGO.revenue_quarter": {
+      "value": 29591000000.0,
+      "unit": "USD",
+      "source": "sec_companyfacts",
+      "observation_date": "2026-08-02",
+      "note": "Period 2026-05-04 to 2026-08-02; filed 2026-09-10",
+      "accession": "0001730168-26-000080",
+      "available_at": "2026-09-12T00:00:00+00:00"
+    },
+    "AVGO.revenue_yoy_quarter": {
+      "value": 85.500251,
+      "unit": "%",
+      "source": "sec_companyfacts",
+      "observation_date": "2026-08-02",
+      "note": "Compared with 2025-08-03"
+    },
+    "MU.revenue_quarter": {
+      "value": 41456000000.0,
+      "unit": "USD",
+      "source": "sec_companyfacts",
+      "observation_date": "2026-05-28",
+      "note": "Period 2026-02-27 to 2026-05-28; filed 2026-06-25",
+      "accession": "0000723125-26-000015",
+      "available_at": "2026-06-27T00:00:00+00:00"
+    },
+    "MU.revenue_yoy_quarter": {
+      "value": 345.715514,
+      "unit": "%",
+      "source": "sec_companyfacts",
+      "observation_date": "2026-05-28",
+      "note": "Compared with 2025-05-29"
+    },
+    "NVDA.gross_profit_quarter": {
+      "value": 72142000000.0,
+      "unit": "USD",
+      "source": "sec_companyfacts",
+      "observation_date": "2026-07-26",
+      "note": "Period 2026-04-27 to 2026-07-26; filed 2026-08-26",
+      "accession": "0001045810-26-000075",
+      "available_at": "2026-08-28T00:00:00+00:00"
+    },
+    "NVDA.operating_income_quarter": {
+      "value": 63734000000.0,
+      "unit": "USD",
+      "source": "sec_companyfacts",
+      "observation_date": "2026-07-26",
+      "note": "Period 2026-04-27 to 2026-07-26; filed 2026-08-26",
+      "accession": "0001045810-26-000075",
+      "available_at": "2026-08-28T00:00:00+00:00"
+    },
+    "NVDA.research_development_quarter": {
+      "value": 7054000000.0,
+      "unit": "USD",
+      "source": "sec_companyfacts",
+      "observation_date": "2026-07-26",
+      "note": "Period 2026-04-27 to 2026-07-26; filed 2026-08-26",
+      "accession": "0001045810-26-000075",
+      "available_at": "2026-08-28T00:00:00+00:00"
+    },
+    "NVDA.net_income_quarter": {
+      "value": 59688000000.0,
+      "unit": "USD",
+      "source": "sec_companyfacts",
+      "observation_date": "2026-07-26",
+      "note": "Period 2026-04-27 to 2026-07-26; filed 2026-08-26",
+      "accession": "0001045810-26-000075",
+      "available_at": "2026-08-28T00:00:00+00:00"
+    },
+    "NVDA.diluted_eps_quarter": {
+      "value": 2.46,
+      "unit": "USD/shares",
+      "source": "sec_companyfacts",
+      "observation_date": "2026-07-26",
+      "note": "Period 2026-04-27 to 2026-07-26; filed 2026-08-26",
+      "accession": "0001045810-26-000075",
+      "available_at": "2026-08-28T00:00:00+00:00"
+    },
+    "NVDA.revenue_annual": {
+      "value": 215938000000.0,
+      "unit": "USD",
+      "source": "sec_companyfacts",
+      "observation_date": "2026-01-25",
+      "note": "Period 2025-01-27 to 2026-01-25; filed 2026-02-25",
+      "accession": "0001045810-26-000021",
+      "available_at": "2026-02-27T00:00:00+00:00"
+    },
+    "NVDA.revenue_yoy_annual": {
+      "value": 65.473536,
+      "unit": "%",
+      "source": "sec_companyfacts",
+      "observation_date": "2026-01-25",
+      "note": "Compared with 2025-01-26"
+    },
+    "NVDA.operating_cashflow_annual": {
+      "value": 102718000000.0,
+      "unit": "USD",
+      "source": "sec_companyfacts",
+      "observation_date": "2026-01-25",
+      "note": "Period 2025-01-27 to 2026-01-25; filed 2026-02-25",
+      "accession": "0001045810-26-000021",
+      "available_at": "2026-02-27T00:00:00+00:00"
+    },
+    "NVDA.gross_margin_quarter": {
+      "value": 74.975317,
+      "unit": "%",
+      "source": "sec_companyfacts",
+      "observation_date": "2026-07-26",
+      "note": ""
+    },
+    "NVDA.operating_margin_quarter": {
+      "value": 66.2371,
+      "unit": "%",
+      "source": "sec_companyfacts",
+      "observation_date": "2026-07-26",
+      "note": ""
+    },
+    "NVDA.cash_balance": {
+      "value": 22443000000.0,
+      "unit": "USD",
+      "source": "sec_companyfacts",
+      "observation_date": "2026-07-26",
+      "note": ""
+    },
+    "NVDA.inventories_balance": {
+      "value": 31575000000.0,
+      "unit": "USD",
+      "source": "sec_companyfacts",
+      "observation_date": "2026-07-26",
+      "note": ""
+    },
+    "macro.DGS10": {
+      "value": 5.04,
+      "unit": "source_units",
+      "source": "FRED",
+      "observation_date": "2026-11-19",
+      "note": "Latest snapshot collected locally",
+      "pit_safe_history": false,
+      "vintage": "retrieved:2026-11-23T15:34:21+00:00"
+    },
+    "macro.DGS2": {
+      "value": 4.76,
+      "unit": "source_units",
+      "source": "FRED",
+      "observation_date": "2026-11-19",
+      "note": "Latest snapshot collected locally",
+      "pit_safe_history": false,
+      "vintage": "retrieved:2026-11-23T15:34:22+00:00"
+    },
+    "macro.FEDFUNDS": {
+      "value": 3.88,
+      "unit": "source_units",
+      "source": "FRED",
+      "observation_date": "2026-10-01",
+      "note": "Latest snapshot collected locally",
+      "pit_safe_history": false,
+      "vintage": "retrieved:2026-11-23T15:34:23+00:00"
+    },
+    "macro.SOFR": {
+      "value": 3.92,
+      "unit": "source_units",
+      "source": "FRED",
+      "observation_date": "2026-11-20",
+      "note": "Latest snapshot collected locally",
+      "pit_safe_history": false,
+      "vintage": "retrieved:2026-11-23T15:34:23+00:00"
+    },
+    "macro.VIXCLS": {
+      "value": 35.89,
+      "unit": "source_units",
+      "source": "FRED",
+      "observation_date": "2026-11-20",
+      "note": "Latest snapshot collected locally",
+      "pit_safe_history": false,
+      "vintage": "retrieved:2026-11-23T15:34:24+00:00"
+    },
+    "macro.BAMLH0A0HYM2": {
+      "value": 3.76,
+      "unit": "source_units",
+      "source": "FRED",
+      "observation_date": "2026-11-20",
+      "note": "Latest snapshot collected locally",
+      "pit_safe_history": false,
+      "vintage": "retrieved:2026-11-23T15:34:24+00:00"
+    },
+    "macro.CPIAUCSL": {
+      "value": 337.476,
+      "unit": "source_units",
+      "source": "FRED",
+      "observation_date": "2026-10-01",
+      "note": "Latest snapshot collected locally",
+      "pit_safe_history": false,
+      "vintage": "retrieved:2026-11-23T15:34:25+00:00"
+    },
+    "macro.UNRATE": {
+      "value": 4.1,
+      "unit": "source_units",
+      "source": "FRED",
+      "observation_date": "2026-10-01",
+      "note": "Latest snapshot collected locally",
+      "pit_safe_history": false,
+      "vintage": "retrieved:2026-11-23T15:34:25+00:00"
+    },
+    "macro.INDPRO": {
+      "value": 103.3954,
+      "unit": "source_units",
+      "source": "FRED",
+      "observation_date": "2026-10-01",
+      "note": "Latest snapshot collected locally",
+      "pit_safe_history": false,
+      "vintage": "retrieved:2026-11-23T15:34:26+00:00"
+    },
+    "macro.GDPC1": {
+      "value": 24611.077,
+      "unit": "source_units",
+      "source": "FRED",
+      "observation_date": "2026-07-01",
+      "note": "Latest snapshot collected locally",
+      "pit_safe_history": false,
+      "vintage": "retrieved:2026-11-23T15:34:26+00:00"
+    },
+    "macro.DTWEXBGS": {
+      "value": 122.6503,
+      "unit": "source_units",
+      "source": "FRED",
+      "observation_date": "2026-11-13",
+      "note": "Latest snapshot collected locally",
+      "pit_safe_history": false,
+      "vintage": "retrieved:2026-11-23T15:34:27+00:00"
+    },
+    "macro.yield_curve_10y_minus_2y": {
+      "value": 0.28,
+      "unit": "percentage_points",
+      "source": "FRED_derived",
+      "observation_date": "2026-11-19",
+      "note": "Dates: 2026-11-19 and 2026-11-19"
+    },
+    "macro.yield_10y_change_20_obs": {
+      "value": -0.09,
+      "unit": "percentage_points",
+      "source": "FRED_derived",
+      "observation_date": "2026-11-19",
+      "note": ""
+    },
+    "macro.cpi_yoy": {
+      "value": 4.080556,
+      "unit": "%",
+      "source": "FRED_derived",
+      "observation_date": "2026-10-01",
+      "note": "Compared with 2025-09-01"
+    },
+    "macro.unemployment_change_3obs": {
+      "value": 0.0,
+      "unit": "percentage_points",
+      "source": "FRED_derived",
+      "observation_date": "2026-10-01",
+      "note": "Compared with 2026-07-01"
+    }
+  },
+  "events": [
+    {
+      "event_id": "story:c92a2c62ccdd95ea878552a5",
+      "entity": "NVDA",
+      "event_type": "candidate_event",
+      "event_kind": "export_control",
+      "topic": "policy",
+      "relevance": 0.4157,
+      "title": "US Approved Nvidia, AMD AI Chip Sales to China - marketscreener.com",
+      "published_date": "2026-11-20",
+      "event_date": null,
+      "evidence_level": "headline_only",
+      "article_count": 1,
+      "publishers": 1,
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPRWlZM2JZV1hjNTR1Z0h3VkNCTEdsd2NOTVlzRUROZ25kak8yNS02YXVzTGZMaVkxOWVsVndHMFNyM0hDb09KOXVvRUZ3bV9ISk16T2dmZk9OVF84SXZjT0dhdlUzMnpvY0NrYXE5cW5Ia2tBYmhFWHdZSXJ1dGd0T0t5MzZ1M2JIVU9EYnFiMThBS1gzbHYwNGFzNTVESHc?oc=5"
+    },
+    {
+      "event_id": "story:efd7111dbea8080983af4991",
+      "entity": "NVDA",
+      "event_type": "candidate_event",
+      "event_kind": "supply_change",
+      "topic": "supply",
+      "relevance": 0.7142,
+      "title": "Nvidia halts China AI chip shipments despite US approval - Fox Business",
+      "published_date": "2026-11-18",
+      "event_date": null,
+      "evidence_level": "headline_only",
+      "article_count": 1,
+      "publishers": 1,
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPN0tMbGRXeHdsQzU3VVpGR3FOeS0wUE5WRzRnbDdzX0RlNFNHUmRYRmJ6WTBqQldNclNmV05rY0dsSFNQMkd5aUhKbm9qYVRpSEpPSDhERFo0UXlHNnZjTWdQVzFzMWpiTHJtRUM3QmxGZzk3QXRKRnN3NGxRQ0U0MEotenhoVGNNbDlFak5yWDU0c3dJVkhrQm5kamFOVUHSAaQBQVVfeXFMTkJDZlFGbmpweW1JSFV5dzhYcmNHR2dfWERZV05rcTNwcjVyYld4bW81T2kwOC1MVGFtbExqTVdJeVpGNUx3NGlWTHU4RnJNMWlvdjNwVHFNSjVBLWVRZG8weGduV0JlQ0NGdUR0OGJUT0F4OEo1NmtXQ1pzX21UaXJMYWhyMzdoSHlNSkJ0U0NvaVFrci1vbmdvdHZnSXZfYVlmaDY?oc=5"
+    },
+    {
+      "event_id": "story:3f42005f639ef1ae9367b0d7",
+      "entity": "NVDA",
+      "event_type": "candidate_event",
+      "event_kind": "supply_change",
+      "topic": "supply",
+      "relevance": 0.5663,
+      "title": "Nvidia halts AI chip shipments to China amid US export controls - Crypto Briefing",
+      "published_date": "2026-11-18",
+      "event_date": null,
+      "evidence_level": "headline_only",
+      "article_count": 1,
+      "publishers": 1,
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPc2VNUUtNSGd1Nk1TbXZaWmFuYlhESUV0UlRXOWNXSGR3RzVQbGNaX1BIRjZOYVR4ZFdjelR1VEJ5YWN3b3g0azJ3d3RVLTVtQ012aTltNDh1LUd0Vy05WFhoWlV0YUNsMVNiREdkLU92QUhOWjcxbllaTk12cnd1Z0dHR01kbHZ5RTJveF9GX1JsY0ptX1E?oc=5"
+    },
+    {
+      "event_id": "story:f85d8a535caa358833f1ec0f",
+      "entity": "NVDA",
+      "event_type": "candidate_event",
+      "event_kind": "leadership_change",
+      "topic": "leadership",
+      "relevance": 1.0,
+      "title": "Nvidia is abandoning China after Jensen Huang\u2019s ouster - TechCrunch",
+      "published_date": "2026-11-17",
+      "event_date": null,
+      "evidence_level": "headline_only",
+      "article_count": 1,
+      "publishers": 1,
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNdnRIYmFRMXJud2Y0bDNwTjVVSUlBN1FKNTNqMWhib1UxVHhqME1faU43TWluTWRlbEp4Q0RaRkF3VVNqRFlmc3BoX21xQ1Fob0EyX0w3ZmYwSElKUjlYNDJ1WkVCRGZtZnVSdDRhQWVid1F2Mzd0ZFpITzhFb1FwSnZTZUpPZ1VCbHpfRTY4Nl9iQQ?oc=5"
+    },
+    {
+      "event_id": "story:21ef368e29b4fbe2a358bb34",
+      "entity": "NVDA",
+      "event_type": "candidate_event",
+      "event_kind": "earnings_report",
+      "topic": "earnings",
+      "relevance": 0.9316,
+      "title": "NVIDIA Announces Financial Results for Third Quarter Fiscal 2027 - NVIDIA Newsroom",
+      "published_date": "2026-11-17",
+      "event_date": null,
+      "evidence_level": "headline_only",
+      "article_count": 2,
+      "publishers": 2,
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNS1NfbkFJSF9aUlBlMkphNjFXMERWTUluUWdsNjQxajFFbjdEdEJHU0FwRU1USGh2MkVWMUYtNDRFNU1qVHlRSzNyQ2ZUQXZuY2M4bWhmdHVaczZqXzJWaExTVXVIQlIyVWNQMUZsV09Ua0F1UDJ5Wkg0engwakZkbDdkaGRTOHZpN200clNRVXR5QXZRNXo0NDlBaVZJdDE0?oc=5"
+    },
+    {
+      "event_id": "story:af0ff7e8677f48ded485419c",
+      "entity": "NVDA",
+      "event_type": "candidate_event",
+      "event_kind": "material_product_launch",
+      "topic": "product",
+      "relevance": 0.1969,
+      "title": "NVIDIA Announces Rubin HPC \u2014 A New GPU to Accelerate Agents for Science, Engineering and Analytics - NVIDIA Blog",
+      "published_date": "2026-11-16",
+      "event_date": null,
+      "evidence_level": "headline_only",
+      "article_count": 1,
+      "publishers": 1,
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE45VUN4TFNYSi04aUh5dFJOTUNGRUYtbnFrVGI1NkVPaTRibDludFZST2JYd29ETkQ4Y0xJUURqcmNYWERkajZKZ0JZSFRUQ2RmSWc?oc=5"
+    },
+    {
+      "event_id": "story:22c510eeb37b4b70fac4767a",
+      "entity": "NVDA",
+      "event_type": "candidate_event",
+      "event_kind": "leadership_change",
+      "topic": "leadership",
+      "relevance": 1.0,
+      "title": "Nvidia ousts CEO following extramarital affairs; Whoop launches social network; United Airlines blocks AI-powered travel bookings - Campaign US",
+      "published_date": "2026-11-13",
+      "event_date": null,
+      "evidence_level": "headline_only",
+      "article_count": 1,
+      "publishers": 1,
+      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQTHFZQlRGTVhLbVZ1cjlfUjZ5Q0lORVdnQUFYbzRkOTUzQVctN2s1QVF5MFloQnZtaVZEcXM3NTBMbmMweWJtSjEzUEl1TFc3ZjdNdzlwbkZ6Uk5manRBM29UNGFfcXBLYi1VSkFCRm9NTF9HMU53VGUxcjlBYWtKd194ejgzcTZ4MWwtZ05pNTRySlNRLU95NVpoZldHcnlwVWRGUUxmMDB2WElpVE5MYXd0RV90b1gyVVVaMk1Ibkd6NHZoVnJ5N0lJMzNxVDJ1Zy1lQjRxUFRwTVplS3M2cFE1M3U5a2lmLU5HZFdBc1ZuRkkwZ0k1bWc4NTBaRnZwcHc?oc=5"
+    },
+    {
+      "event_id": "story:bede03d656ec67552a8bf71b",
+      "entity": "NVDA",
+      "event_type": "candidate_event",
+      "event_kind": "material_product_launch",
+      "topic": "product",
+      "relevance": 1.0,
+      "title": "Google Cloud and NVIDIA unveil Vera Rubin AI systems and new sovereign cloud tools - EdTech Innovation Hub",
+      "published_date": "2026-10-28",
+      "event_date": null,
+      "evidence_level": "headline_only",
+      "article_count": 1,
+      "publishers": 1,
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPUkxHUjZ2YVpiSUFiQktPemJQdG1SOTBFNEpEWUtZM1JMcXdmQmkzNXJJbjZnM0RBNmQ3TnVlZms3SE5KWDlsenlnZFpSTEZnN1djRnRLLUFqbjAzeEZwTjdPcjlTNk9rRzR4Uy12RjdkdlV1RUV5amJ3SllqUm1fc1pOcmFhUnc1TVJBa1cyUXAzR2lnUExIbmVGdlNzX1duUFczTVQwYWVNalI5RlR2dVhkMGJVSS1wbnJSbVV4Rk8?oc=5"
+    },
+    {
+      "event_id": "story:67fb404b807c32adde15b1b2",
+      "entity": "NVDA",
+      "event_type": "candidate_event",
+      "event_kind": "material_product_launch",
+      "topic": "product",
+      "relevance": 0.5891,
+      "title": "[Today's Signal] Microsoft Unveils Maia 300 AI Chip to Reduce Nvidia Dependence - Korea IT Times",
+      "published_date": "2026-10-13",
+      "event_date": null,
+      "evidence_level": "headline_only",
+      "article_count": 1,
+      "publishers": 1,
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4xbnFadWh2Qk9sRW44WmxveDdBSUZDY0N5ajFCUnY1U0Qwc0tnc0lETXNkRFZVeHpNZW9Qd0wzNkQ0Um9VVV9ZUGlyMWphb2hvZ1hMWW5jbGEwV1VYem5CWl96T19PMzdwY1Nvb3N2TXA?oc=5"
+    },
+    {
+      "event_id": "story:a0df26be82a61524dafc7b5d",
+      "entity": "NVDA",
+      "event_type": "candidate_event",
+      "event_kind": "material_product_launch",
+      "topic": "product",
+      "relevance": 0.5318,
+      "title": "Huawei speeds up launch of new AI chip to take on Nvidia - The Straits Times",
+      "published_date": "2026-09-17",
+      "event_date": null,
+      "evidence_level": "headline_only",
+      "article_count": 1,
+      "publishers": 1,
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZjkwT2FZRFRsdUw5Q2xwcE85TDU3VkJ3QnBHaU93TFY3UkxibFV3NzFXMTU2MWtLVmFjaUdZbXBiYjZiRVpHZHh2eU1hX1YtZXp5ek9ycE16Sk9mUHhpc0ZPMTNQa2VaY2ZtdUtkNlJqLV9MMGMwSGJ6U0xsNzRfb0M0ZG8xdktDdjYyUUVZQlRYVHAwZ2Q1Sm1B?oc=5"
+    },
+    {
+      "event_id": "story:5b939ed8b48461ff36462e1f",
+      "entity": "NVDA",
+      "event_type": "candidate_event",
+      "event_kind": "earnings_report",
+      "topic": "earnings",
+      "relevance": 0.9143,
+      "title": "NVIDIA Announces Financial Results for Second Quarter Fiscal 2027 - NVIDIA Newsroom",
+      "published_date": "2026-08-26",
+      "event_date": null,
+      "evidence_level": "headline_only",
+      "article_count": 1,
+      "publishers": 1,
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOcjZPeVV6eC01Z2tWOHlyVEhmMG9uZDgyaXdvVTV3MVVMWGdKVVhJdlNiRHBvejd0UnlSNFJfTFA4dXAxUk9fVi1RQ2h2VU1kd2FkSUoydEJheDVMNWRnYUdMa2RFcG8zcTROTl9ZX1lJQ0tRU1VZR2pkQjFRdEtkM0tpUUlOcXhsYTFGcGY5RHFQYWZyNkh6LXVCSmN0Y1J3WWc?oc=5"
+    },
+    {
+      "event_id": "story:f50fb6d4a4c0323eaa540f52",
+      "entity": "NVDA",
+      "event_type": "candidate_event",
+      "event_kind": "export_control",
+      "topic": "policy",
+      "relevance": 0.9084,
+      "title": "Nvidia Starts H200 AI Chip Shipments to China as US Approves Limited Exports - Yahoo Finance",
+      "published_date": "2026-07-15",
+      "event_date": null,
+      "evidence_level": "headline_only",
+      "article_count": 1,
+      "publishers": 1,
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQRU9aRDRjNTZmbEx3NC1lTTdXaHZKN1BBRGFoZFJOWFlvZVFoNEd0VjV0VVU1V2pUWmVSLWhKVlhBV2ZuanFCN29rMUhnYnBTa3JWZk92c1RmU0RJcWlCM3RudmJ5el9ESGVtWUFHRlF0YjZWM1ZjVnk5YXJrdmhIbzBzLXJURjhUM3hQdUY0Y29uMTM5?oc=5"
+    },
+    {
+      "event_id": "story:864fb7f268fe372bdc6b376b",
+      "entity": "NVDA",
+      "event_type": "candidate_event",
+      "event_kind": "material_product_launch",
+      "topic": "product",
+      "relevance": 1.0,
+      "title": "In an unusual weekend announcement, US tells companies to stop passage of Nvidia's Blackwell AI chips to - The Times of India",
+      "published_date": "2026-06-05",
+      "event_date": null,
+      "evidence_level": "headline_only",
+      "article_count": 1,
+      "publishers": 1,
+      "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxPc2ZJMmx1QnhBSm1tOTBaTmYybjVXU3NiRFp5anFvZzgzcHhRM081RlN1emFrc3VNRlk2RjZZOFRqcjRWUnFQWHhyZWJWcVJ4WmY5ejYtUHo1UFV3dHgwcUVtVDVxeVo2RHVvYkpIQy03RjNoN0YzaWtsQWRSVGdGRDB5NGFaZ3BXWXQ2TTBlMG0yZ0F4UnkwQTJOUTRuWVBpT3RjdzRVdTgzblJFTmtxeGx3VjVZU0F0YnlrZVMtUnh5aEhreVBIUzlJMHJ0enk1cnFJbnk1cWdsX3k4VjdPWnRDYnplQTZadnJtSWFTUzE2azh0WlhtVGk5UFRnNDF0YnpRYjZXbE5EU1lEc1d6UHZYa1FTOGp6c3k2X2tJMjd0Y00wYmRR0gGsAkFVX3lxTE5OaTJWZ3lpekkxYzJvaHFlT1FUT0tNSExIeW9ib1FPSUx6NTZTbjBoSlR4ZXZNckx0a0ptaDdrTWJBSDY1NENCa3Z5S0JmZndqOWlMZDJIcDFsUll3VkZxYTFJWURIMURWWDJSeWhscGhaNFhtOFo3dDVqcFo3c19WTlQ1WU0tTk5aTkdHRmthNEpBYms5NV9ZUGhuZlMxQ0l1eVd2SXVwZzB6NkJ6dkZDTFNMUFB0MmVtNVJPR2ZzT2JUWW5vencwNTBBdmpxZXVnUDdlN1BFTEFFSjJtLUFfRUR3ZlZaY1llT2FxMl90UTNzR2hKWHFZM1hKZjJuZEdYeUcwVndpdHBlMHZHQVNybXhjUE9pZFBjTGY0OERqYURPb2tZLWppOVVSNg?oc=5"
+    },
+    {
+      "event_id": "story:eb56a81945f8a7fc53729331",
+      "entity": "NVDA",
+      "event_type": "candidate_event",
+      "event_kind": "supply_change",
+      "topic": "supply",
+      "relevance": 1.0,
+      "title": "US takes step to halt Nvidia AI chip shipments to Chinese firms outside China - Reuters",
+      "published_date": "2026-06-01",
+      "event_date": null,
+      "evidence_level": "headline_only",
+      "article_count": 1,
+      "publishers": 1,
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPbURTRGdXd0FJdXdDeHdxbHFpdWdiSUZ4eG0tZ1E1UmVOSHpZbnpiNEhweC1HclNuZkt1bmd2RVowVnRvZnliTjktcGNkb3JENmRXTVJqN3lXTWNnWE5zWjV4R0dqU050Z2p2ZnJxb1N1ZTlhci0tUndRbFNPdVctOVFNM2pWcUtNZExrSFV6cjhhV2VLSGtQWTRLbTNxZjdtNFJjVTQzS0YtOXNFQWllVUJrS2dGSkxpTG4w?oc=5"
+    },
+    {
+      "event_id": "story:b59161575e898e8a54b28bc7",
+      "entity": "NVDA",
+      "event_type": "candidate_event",
+      "event_kind": "material_product_launch",
+      "topic": "product",
+      "relevance": 0.8987,
+      "title": "Nvidia announces new AI chip for personal computers - BBC",
+      "published_date": "2026-06-01",
+      "event_date": null,
+      "evidence_level": "headline_only",
+      "article_count": 2,
+      "publishers": 1,
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBGOUR1ZWt4cjBrc2hua05UUThBNFkzRVFyYUZ5NU9uRzFjQjlJWmZBX2ZESk43eUNzSURoN041QUhSWGM4ZXBLRVhKVmV6UXlWcUkyTE9UVUVzdw?oc=5"
+    },
+    {
+      "event_id": "story:543997a217b26ec8c3c16015",
+      "entity": "NVDA",
+      "event_type": "candidate_event",
+      "event_kind": "material_product_launch",
+      "topic": "product",
+      "relevance": 0.7898,
+      "title": "Microsoft, Dell, and HP stocks rise as Nvidia announces new AI chip for personal computers - Yahoo Finance",
+      "published_date": "2026-06-01",
+      "event_date": null,
+      "evidence_level": "headline_only",
+      "article_count": 1,
+      "publishers": 1,
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOV0tIbERXS1B6VTFHZm1nbmVSYlVoM1JrQmRNaGRYR2V2MUxlN0ozYUdHVy1PSG9hWlFVdlFoNk16WXZKZkxfVEE0OXFXNzh3cVdCY3ZjN21Pa2szcTNkYXFuUGVEY2JVcUVjQmIzMW4tbXVvcjNIeDZZTm9YVFpTaGhaVFZPQ1JZNURKR0t5Q0NSams3Y3dpaUh5d29DWEtuWmFpTFd2QXk5aW9vSnozUWlUVzRmV1Y2c0oyUF91eXU0ekljSElBcHl5N3Q3aURwMlhjMXFoYmNxaU1ybkdDMVZWbXVLUVU?oc=5"
+    },
+    {
+      "event_id": "story:ba5873c69882de2d4cde7e28",
+      "entity": "NVDA",
+      "event_type": "candidate_event",
+      "event_kind": "supply_change",
+      "topic": "supply",
+      "relevance": 0.7942,
+      "title": "U.S. takes step to halt Nvidia AI chip shipments to Chinese firms outside China - CNBC",
+      "published_date": "2026-05-31",
+      "event_date": null,
+      "evidence_level": "headline_only",
+      "article_count": 1,
+      "publishers": 1,
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPbjhnRnlwT00zMDNzTk9tSU03LUlUNGZra1JKMWIxVFJWWEt5dXhxbkJSbm93TDhZY21FT2lrLXI0ZXd1Z1NNNER2ZXBJX2xLUllrVUFkUnZOU0RSYlk1dUNTSEtnTGpTaEhrWXJTMjh5Vl9ENXZHY2ljY043MGI0a2VCWlkxZE9VRjRxVTZiRW1wVmg0UHdiREFsUUVxdTZKRjJRSVRxSGpkUTJVVFJ6bUdubVrSAboBQVVfeXFMTXF0VE9xWmRWVDIyM0JudDVTS2pYd0lkQmJpLUhITUs5cnZSaVJNd1RudVBuZV9ZZFp5WTRCa3ZjTFoxZlNDSjllNGZabWdvX0VISTFDQm1XeVNpQU9Da00zdnNKVC1tTUJucFh2NE93V21Idk4tejdjTmRDaTBkcVFIdWxIT2hEQ0tTWUV6VDhoQ1pJUF9EZmhKWlUtR1lEQjVqQXA0dDRjV0pWZkZ5LWxZN2Z3Znc5eGVn?oc=5"
+    },
+    {
+      "event_id": "story:05a730df45c5caee03655d0c",
+      "entity": "NVDA",
+      "event_type": "candidate_event",
+      "event_kind": "earnings_report",
+      "topic": "earnings",
+      "relevance": 0.9226,
+      "title": "NVIDIA Announces Financial Results for First Quarter Fiscal 2027 - NVIDIA Newsroom",
+      "published_date": "2026-05-20",
+      "event_date": null,
+      "evidence_level": "headline_only",
+      "article_count": 1,
+      "publishers": 1,
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPdC1rUGZycU5DWDhBdkJvNTYyeGl1d0lyV2J2VFlRRkdNZno4d0dWRE1QbHNGc2JOQ1NqUkNQZXA2XzMtTUp6d1hwOVc1RXhsY0p5WnpPX3NCcTFYYjNYS0dOeUlnYXNwWTlBQkNhT016MUZIeUx6b2d5VUJYLTFOSnBIRFY1U2Q2X3hBTmdlY2VwNUlHYlJ1eDJZSFZOZ1RJ?oc=5"
+    },
+    {
+      "event_id": "story:47686944e1b8c2bf8a12aafc",
+      "entity": "NVDA",
+      "event_type": "candidate_event",
+      "event_kind": "supply_change",
+      "topic": "supply",
+      "relevance": 1.0,
+      "title": "[News] SK hynix Starts Mass Production of 192GB SOCAMM2, Tapping 1c DRAM and NVIDIA Rubin Optimization - TrendForce",
+      "published_date": "2026-04-20",
+      "event_date": null,
+      "evidence_level": "headline_only",
+      "article_count": 2,
+      "publishers": 2,
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNalQtRUlUSnRTdUl5UmJ6UVFGWG83U0lEbUVTVE5qQnJ0bU8zeEJpVUJBM1RfUWhDTnM3NlBra0NQVTZCQUQzS0h6X3N4Z2wyLVlxQy1jOFdYNlZXdVZGbnhtVThjU3EwTlhYR29DUVB6N1VUbklBTlYxakhHUmMxR2ZpWGFkRW9LSW5QQlRIUmNIN09YVTgtYUpSQ3dlclc0bmgxeWFiNGJDa1FhcnFmOGpnaVE0X3RQam55ZzR2RlhmRTliM1VyZVVpTHM3R3lhSUFzSEpLdnBaTmM?oc=5"
+    },
+    {
+      "event_id": "story:0e2e119a9d5cb85f89f1c783",
+      "entity": "NVDA",
+      "event_type": "candidate_event",
+      "event_kind": "material_product_launch",
+      "topic": "product",
+      "relevance": 0.658,
+      "title": "Nvidia Announces $2 Billion Investment in Marvell to Advance AI Chip Collaboration - MLQ.ai",
+      "published_date": "2026-03-31",
+      "event_date": null,
+      "evidence_level": "headline_only",
+      "article_count": 1,
+      "publishers": 1,
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOYjRhZUdDODhZRnhHSUJvOHlfNDlON1pDMEZSUmR1dXhnNVRyRFpiQU5jQll0MWo0M3lKYVNNcDlVa2RGT2pIbkZXZVJ0SDNELVNieW4wb18zR0xraFR6NjFNcE5vNnpCZjR5Xzd1VkhCMVZHVHkxOE5kR1VKOGxxOVJFYVR5ZVhNWk03U3hzWjZCLWRSQ3lFTTFJd1o0MjJnYzFxUw?oc=5"
+    },
+    {
+      "event_id": "story:4f43bf5aa2589e82c0d85151",
+      "entity": "NVDA",
+      "event_type": "candidate_event",
+      "event_kind": "material_product_launch",
+      "topic": "product",
+      "relevance": 0.8364,
+      "title": "Nvidia announces Vera Rubin Space-1 chip system for orbital AI data centers - CNBC",
+      "published_date": "2026-03-16",
+      "event_date": null,
+      "evidence_level": "headline_only",
+      "article_count": 1,
+      "publishers": 1,
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQb3U2OHNHc2dvb3JubzRfN25maFFlaGViYk1FQXVnclFVY0d3SzMzTFR4YzUtSkdzTENlbHNrRThqdnZ4M3Q0cEVWc2VueEVPUFdCVEZiczBmYU9raG9MU3ZGZHdpdFpVWGFCWlNzYjFMNHlaTHJZTEdjU1JWcFk1ZThwbWVSZ9IBiwFBVV95cUxQbHFxY3VudVFtOTZad0puTHc3UlVqNFM1MHBaMkU5NHduR1R3V1FXT3hTVEhib2NyM2JaelJnQUdadllRSGMyY2hlOWx4TmFsbnF2bWVSRlZDQjRoa2Q3cVJMcDgtUjN6aDRkWmtZbTQ2NkhHTDl1eldxR3BqbUNqc3EyaTVCNEZwNUww?oc=5"
+    },
+    {
+      "event_id": "story:3bc26fa467cd48f4efee2837",
+      "entity": "NVDA",
+      "event_type": "candidate_event",
+      "event_kind": "supply_change",
+      "topic": "supply",
+      "relevance": 0.8472,
+      "title": "Nvidia halts H200 production as China backs Huawei AI chips - Asia Times",
+      "published_date": "2026-03-10",
+      "event_date": null,
+      "evidence_level": "headline_only",
+      "article_count": 1,
+      "publishers": 1,
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNSG1weGxYZG5URDRRMVE1UEVraDJfOEJCWXc0cGQ3QnhTaGwwV1hBSjhSUGs2VUtEMnJFOThfVEZZaGRVa013ZldTVDZPWURkbmlsMTNhZkxRUmNROGZFQm1WNmdlUW9Ba1hoM3NKRUJNMmtoMmNNWGhUYUtQdk56VWotZFpCZDA5S252c1FwNkstNE0y?oc=5"
+    },
+    {
+      "event_id": "story:ca5861d32a4b0b1fca0c0e39",
+      "entity": "NVDA",
+      "event_type": "candidate_event",
+      "event_kind": "earnings_report",
+      "topic": "earnings",
+      "relevance": 0.9448,
+      "title": "NVIDIA Announces Financial Results for Fourth Quarter and Fiscal 2026 - NVIDIA Newsroom",
+      "published_date": "2026-02-25",
+      "event_date": null,
+      "evidence_level": "headline_only",
+      "article_count": 1,
+      "publishers": 1,
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOTlZ3eURLTmdvaFlhVjRTR3d3TE5qSzBTSlhEN0tnRjJNQm9YSF9jOXpfaldkTzZ0OEpxV2JfY3NMZzE2ZWowcVFERk9RMzJucWJqbS01YmJlb0Q5Z0V6TXhKdXFUZHB1aFRvQ2pjdERKTUI5bXFYbGI3YkNiRDFkUHNjQnhjeXRuazVVUEVsUW9tOXUwTHVaNWtTVjcxdExYRGJQU093?oc=5"
+    },
+    {
+      "event_id": "story:6f01a165078b903f8b1939ea",
+      "entity": "NVDA",
+      "event_type": "candidate_event",
+      "event_kind": "export_control",
+      "topic": "policy",
+      "relevance": 0.4616,
+      "title": "US approves Nvidia H200 chip exports to China with some conditions - Reuters",
+      "published_date": "2026-01-13",
+      "event_date": null,
+      "evidence_level": "headline_only",
+      "article_count": 1,
+      "publishers": 1,
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPUjRoWm1vcU9HTUZ3QWJBa3lNQnp4bW1MSFFDc2xFNEFONnAtV1hQem96eVo5Y2VwVXNPeFZFbGgtUHk1dGhGOEVsV0FRNm8xTko2ZE5LckpvRTRxa0xDa3piOUVoU3ZxLTRycnNURDRjR3RJQmVMZWNwTjF5N3dRSjhLTUFoeXlrTGd0MzRCWkJGdFJQbGUtR2ltbUtDWWFEVEcyS0VXU3YyZw?oc=5"
+    },
+    {
+      "event_id": "story:504dd59c673fe3c1ba67a08c",
+      "entity": "NVDA",
+      "event_type": "candidate_event",
+      "event_kind": "export_control",
+      "topic": "policy",
+      "relevance": 0.3611,
+      "title": "U.S. approves Nvidia H200 chip exports to China with some conditions - NBC News",
+      "published_date": "2026-01-13",
+      "event_date": null,
+      "evidence_level": "headline_only",
+      "article_count": 1,
+      "publishers": 1,
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOQU9naE1GOU4xcUZfY3phYjRsTFVTemctWFpBSlFCTFNKUWZFUGFDTWh5TlVjb3lpSDhrWTFkS0JpQUY2QlNSYktBaG9mM3hGUnd6UjRuUUtabi15bzYteGY2Rk1nb2NiMjF2VTA0LXY1cGMtSDBBZjRMWVVTTllheDFvdHVxaDBpY3IxWHRxZXVKaXVpdGMxRHpWY25qSnNt?oc=5"
+    }
+  ],
+  "coverage": {
+    "features": 65,
+    "recent_events": 25,
+    "price_tickers": 4,
+    "macro_series": 11,
+    "entity_quarterly_revenue": true,
+    "raw_news_articles": 13600,
+    "distinct_event_candidates": 72
+  },
+  "news_evidence_mode": "legacy_headline_candidates",
+  "filing_events": [
+    {
+      "event_id": "sec:0001045810-26-000090",
+      "entity": "NVDA",
+      "event_type": "filing",
+      "title": "NVDA 8-K: 8-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000090/nvda-20261122.htm",
+      "observed_at": "2026-11-23T00:00:00+00:00",
+      "available_at": "2026-11-25T00:00:00+00:00",
+      "source": "sec_submissions"
+    },
+    {
+      "event_id": "sec:0001045810-26-000088",
+      "entity": "NVDA",
+      "event_type": "filing",
+      "title": "NVDA 8-K: 8-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/nvda-20261117.htm",
+      "observed_at": "2026-11-17T00:00:00+00:00",
+      "available_at": "2026-11-19T00:00:00+00:00",
+      "source": "sec_submissions"
+    },
+    {
+      "event_id": "sec:0001045810-26-000082",
+      "entity": "NVDA",
+      "event_type": "filing",
+      "title": "NVDA 8-K: 8-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000082/nvda-20261111.htm",
+      "observed_at": "2026-11-12T00:00:00+00:00",
+      "available_at": "2026-11-14T00:00:00+00:00",
+      "source": "sec_submissions"
+    },
+    {
+      "event_id": "sec:0001045810-26-000078",
+      "entity": "NVDA",
+      "event_type": "filing",
+      "title": "NVDA 8-K: 8-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000078/nvda-20260902.htm",
+      "observed_at": "2026-09-03T00:00:00+00:00",
+      "available_at": "2026-09-05T00:00:00+00:00",
+      "source": "sec_submissions"
+    },
+    {
+      "event_id": "sec:0001045810-26-000073",
+      "entity": "NVDA",
+      "event_type": "filing",
+      "title": "NVDA 8-K: 8-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000073/nvda-20260826.htm",
+      "observed_at": "2026-08-26T00:00:00+00:00",
+      "available_at": "2026-08-28T00:00:00+00:00",
+      "source": "sec_submissions"
+    },
+    {
+      "event_id": "sec:0001045810-26-000075",
+      "entity": "NVDA",
+      "event_type": "filing",
+      "title": "NVDA 10-Q: 10-Q",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/nvda-20260726.htm",
+      "observed_at": "2026-08-26T00:00:00+00:00",
+      "available_at": "2026-08-28T00:00:00+00:00",
+      "source": "sec_submissions"
+    },
+    {
+      "event_id": "sec:0001045810-26-000069",
+      "entity": "NVDA",
+      "event_type": "filing",
+      "title": "NVDA 8-K: 8-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000069/nvda-20260817.htm",
+      "observed_at": "2026-08-17T00:00:00+00:00",
+      "available_at": "2026-08-19T00:00:00+00:00",
+      "source": "sec_submissions"
+    },
+    {
+      "event_id": "sec:0001045810-26-000060",
+      "entity": "NVDA",
+      "event_type": "filing",
+      "title": "NVDA 8-K: 8-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000060/nvda-20260628.htm",
+      "observed_at": "2026-07-02T00:00:00+00:00",
+      "available_at": "2026-07-04T00:00:00+00:00",
+      "source": "sec_submissions"
+    },
+    {
+      "event_id": "sec:0001045810-26-000056",
+      "entity": "NVDA",
+      "event_type": "filing",
+      "title": "NVDA 8-K: 8-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000056/nvda-20260624.htm",
+      "observed_at": "2026-06-30T00:00:00+00:00",
+      "available_at": "2026-07-02T00:00:00+00:00",
+      "source": "sec_submissions"
+    },
+    {
+      "event_id": "sec:0001193125-26-275783",
+      "entity": "NVDA",
+      "event_type": "filing",
+      "title": "NVDA 8-K: 8-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000119312526275783/d48176d8k.htm",
+      "observed_at": "2026-06-18T00:00:00+00:00",
+      "available_at": "2026-06-20T00:00:00+00:00",
+      "source": "sec_submissions"
+    },
+    {
+      "event_id": "sec:0001045810-26-000051",
+      "entity": "NVDA",
+      "event_type": "filing",
+      "title": "NVDA 8-K: 8-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000051/nvda-20260520.htm",
+      "observed_at": "2026-05-20T00:00:00+00:00",
+      "available_at": "2026-05-22T00:00:00+00:00",
+      "source": "sec_submissions"
+    },
+    {
+      "event_id": "sec:0001045810-26-000052",
+      "entity": "NVDA",
+      "event_type": "filing",
+      "title": "NVDA 10-Q: 10-Q",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000052/nvda-20260426.htm",
+      "observed_at": "2026-05-20T00:00:00+00:00",
+      "available_at": "2026-05-22T00:00:00+00:00",
+      "source": "sec_submissions"
+    },
+    {
+      "event_id": "sec:0001045810-26-000028",
+      "entity": "NVDA",
+      "event_type": "filing",
+      "title": "NVDA 8-K: 8-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000028/nvda-20260507.htm",
+      "observed_at": "2026-05-08T00:00:00+00:00",
+      "available_at": "2026-05-10T00:00:00+00:00",
+      "source": "sec_submissions"
+    },
+    {
+      "event_id": "sec:0001045810-26-000026",
+      "entity": "NVDA",
+      "event_type": "filing",
+      "title": "NVDA 8-K: 8-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000026/nvda-20260424.htm",
+      "observed_at": "2026-04-27T00:00:00+00:00",
+      "available_at": "2026-04-29T00:00:00+00:00",
+      "source": "sec_submissions"
+    },
+    {
+      "event_id": "sec:0001045810-26-000024",
+      "entity": "NVDA",
+      "event_type": "filing",
+      "title": "NVDA 8-K: 8-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000024/nvda-20260302.htm",
+      "observed_at": "2026-03-06T00:00:00+00:00",
+      "available_at": "2026-03-08T00:00:00+00:00",
+      "source": "sec_submissions"
+    },
+    {
+      "event_id": "sec:0001045810-26-000019",
+      "entity": "NVDA",
+      "event_type": "filing",
+      "title": "NVDA 8-K: 8-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000019/nvda-20260225.htm",
+      "observed_at": "2026-02-25T00:00:00+00:00",
+      "available_at": "2026-02-27T00:00:00+00:00",
+      "source": "sec_submissions"
+    },
+    {
+      "event_id": "sec:0001045810-26-000021",
+      "entity": "NVDA",
+      "event_type": "filing",
+      "title": "NVDA 10-K: 10-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm",
+      "observed_at": "2026-02-25T00:00:00+00:00",
+      "available_at": "2026-02-27T00:00:00+00:00",
+      "source": "sec_submissions"
+    },
+    {
+      "event_id": "sec:0001045810-26-000003",
+      "entity": "NVDA",
+      "event_type": "filing",
+      "title": "NVDA 8-K: 8-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000003/nvda-20260120.htm",
+      "observed_at": "2026-01-23T00:00:00+00:00",
+      "available_at": "2026-01-25T00:00:00+00:00",
+      "source": "sec_submissions"
+    },
+    {
+      "event_id": "sec:0001045810-25-000228",
+      "entity": "NVDA",
+      "event_type": "filing",
+      "title": "NVDA 8-K: 8-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000228/nvda-20251119.htm",
+      "observed_at": "2025-11-19T00:00:00+00:00",
+      "available_at": "2025-11-21T00:00:00+00:00",
+      "source": "sec_submissions"
+    },
+    {
+      "event_id": "sec:0001045810-25-000230",
+      "entity": "NVDA",
+      "event_type": "filing",
+      "title": "NVDA 10-Q: 10-Q",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000230/nvda-20251026.htm",
+      "observed_at": "2025-11-19T00:00:00+00:00",
+      "available_at": "2025-11-21T00:00:00+00:00",
+      "source": "sec_submissions"
+    },
+    {
+      "event_id": "sec:0001045810-25-000207",
+      "entity": "NVDA",
+      "event_type": "filing",
+      "title": "NVDA 8-K: 8-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000207/nvda-20250827.htm",
+      "observed_at": "2025-08-27T00:00:00+00:00",
+      "available_at": "2025-08-29T00:00:00+00:00",
+      "source": "sec_submissions"
+    },
+    {
+      "event_id": "sec:0001045810-25-000209",
+      "entity": "NVDA",
+      "event_type": "filing",
+      "title": "NVDA 10-Q: 10-Q",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000209/nvda-20250727.htm",
+      "observed_at": "2025-08-27T00:00:00+00:00",
+      "available_at": "2025-08-29T00:00:00+00:00",
+      "source": "sec_submissions"
+    },
+    {
+      "event_id": "sec:0001045810-25-000197",
+      "entity": "NVDA",
+      "event_type": "filing",
+      "title": "NVDA 8-K: 8-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000197/nvda-20250731.htm",
+      "observed_at": "2025-08-05T00:00:00+00:00",
+      "available_at": "2025-08-07T00:00:00+00:00",
+      "source": "sec_submissions"
+    },
+    {
+      "event_id": "sec:0001045810-25-000179",
+      "entity": "NVDA",
+      "event_type": "filing",
+      "title": "NVDA 8-K: 8-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000179/nvda-20250625.htm",
+      "observed_at": "2025-07-01T00:00:00+00:00",
+      "available_at": "2025-07-03T00:00:00+00:00",
+      "source": "sec_submissions"
+    },
+    {
+      "event_id": "sec:0001045810-25-000115",
+      "entity": "NVDA",
+      "event_type": "filing",
+      "title": "NVDA 8-K: 8-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000115/nvda-20250528.htm",
+      "observed_at": "2025-05-28T00:00:00+00:00",
+      "available_at": "2025-05-30T00:00:00+00:00",
+      "source": "sec_submissions"
+    }
+  ]
+}

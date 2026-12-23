@@ -1,0 +1,501 @@
+article_id,headline,label,reason,label_source,prompt_version
+rss:ba0640be90472d8b1cf8eb38,How to Customize Your Graphics Settings With the NVIDIA Control Panel and GeForce Experience Apps,irrelevant,,existing_ollama_label,legacy
+rss:0f19965991959bd88b7e068b,How to Fix the “Unable to Connect to NVIDIA” GeForce Experience Error in Windows 10 & 11,irrelevant,,existing_ollama_label,legacy
+rss:fd00bbe9526a507c4c677cc0,"NVIDIA GeForce RTX 5090 GPU Rumor Alleges 512-bit Monster, 16 GDDR7 Memory Modules, Brand New PCB Design",non_event_discussion,,existing_ollama_label,legacy
+rss:ad04665c16f9414b2f5d3675,"Linux Foundation Announces Contribution of Newton by Disney Research, Google DeepMind and NVIDIA to Accelerate Open Robot Learning",minor,,existing_ollama_label,legacy
+rss:215c3e2e521c22369a4da5ce,Should NVIDIA Stock Be in Your Portfolio Post Solid Q2 Earnings?,non_event_discussion,,existing_ollama_label,legacy
+rss:26d375fcb0160e6780721763,"Defense chiefs of N. Korea, Russia hold talks in Pyongyang: TASS",non_event_discussion,,existing_ollama_label,legacy
+rss:98f710a8252ae11b2fd8ea24,RTX PRO 6000 Blackwell vs 5090: 96GB vs 32GB,irrelevant,,existing_ollama_label,legacy
+rss:84ee8a39f8e69fb2b16e9651,What is Nvidia DLAA? New anti-aliasing technology explained,irrelevant,,existing_ollama_label,legacy
+rss:000d2c872c7b93b8e7de3ed0,‘Forever chemicals’ found in fish in St. Lawrence River,irrelevant,,existing_ollama_label,legacy
+rss:56e44ff15e71aee161a9e19b,NVIDIA Announces Financial Results for First Quarter Fiscal 2026,event,,existing_ollama_label,legacy
+rss:288f739e1b88e65a09ff9dd2,NVIDIA SHIELD TV Pro 16GB 4K HDR Streaming Media Player vs Amazon Fire TV Stick Lite Streaming Device Comparison,irrelevant,,existing_ollama_label,legacy
+rss:955db1ceb90c249192d4f683,Nvidia RTX 4070 sample pictured in latest leak of upcoming GPU,non_event_discussion,,existing_ollama_label,legacy
+rss:67f2a6b7aadb358c79768b14,Nvidia's AI dominance will be the death knell for its GeForce graphics cards,non_event_discussion,,existing_ollama_label,legacy
+rss:360ab29c3e80c1c468723f44,10 Stocks the Best Fund Managers Have Been Buying in 2025,irrelevant,,existing_ollama_label,legacy
+rss:8e39fe57e01eb2fbfb09fed1,The Nvidia Games Leak Gets More Intriguing Following Kingdom Hearts 4 Announcement,irrelevant,,existing_ollama_label,legacy
+rss:d1717bf34173273060d1f81f,"Nvidia Stock Dips in November, But Wall Street Smells a Massive AI Comeback",market_reaction,,existing_ollama_label,legacy
+rss:84507540b405fd3001078ecf,Nvidia Stock: Is Now the Right Time to Buy?,non_event_discussion,,existing_ollama_label,legacy
+rss:ecf691214fba23b5867b7067,Nvidia sued after senior employee accidentally showed off confidential files taken from previous employer during a video meeting,event,,existing_ollama_label,legacy
+rss:1e907a0d71fc3be7dade56c6,The brothers running the Great Wall of China,irrelevant,,existing_ollama_label,legacy
+rss:3b29db06d42d808a305776a2,Nvidia launches new AI chip configuration,minor,,existing_ollama_label,legacy
+rss:f509af0a8941d4f24bcb18b4,Nvidia’s stock surge means CEO’s foundation must double giving,market_reaction,,existing_ollama_label,legacy
+rss:ed42f078838937150ac808be,"If You Invested $1,000 in Nvidia in 2020, This Is How Much You Would Have Today",irrelevant,,existing_ollama_label,legacy
+rss:8cdc7eef9f99f314f1ad8174,Nvidia Stock Jumps After Launching Chips Optimized for Running AI Locally,event,,existing_ollama_label,legacy
+rss:3e5fc19422c710be8570cefb,"Nvidia shares surge 13%, lift market value a record $330 billion",market_reaction,,existing_ollama_label,legacy
+rss:e6730bc091f160e383d87ae7,NVIDIA GeForce RTX 3050 OEM Graphics Cards Feature Lower Cores Than The DIY Parts,irrelevant,,existing_ollama_label,legacy
+rss:d1fb1b38f400a980c97ce7b7,"NVIDIA Rumored To Launch GeForce RTX 4090 In October, RTX 4080 In November, RTX 4070 In December, RTX 4060 Unveil at CES 2023",minor,,existing_ollama_label,legacy
+rss:898e848574de482fe840ce40,NVIDIA Partners With Novo Nordisk and DCAI to Advance Drug Discovery,minor,,existing_ollama_label,legacy
+rss:8edebb4c336fff3824f9d6dd,Vance arrives at Vatican for meeting with pope's right-hand man,irrelevant,,existing_ollama_label,legacy
+rss:e73b11c0de190277c724fc82,Highest Dividend Stocks: US stocks that pay the highest dividends,irrelevant,,existing_ollama_label,legacy
+rss:edb6a141beb20084beffee1e,"Rumored Production, Design Issues Hit NVIDIA's High-Performance Blackwell AI-Accelerating GPUs",non_event_discussion,,existing_ollama_label,legacy
+rss:0c477083abeb23c384471113,NVIDIA Announces Availability of Jetson AGX Orin Developer Kit to Advance Robotics and Edge AI,minor,,existing_ollama_label,legacy
+rss:d35a535ee7b42608a4096ed7,"This Ryzen 7 9850X3D, Nvidia RTX 5070 Ti gaming PC is $241 off ahead of Black Friday",irrelevant,,existing_ollama_label,legacy
+rss:2cf4e49f67b81445b24590ef,"Trump's Stock Market Grab: What It Means For Nvidia, Intel And The U.S. Economy",non_event_discussion,,existing_ollama_label,legacy
+rss:bb9d5871ea1f094945550ad1,"Nvidia is working on China-tailored chips again after US export ban, The Information reports",minor,,existing_ollama_label,legacy
+rss:ad21b4fb5be48f89f796d5bb,"Nvidia: Reported OpenAI Deal Raises Circular Deal Fears, but We Think the Stock Is Undervalued",non_event_discussion,,existing_ollama_label,legacy
+rss:2ee91aca3e2eba40c0ae3b22,Should You Be Worried About NVIDIA Stock?,non_event_discussion,,existing_ollama_label,legacy
+rss:41ce222ea2b59bd14372a52a,Nvidia shares fall 9% on tariff fears,market_reaction,,existing_ollama_label,legacy
+rss:dc11b3234c70ad39ebcc2787,Nvidia GeForce RTX 4070 Ti Review: A Costly 70-Class GPU,irrelevant,,existing_ollama_label,legacy
+rss:4b2fc870dfdbde088256a342,Nvidia CEO Jensen Huang announces new AI chips: 'We need bigger GPUs',minor,,existing_ollama_label,legacy
+rss:e102c0eb5fdf1d5bf92a6e4a,"Nvidia reportedly halts GeForce RTX 5090 production in favor of AI data center and professional GPUs — impending supply drought expected to drive up prices, RTX 5080 24GB rumored as new gaming flagship",non_event_discussion,,existing_ollama_label,legacy
+rss:23feed40a0cfda39bffdae00,"If You'd Put $1,000 Into Nvidia Stock 20 Years Ago, Here's What You'd Have Today",non_event_discussion,,existing_ollama_label,legacy
+rss:8662bf8939aa2f11bab5af57,"NVIDIA GeForce RTX 5060 Ti with 8GB memory is far behind 16GB model in gaming performance, review shows",irrelevant,,existing_ollama_label,legacy
+rss:87ce41030bfae2130609b446,AI Capex Creates New Investment Cycle: NVIDIA & 2 Other Stocks to Buy,non_event_discussion,,existing_ollama_label,legacy
+rss:f1f1c241112d763bdf56af56,Ai2's MolmoAct 7B outperforms Google in 3D AI,non_event_discussion,,existing_ollama_label,legacy
+rss:666673ae0b8df1ffa8bdfcf3,NVIDIA Is Allegedly Working On AI-Optimized GPU Drivers To Deliver A Massive Performance Boost,non_event_discussion,,existing_ollama_label,legacy
+rss:084e28f26fb0e26ca045fc14,This Under-the-Radar Supplier Could Be Nvidia's Secret Weapon,non_event_discussion,,existing_ollama_label,legacy
+rss:c896d21e849374dddbe5c0fc,NVIDIA Announces Financial Results for Fourth Quarter and Fiscal 2025,event,,existing_ollama_label,legacy
+rss:cbb1891d8ec11021c6c4e302,The Billionaire Behind Nvidia Gets $6.5 Billion Richer In A Day As Shares Soar Amid An AI Chip Boom,market_reaction,,existing_ollama_label,legacy
+rss:9058ff52eafa9804deae2a87,Nvidia’s stock surge pushes CEO’s fortune as high as $46 billion,market_reaction,,existing_ollama_label,legacy
+rss:a6097083f4346314f53e6f1a,Ex-Nvidia Billionaire Unveils New AI Chips After China IPO Debut,minor,,existing_ollama_label,legacy
+rss:f49711c83f7933f9de6fefcf,‘There’s a spirit here’: Exhibition shines a light on London’s ‘Little Lagos’,irrelevant,,existing_ollama_label,legacy
+rss:acc514dd73b1ba83a8aa3a3f,Nvidia GeForce Now Review,irrelevant,,existing_ollama_label,legacy
+rss:fdbf01eee8ed2c44b8d96127,NVIDIA Sets Conference Call for Third-Quarter Financial Results,irrelevant,,existing_ollama_label,legacy
+rss:cf3a1e262eeee14dc9691337,Explained | Why Nvidia tweaked its chip for China,non_event_discussion,,existing_ollama_label,legacy
+rss:f52ff8b9c6a23e3707066240,Firmus $5 bln float failure deals blow to Australia's shrinking share market,irrelevant,,existing_ollama_label,legacy
+rss:e34393ba65697ae729b9d171,Nvidia launches new gaming chip for China to comply with US export controls,minor,,existing_ollama_label,legacy
+rss:6aa94114ffd6f46457a634b9,Nvidia Shares Rise After Announcing Its Latest and Most Powerful AI Chip,event,,existing_ollama_label,legacy
+rss:7e610782deb5fdde97b9356e,Advent Technologies moves forward with EUR 34.5M RHyno project,irrelevant,,existing_ollama_label,legacy
+rss:47f98614c2dba51352627361,"War Thunder gets DLSS 5 this month, NVIDIA claims up to 400 FPS at 4K",irrelevant,,existing_ollama_label,legacy
+rss:d4b28beb097634e85347f5df,"NVIDIA GeForce RTX 4090 Custom Model Graphics Card Prices Revealed By Newegg, Starting at $1599 & Up To $1999",irrelevant,,existing_ollama_label,legacy
+rss:3cd39ce7ed7d229fdefb1127,Which AI Chip Stock Is the Better Buy for 2025: Nvidia or Broadcom?,non_event_discussion,,existing_ollama_label,legacy
+rss:c3f8203c134633a6c70ec5a4,Nvidia stock rises on Tuesday: what’s driving confidence despite growing skepticism?,market_reaction,,existing_ollama_label,legacy
+rss:8a4e116882bd1f0508e1c217,Intel Serpent Lake Leak: First Intel CPU to Feature Integrated NVIDIA RTX GPU Tile,minor,,existing_ollama_label,legacy
+rss:25f797dc845a87822001d6d0,Chinese Factories Dismantling Thousands of NVIDIA GeForce RTX 4090 “Gaming” GPUs & Turning Them Into “AI” Solutions With Blower-Style Coolers,non_event_discussion,,existing_ollama_label,legacy
+rss:7fb10634b7625ef2f1ecea2a,Nvidia’s GeForce RTX 4050 could be released sooner than you think,irrelevant,,existing_ollama_label,legacy
+rss:86f2c093e1a2e62bb11cf96e,Nvidia Moves AI Supercomputer Creation to the US: Explained,non_event_discussion,,existing_ollama_label,legacy
+rss:3b5bc5bb97bdd36ce36ca2a7,Cathie Wood says ARK dumped Nvidia shares before 160% surge because it’s ‘just pivoting’ to other A.I. plays,market_reaction,,existing_ollama_label,legacy
+rss:4977c1860869ebfad69f3879,Nvidia stock falls after CFO says no material impact from prospective wider ban on AI chip sales to China,event,,existing_ollama_label,legacy
+rss:a64b13c02f7e60b8067806d8,Nvidia Poised For Biggest One Day Gain In History Of Stock Market As Jensen Huang Returns,market_reaction,,existing_ollama_label,legacy
+rss:7abaa8286b861a6945a8edbe,"If You Invested $1,000 in Nvidia in 2015, This Is How Much You Would Have Today",non_event_discussion,,existing_ollama_label,legacy
+rss:39514ecd87d4cdec1689a933,China Warns Against Nvidia H20 Chips: Here's Why That Won't Stop the AI Leader,non_event_discussion,,existing_ollama_label,legacy
+rss:bbffccd55bab3f2f5c279173,How To Play Nvidia GeForce Now On An LG TV: Everything You Need To Know,irrelevant,,existing_ollama_label,legacy
+rss:c3b2e8aef9d1fa3459e16c3a,Nvidia's auto business doubled last quarter. Here's why CEO Jensen Huang believes it's just the beginning.,minor,,existing_ollama_label,legacy
+rss:dacea59cbde4a986dff89aaf,Merkel Heir Says No Coalition with AfD Despite Agreeing on Immigration,non_event_discussion,,existing_ollama_label,legacy
+rss:8edc322aba70f5661bffa068,"Nvidia GeForce RTX 4070 Ti Super review: More VRAM and bandwidth, slightly higher performance",irrelevant,,existing_ollama_label,legacy
+rss:957bcdeae5c44fbec9fbb0ae,NVIDIA Announces Financial Results for Third Quarter Fiscal 2023,event,,existing_ollama_label,legacy
+rss:0d44b9b4cebf3ea9d045ab5d,"Samsung to Detail Second-Gen 3nm Node, But Admits It Is Behind TSMC",minor,,existing_ollama_label,legacy
+rss:6cff8aeabe336311d7f7ef6f,Nvidia Q1 earnings: Here's what to expect,non_event_discussion,,existing_ollama_label,legacy
+rss:81e133c3c97ea32af420380c,Nvidia shares rise 8% as Jensen Huang says $660 billion capex buildout is sustainable,market_reaction,,existing_ollama_label,legacy
+rss:42f001c63e53a7389bc35029,Diversifying supply chains might help solve China's water crisis,irrelevant,,existing_ollama_label,legacy
+rss:aea738b464c54de5c9f96991,NVIDIA Announces DGX GH200 AI Supercomputer,minor,,existing_ollama_label,legacy
+rss:9eb7077a46dfb54f3732dfec,NVIDIA Blackwell GeForce RTX 50 Series Opens New World of AI Computer Graphics,minor,,existing_ollama_label,legacy
+rss:d4bb08917623ba899f81505e,Nvidia partners with Medtronic to build AI network platform for medical devices,minor,,existing_ollama_label,legacy
+rss:262245a27758888ddd2c1582,Realme GT Neo6 SE leaks in new hands-on image,irrelevant,,existing_ollama_label,legacy
+rss:c2290b42edf4aacb4d2ae8de,Nvidia Stock Falls as China AI-Chip Share Drops to 34% and Huawei Gains,market_reaction,,existing_ollama_label,legacy
+rss:af69a32060173d4de097ab89,Nvidia shares fall after report of CEO investigation,event,,existing_ollama_label,legacy
+rss:ce0fcfaf378f3c76691f9764,"Bitcoin enters world's top 5 largest assets, surpassing Google, Silver, Amazon",irrelevant,,existing_ollama_label,legacy
+rss:437e009bd0c558a537195242,Nvidia Stock Gains. This China Chip Company Jumps 700% as It Takes Aim at AI Leader.,market_reaction,,existing_ollama_label,legacy
+rss:1aa6fae40659ff5a745da70c,Does Super Micro's Big Quarter Make Nvidia Stock a Buy?,non_event_discussion,,existing_ollama_label,legacy
+rss:9abd3a132fcbdbf7cf98912c,Andy Jassy Says This Could Be a $50 Billion Business for Amazon,non_event_discussion,,existing_ollama_label,legacy
+rss:0dbc528863b4d522f0e40770,AMD vs. Nvidia: Which AI Chip Stock Is the Better Buy on the Dip?,non_event_discussion,,existing_ollama_label,legacy
+rss:266c79d38587eb43ef83099b,Behind Nvidia’s record profits: a growing climate disaster,non_event_discussion,,existing_ollama_label,legacy
+rss:d4c8eacafb0ffe4f5896988f,Meet the Wikipedia editor who published the Buffalo shooting entry minutes after it started,irrelevant,,existing_ollama_label,legacy
+rss:5f9b6b1b5e4090be0e66f9df,Nvidia Stock Falls After Earnings Report: Critical Price Levels to Keep an Eye On,market_reaction,,existing_ollama_label,legacy
+rss:49f37beaa8bdb91cc9251a97,Will Nvidia's Financial Results Be Hurt by the Iran War and High Oil Prices?,non_event_discussion,,existing_ollama_label,legacy
+rss:c95ea7387f62c8bbb5dc5169,NVIDIA to Acquire Hugging Face,event,,existing_ollama_label,legacy
+rss:064c858f4a386683766c23aa,Nvidia's next-gen Blackwell chip may be facing delays due to design flaws,minor,,existing_ollama_label,legacy
+rss:1d424e1aaa5a9624fb9895b5,US Stock Futures Rally as Nvidia Results Ease AI Trade Worries,market_reaction,,existing_ollama_label,legacy
+rss:bc6945f0120a7f288ad74437,What Jensen Huang’s Nvidia Exit Means For NVDA Stock and Investors,non_event_discussion,,existing_ollama_label,legacy
+rss:c830673358a0889ee847ff4c,"Nvidia, Amazon, and Microsoft Stocks Just Did Something for the First Time in at Least 5 Years. Here's What History Says Will Happen Next",market_reaction,,existing_ollama_label,legacy
+rss:23368ae6cda06393a0f72d88,"Watch Nvidia Earnings Impress, But Succession Risk Lingers",market_reaction,Stock move without explicit material event.,ollama:qwen3.5:2b,strict-v2
+rss:c6cb9a3d5f8fadab1e80ed62,Nvidia CEO Jensen Huang doubles down on his big 2030 market bet,non_event_discussion,CEO statement without material action or reported event.,ollama:qwen3.5:2b,strict-v2
+rss:080c162bb4bce4e3dd5073e9,How many leather jackets does Nvidia CEO Jensen Huang own? An investigation into the billionaire's cool signature look.,non_event_discussion,Speculation about personal items without official action.,ollama:qwen3.5:2b,strict-v2
+rss:e752c3089dbe75aec6bb5076,"Chamath Palihapitiya Says Nvidia Oversight Would Be A ‘Disaster’ After Jensen Huang's Exit, Warns Against",market_reaction,Market reaction to CEO warning without official action.,ollama:qwen3.5:2b,strict-v2
+rss:568832aab92ea44ad7223910,NVIDIA's financial report dazzles the market: has AI reached a tipping point?,market_reaction,Market reaction to earnings without explicit material event.,ollama:qwen3.5:2b,strict-v2
+rss:4d6b225bd3031378eda1eb4c,Video shows teen attack school employee for taking teen's Nintendo Switch in class,irrelevant,Unrelated news about a student incident has no material impact on NVIDIA.,ollama:qwen3.5:2b,strict-v2
+rss:4618c6133f849528858520ae,Accelerating LLM Inference on NVIDIA GPUs with ReDrafter,minor,NVIDIA product development announcement without material financial impact.,ollama:qwen3.5:2b,strict-v2
+rss:2c4a02a225890a9cf3e2f667,Bringing Confidentiality to Vector Search with Cyborg and NVIDIA cuVS,minor,NVIDIA releases new vector search tool.,ollama:qwen3.5:2b,strict-v2
+rss:e5c3875af79714ff185d0c05,"‘If there’s no fertility, there are no farms’: Why big food is exploring regenerative agriculture",irrelevant,Topic unrelated to NVIDIA earnings or AI business.,ollama:qwen3.5:2b,strict-v2
+rss:20517606394b870f02c9a6e6,Nvidia CEO Jensen Huang Spent Trump's Inauguration Weekend in Taiwan,market_reaction,Stock market move without explicit material action.,ollama:qwen3.5:2b,strict-v2
+rss:d22610f731e72209be2e073f,"NVIDIA (NASDAQ: NVDA) INVESTOR ALERT: Investors Who Lost More Than $1 Million on Shares Purchased Between October 9, 2025 and November 8, 2026 Should Contact the Shareholders Foundation",market_reaction,Stock market move reported without explicit material causal event.,ollama:qwen3.5:2b,strict-v2
+rss:e7256c82794c3aa094951a99,"Nvidia CEO says the economics of space data centers are 'poor right now,' but will improve",market_reaction,CEO statement on poor economics without new material action.,ollama:qwen3.5:2b,strict-v2
+rss:a912f1602ecb1f24b29cd557,Nvidia Says It Will Take a Cut of Some Customers’ Cloud Revenues,market_reaction,Reported stock price drop due to new revenue cut announcement.,ollama:qwen3.5:2b,strict-v2
+rss:1b94dddf3ad9b360a3f59625,Elon Musk and Indian superfan become unlikely friends,non_event_discussion,Speculation about friendship between public figures without official action.,ollama:qwen3.5:2b,strict-v2
+rss:b728e5aee25be43ffe0b894c,"Amazon just showed that it's the biggest threat to Nvidia's chip dominance, short-seller Andrew Left says",market_reaction,Stock move reported without explicit material event.,ollama:qwen3.5:2b,strict-v2
+rss:8419d0f4fa56a1d548b311d9,Donald Trump’s Role in Jensen Huang’s Reinstatement Under Scrutiny,non_event_discussion,Speculation on CEO reinstatement without official action.,ollama:qwen3.5:2b,strict-v2
+rss:0a1af593198da46ab325abc8,Massive fire in Nairobi kills 3 and injures nearly 300,irrelevant,Nairobi fire has no connection to NVIDIA.,ollama:qwen3.5:2b,strict-v2
+rss:096813dde51cb19351ab4b11,TSMC: 2nm Chips Arriving in 2026,irrelevant,TSMC announcement unrelated to NVIDIA earnings or supply chain.,ollama:qwen3.5:2b,strict-v2
+rss:1d653d5b02ac9f57b975f2ae,"Nvidia sheds almost $600 billion in market cap, biggest one-day loss in U.S. history",market_reaction,Stock price drop reported without explicit material event.,ollama:qwen3.5:2b,strict-v2
+rss:44b0414aacb79453d8647365,Elon Musk made another big promise he may not be able to keep,non_event_discussion,Speculation about Elon Musk's future promises without official action.,ollama:qwen3.5:2b,strict-v2
+rss:49335e447dd8c441bcc79170,NVIDIA CEO Comments On EVGA's Breakup And What It Means For The GPU Market,non_event_discussion,Speculation on market impact without official action.,ollama:qwen3.5:2b,strict-v2
+rss:9da0dba90affb3597afd7591,"NVIDIA Studio Laptops Offer Students AI, Creative Capabilities That Are Best in… Class",minor,Studio laptop product announcement with limited financial impact.,ollama:qwen3.5:2b,strict-v2
+rss:ba7846e78ee9345f7d22158d,"NVIDIA CEO Jensen Huang Takes Updates From Employees Even In Office Toilets, Reveals New Book",non_event_discussion,CEO interview and book announcement are non-material events.,ollama:qwen3.5:2b,strict-v2
+rss:089f5b2c8847f0bb12d3876a,Jensen Huang lost close to 20% of his net worth on Monday after DeepSeek roiled the AI industry,market_reaction,Stock market move reported without explicit material event.,ollama:qwen3.5:2b,strict-v2
+rss:ae05376382000b85556a328c,Dell's new PowerEdge XE8812 crams 144 NVIDIA Vera Rubin GPUs into a single rack,minor,NVIDIA GPU placement in server hardware is routine infrastructure.,ollama:qwen3.5:2b,strict-v2
+rss:3eb7bb7978a88a9e0efca0f7,Nvidia CEO Jensen Huang says we'll soon see 1 million GPU data centers visible from space,market_reaction,Stock market move without explicit material action.,ollama:qwen3.5:2b,strict-v2
+rss:def31eed444525e5e6871b9d,Even Faster and More Scalable UMAP on the GPU with NVIDIA cuML,minor,Routine product development announcement without material financial impact.,ollama:qwen3.5:2b,strict-v2
+rss:c9ca44537a9ffcebab0003b4,Best AI Stock to Buy: Nvidia vs. Symbotic,market_reaction,Stock comparison without material event.,ollama:qwen3.5:2b,strict-v2
+rss:d9b3b0abe319d7efb3d6916a,Alibaba’s autonomous driving lab to focus more on monetization,non_event_discussion,Alibaba's autonomous driving lab announcement is a routine product update with no material impact.,ollama:qwen3.5:2b,strict-v2
+rss:a8ec35b2a7a12e278756eb6d,"US mulls capping Nvidia AI chips exports to some countries, Bloomberg News reports",market_reaction,Report of export cap mulling without confirmed action.,ollama:qwen3.5:2b,strict-v2
+rss:837e87a11a6f8ed4462d86ac,CoreWeave Extends Its Cloud Platform with NVIDIA Rubin Platform,minor,NVIDIA platform extension without reported material financial impact.,ollama:qwen3.5:2b,strict-v2
+rss:45439262999b3f582834a010,"Nvidia dominates the AI chip market, but there's more competition than ever",market_reaction,Market reaction to headline without new material action.,ollama:qwen3.5:2b,strict-v2
+rss:8c519d3359ebe25db7646727,Nvidia reveals how AI can boost chip design,non_event_discussion,Generic product update without material action.,ollama:qwen3.5:2b,strict-v2
+rss:b6e85159e1ecbb85da97e523,"‘El Nini’: Top Sinaloa Cartel criminal arrested in Mexico, Justice Department calls for extradition",irrelevant,Cartel arrest unrelated to NVIDIA earnings or AI products.,ollama:qwen3.5:2b,strict-v2
+rss:57c182416e79b768881a3b2b,Colette Kress’ First Nvidia Earnings Call: 5 Things to Watch - NVIDIA (NASDAQ:NVDA),market_reaction,Stock move reported without explicit material event.,ollama:qwen3.5:2b,strict-v2
+rss:fb519e3aa1c90575427cc33b,Optimizing Large-Scale Sparse Volumetric Data with NVIDIA NeuralVDB Early Access,non_event_discussion,Generic product announcement without material financial impact.,ollama:qwen3.5:2b,strict-v2
+rss:02994350caec6c7b6fc09129,"Trump's 25% cut on Nvidia chips sold to China backfired — Beijing won't approve a single H200 purchase, costs Huang $30B",market_reaction,Stock market reaction due to reported US export ban impact.,ollama:qwen3.5:2b,strict-v2
+rss:ec9c42d1064fd76b2e79536e,Nvidia takes positive step forward with stronger sales outlook. Here’s our thoughts on the stock,market_reaction,Stock move without explicit material event.,ollama:qwen3.5:2b,strict-v2
+rss:fa6da20f6e589c3331ede389,Improving GPU Performance by Reducing Instruction Cache Misses,minor,Routine product optimization without reported financial impact.,ollama:qwen3.5:2b,strict-v2
+rss:31fcb5efcafb75449d9bf908,RTX 4090 price hike and supply limit reportedly on cards as NVIDIA aims to bolster RTX 40 SUPER value perception,market_reaction,Reported price hike and supply limits without confirmed material action.,ollama:qwen3.5:2b,strict-v2
+rss:d8cc379f4916d5582275d651,Here Are The 10 Richest Indian Billionaires In 2025,irrelevant,Topic is unrelated to NVIDIA earnings or business.,ollama:qwen3.5:2b,strict-v2
+rss:844f3d795f960c8785c48586,"China Weighs Reversing Its Own NVIDIA Ban, May Let Alibaba, ByteDance & Others Buy 200,000 H200 Chips",market_reaction,Report of potential ban reversal without confirmed action.,ollama:qwen3.5:2b,strict-v2
+rss:6a97aea0bf2d0175ad206a42,Etched is building an AI chip that only runs one type of model,minor,NVIDIA developing a specialized AI chip without specified financial impact.,ollama:qwen3.5:2b,strict-v2
+rss:57b280a4e0ea98ee1eb5dcbf,"Dow Drops Below Pam Bondi Threshold of 50,000 as Nvidia Shares Slide",market_reaction,Stocks move without explicit material event.,ollama:qwen3.5:2b,strict-v2
+rss:30b97c54e2fd969b2e438489,"On Aug. 26, Nvidia CEO Jensen Huang Will Provide an Update on Nvidia's $1 Trillion GPU Opportunity. But There's a Smaller Part of the Business Investors Shouldn't Overlook",market_reaction,Stock move reported without explicit material event.,ollama:qwen3.5:2b,strict-v2
+rss:43ab80d35f2c09738a39a365,Singapore does not condone businesses who use local ties to bypass US export controls on AI chips,market_reaction,Report of regulatory action affecting AI chip exports.,ollama:qwen3.5:2b,strict-v2
+rss:edeeba456747f402be9ba54b,High-precision Image Editing with AI: EditGAN,non_event_discussion,Generic product announcement without material impact.,ollama:qwen3.5:2b,strict-v2
+rss:6972c598066776d105c8c775,Nvidia CEO says power-saving optical chip tech will need to wait for wider use,non_event_discussion,CEO statement on future tech without concrete action.,ollama:qwen3.5:2b,strict-v2
+rss:20480ad819d4b042e0dc098e,Singapore charges one more individual with AI chip fraud,market_reaction,Singapore charges suspect for AI chip fraud.,ollama:qwen3.5:2b,strict-v2
+rss:1d24eb637fb5df7c7b1f140f,How to Create a Custom Language Model,non_event_discussion,"Topic is about creating custom language models, not NVIDIA-specific news.",ollama:qwen3.5:2b,strict-v2
+rss:770359ee6fef861887dc7566,Why Nvidia’s Record-Breaking Year Could Signal Even More Growth Ahead,market_reaction,Stock move without explicit material event.,ollama:qwen3.5:2b,strict-v2
+rss:1e39c6761b122c0a7be2197a,Nvidia’s Huang says TSMC among all-time greats: Buying its stock is ‘very smart’,minor,NVIDIA executive statement on TSMC without material financial impact.,ollama:qwen3.5:2b,strict-v2
+rss:703b3582f868634e3715ef2b,US finds Chinese spy in Nvidia CEO Jensen Huang's circle; China calls it a smear; Nvidia says: Jensen tal,market_reaction,Report of spy found without official action or confirmed impact.,ollama:qwen3.5:2b,strict-v2
+rss:6b9b1591ee7d29529b61145f,Nvidia CEO Jensen Huang earnings call namechecked Saudi AI company Humain three times. Here’s why,market_reaction,Stock move reported without explicit material causal action.,ollama:qwen3.5:2b,strict-v2
+rss:bb0c3e89cf582f381000052e,Microsoft Pulls out of Nscale U.K. Data-Center Deal Over Power-Supply Issues,market_reaction,Microsoft withdrawing deal due to power-supply issues.,ollama:qwen3.5:2b,strict-v2
+rss:5371a606cc9aa30ad526570d,"Huawei Is The Biggest Winner In China’s AI Market After NVIDIA Pullout, AI Share To Reach 60% This Year",market_reaction,Market reaction to Huawei's market share claim without confirmed action.,ollama:qwen3.5:2b,strict-v2
+rss:fa9f6d3441df75cd3d791d78,"Nvidia CEO Jensen Huang Says US Must Take China ‘Seriously,’ Warns Against Underestimating Its AI and Chipmaking Prowess: ‘If There's One Country That Could Manufacture Things at Scale’",market_reaction,Stock market reaction to CEO warning about China.,ollama:qwen3.5:2b,strict-v2
+rss:0d74c926052960232ba3ef45,Detect to Protect: Taiwan Hospital Deploys Real-Time AI Risk Prediction for Kidney Patients,irrelevant,Taiwan hospital AI deployment unrelated to NVIDIA products.,ollama:qwen3.5:2b,strict-v2
+rss:e414c376ad29910ae3feaf3d,China think tank suggests Nvidia chips for data centres to avoid transfer costs,market_reaction,Report of a suggestion without confirmed action.,ollama:qwen3.5:2b,strict-v2
+rss:8f763a5726d94095cab6b9a9,Which cloud gaming services work on Google TV and Android TV?,irrelevant,Question about compatibility with no material action reported.,ollama:qwen3.5:2b,strict-v2
+rss:a67cc6a3988aa51cf7641c9b,Nvidia CEO to employees in Town Hall: Only thing standing between America and recession is ...,market_reaction,Stock market move without explicit material event.,ollama:qwen3.5:2b,strict-v2
+rss:27c2fd06c66614b03530dccc,Pune: PMPML’s AC Tourism buses to start from May 1,irrelevant,Pune bus route announcement unrelated to NVIDIA.,ollama:qwen3.5:2b,strict-v2
+rss:76a3dd4b603e492a41eb89fb,"Building the 800 VDC Ecosystem for Efficient, Scalable AI Factories | NVIDIA Technical Blog",non_event_discussion,Technical blog post about ecosystem building without reported material action.,ollama:qwen3.5:2b,strict-v2
+rss:19018210f8b9c43adf87eb63,How Northcape jumped ship but still caught Nvidia wave,market_reaction,Stock move without explicit material event.,ollama:qwen3.5:2b,strict-v2
+rss:ab3e37bf3ffa994e44025b12,Bond Vet to open Logan Circle clinic,irrelevant,Bond Vet opening clinic unrelated to NVIDIA.,ollama:qwen3.5:2b,strict-v2
+rss:5c3c72565f6d57c4ba4a1e0a,Nvidia will build AI supercomputers for US Department of Energy,event,NVIDIA announced a new contract with the DOE.,ollama:qwen3.5:2b,strict-v2
+rss:c39f63c74d2e7ba9e0c0ad70,Madonna boot camp: Training to portray material girl,irrelevant,Celebrity event unrelated to NVIDIA.,ollama:qwen3.5:2b,strict-v2
+rss:c054fac4547ba267615b6990,Nvidia is having problems with its hot new AI chip as earnings loom,market_reaction,Stock move reported without explicit material event.,ollama:qwen3.5:2b,strict-v2
+rss:711af95633774af00704f0ff,Chrome for Android now lets you lock your incognito session,irrelevant,Chrome update unrelated to NVIDIA earnings or AI products.,ollama:qwen3.5:2b,strict-v2
+rss:b2e52862dbd12d772e709657,How the AI debate in Congress could upend Nvidia’s clout,non_event_discussion,Speculation on congressional impact without official action.,ollama:qwen3.5:2b,strict-v2
+rss:3c8b317c8378a2a7aa166ae4,🤖 NVIDIA: AI's 3 Scaling Laws,non_event_discussion,Generic topic without material action or reported event.,ollama:qwen3.5:2b,strict-v2
+rss:daff049069db83a0299d0ee8,"Cathie Wood Makes $437 Million In Trades. Adds Nvidia, SpaceX; Offloads Broadcom",market_reaction,Stock market move reported without explicit material causal event.,ollama:qwen3.5:2b,strict-v2
+rss:15f0251385266818be1fa38a,"If You Invested $10,000 in Nvidia in 2013, This Is How Much You Would Have Today",market_reaction,Stock price movement based on historical investment return calculation.,ollama:qwen3.5:2b,strict-v2
+rss:0e0e51639aa5477557651da5,Nvidia writes off $5.5 billion in GPUs as US gov't chokes off supply of H20s to China,market_reaction,Stock market reaction due to reported supply restriction.,ollama:qwen3.5:2b,strict-v2
+rss:cda1f3cf7d08bd46536c010c,Nvidia says US curbs on AI chip sales to China would cause ‘permanent loss of opportunities’,market_reaction,Reported statement about potential impact without confirmed action.,ollama:qwen3.5:2b,strict-v2
+rss:476cd62518c8274ec31f0b5f,How Trump’s U-Turn on Nvidia Chips Changes the Game for China’s AI,market_reaction,Trump's U-turn reported as market reaction without confirmed material action.,ollama:qwen3.5:2b,strict-v2
+rss:f0a32b72cea7d54e3d668108,"Nvidia Rivals Euclyd, Fractile Raise Record Funds in AI Chip Race",market_reaction,Stock move reported without explicit material event.,ollama:qwen3.5:2b,strict-v2
+rss:5b545ad62d14833f69bb28b0,Ranked: Semiconductor Companies by Industry Revenue Share,irrelevant,Industry ranking without material action or financial impact.,ollama:qwen3.5:2b,strict-v2
+rss:19402b56aecac191da4db5b6,NVIDIA CEO Jensen Huang is way into ChatGPT & its possibilities,non_event_discussion,Speculation on CEO's personal interest without reported material action.,ollama:qwen3.5:2b,strict-v2
+rss:4959f3797010e13d29b1b296,"Nvidia, Adobe Among Companies Joining White House AI Standards Agreement",minor,Partnership announcement without material financial impact.,ollama:qwen3.5:2b,strict-v2
+rss:1fd7da5c8f2d6c0487c0bf62,Opinion | The Nvidia spy scandal was hiding in plain sight,non_event_discussion,Speculation about a hidden scandal without official action.,ollama:qwen3.5:2b,strict-v2
+rss:7714da768c35b6358e0e0bf2,Morning Bid: AI selloff resumes as Nvidia earnings loom,market_reaction,Stock move reported without new material event.,ollama:qwen3.5:2b,strict-v2
+rss:57b9755b8cbd91dfbfc03d0a,GeForce RTX 4070 Game Ready Driver Released,non_event_discussion,Driver release is routine software update without material impact.,ollama:qwen3.5:2b,strict-v2
+rss:8d8672a93c7d94413e072050,Nvidia’s stock is on a losing streak not seen in 14 years. What comes next?,market_reaction,Stock price movement without explicit material event.,ollama:qwen3.5:2b,strict-v2
+rss:c5a9ee485124314dfb271f96,Nvidia’s Disappearing Singapore Sales Deepen Mystery Around Megaspeed,market_reaction,Stock market move without explicit material action.,ollama:qwen3.5:2b,strict-v2
+rss:723708bfa1d486dd55e0b55f,Getting laid off? Know your rights,non_event_discussion,Topic is unrelated to NVIDIA earnings or AI business.,ollama:qwen3.5:2b,strict-v2
+rss:32dbca21a3912773d04c7f40,"US House Foreign Affairs chairman releases Nvidia, AMD AI chip export records to China",market_reaction,US House Foreign Affairs chair released export records without official action.,ollama:qwen3.5:2b,strict-v2
+rss:73c450f34d4cb2560991779d,"Nvidia CEO reveals the person who will replace you thanks to AI—'every job will be affected, and immediately",market_reaction,Stock move reported without explicit material event.,ollama:qwen3.5:2b,strict-v2
+rss:6f14a5d7a2228ca759fb24f9,"Nvidia details its next-generation Vera CPU for AI, setting up challenge to AMD and Intel",minor,NVIDIA announces new CPU with limited financial impact.,ollama:qwen3.5:2b,strict-v2
+rss:41ec9f3176b1749943bea0b9,Develop the Future of Virtual Worlds with Omniverse Code App,non_event_discussion,Generic product announcement without material impact.,ollama:qwen3.5:2b,strict-v2
+rss:d03e7fa7c835139b13fc5208,French actor Gaspard Ulliel dies in skiing accident,irrelevant,Actor death unrelated to NVIDIA business.,ollama:qwen3.5:2b,strict-v2
+rss:541b372a29a0d2670dd769b8,"Illinois suits accuse Microsoft, Nvidia of stealing voiceprints for AI products",market_reaction,Stock market move without explicit material action.,ollama:qwen3.5:2b,strict-v2
+rss:d9fdcc0a83bcf6cb0e774783,Nvidia Stock (NASDAQ:NVDA): More Cyclical Than You’d Think,market_reaction,Stock move without explicit material event.,ollama:qwen3.5:2b,strict-v2
+rss:d43dbee50990dc532f4e1129,"In an unusual weekend announcement, US tells companies to stop passage of Nvidia's Blackwell AI chips to",market_reaction,Reported regulatory action on chip export.,ollama:qwen3.5:2b,strict-v2
+rss:c9405164bb2a7b02d8dc4a75,NVIDIA Faces China Scarcity Premiums As Customers Launch Rival AI Chips,market_reaction,Stock move due to competitor chip launch.,ollama:qwen3.5:2b,strict-v2
+rss:16727ca2422c3b19966a8296,NVidia to Buy AI Startup Hacked by OpenAI in $12.9 Billion Deal - Space/Science news - Tasnim News Agency,market_reaction,Stock market move reported without explicit material action.,ollama:qwen3.5:2b,strict-v2
+rss:bcd9f0589e4ac03bd99e953a,"Nvidia Stock May or May Not Soar on May 20, But This Super AI Semiconductor Stock Could Pop and Go On a Terrific Bull Run",market_reaction,Stock move prediction without new material event.,ollama:qwen3.5:2b,strict-v2
+rss:c55c1244957de5787e7de61a,NVIDIA Announces Financial Results for Fourth Quarter and Fiscal 2023,event,NVIDIA releases financial results for fourth quarter.,ollama:qwen3.5:2b,strict-v2
+rss:3593381cd2dca3868f04c416,Nvidia Earnings Preview: I'm Buying Ahead Of Q1 Results (NASDAQ:NVDA),market_reaction,Stock move without explicit material event.,ollama:qwen3.5:2b,strict-v2
+rss:a5d7b2138777c49f67f2153c,"Nvidia's CEO Says the ""ChatGPT Moment"" for Physical AI Is Here: 1 Move to Make",market_reaction,Stock move reported without explicit material action.,ollama:qwen3.5:2b,strict-v2
+rss:e3f2c10da1912da52a18b0bd,US chip curbs give Huawei a chance to fill the Nvidia void in China,market_reaction,Report of potential export controls without official action.,ollama:qwen3.5:2b,strict-v2
+rss:4d60333d716cdfc2e3b19af8,Nvidia China hopes rekindled as Trump flags Blackwell chip talks with Xi,market_reaction,Trump flags chip talks without confirmed action.,ollama:qwen3.5:2b,strict-v2
+rss:33309ac18424bb4f9d7b48e0,Nvidia ordered to explain $12bn supply of AI chips to China,market_reaction,Reported regulatory action affecting NVIDIA's supply chain.,ollama:qwen3.5:2b,strict-v2
+rss:902d6cef6b0edc3ee06ea809,"Nvidia to Win Big From ChatGPT Hype, Wall Street Predicts",market_reaction,Wall Street predicts earnings without new material action.,ollama:qwen3.5:2b,strict-v2
+rss:76ee4c190f021c36c85bbc63,Nvidia CEO on leading the largest company in the world: constant anxiety and thousands of emails every morning,non_event_discussion,CEO statement about leadership without new material action or financial impact.,ollama:qwen3.5:2b,strict-v2
+rss:54fba46ba5a1438baa41eee4,Pope makes surprise visit to Rome record store,irrelevant,Pope's visit to a record store has no material connection to NVIDIA.,ollama:qwen3.5:2b,strict-v2
+rss:c6f53e29d8ff8285ecbfeabc,Ex-Nvidia CEO Jensen Huang summoned to testify before Congress about affair with alleged Chinese spy,market_reaction,Stock market move due to congressional testimony regarding personal scandal.,ollama:qwen3.5:2b,strict-v2
+rss:d58a79bad3efd034221c9aaa,Gigabyte G492-PD0 is the Ampere Altra Max Arm NVIDIA A100 Server,minor,Gigabyte announces partnership with NVIDIA for server chips.,ollama:qwen3.5:2b,strict-v2
+rss:acbd8752b0522d4b874f300b,Redmi Note 14 Pro+ might use the Dimensity 7350 SoC,irrelevant,Redmi Note 14 Pro+ using Dimensity 7350 is unrelated to NVIDIA.,ollama:qwen3.5:2b,strict-v2
+rss:44f76e12351a7a6e9360e9ed,VICI Properties shareholders: Who owns the most VICI stock?,non_event_discussion,Question about stock ownership is speculation without official action.,ollama:qwen3.5:2b,strict-v2
+rss:d478fbca1e2313f239c51bd9,Is Your Company Putting AI First? The CEO of the Second Most Valuable Company in the World Says It's a Must.,market_reaction,CEO statement about AI strategy without new material action.,ollama:qwen3.5:2b,strict-v2
+rss:65e6501f3413ed876f55ea27,NVIDIA Blackwell Ultra AI Factory Platform Paves Way for Age of AI Reasoning,event,NVIDIA unveils new factory platform enabling advanced AI reasoning.,ollama:qwen3.5:2b,strict-v2
+rss:ef6fba520c97753519ebe36f,U.S. chip controls will benefit China's Nvidia rivals like Huawei: Analysts,market_reaction,Analysts predict impact without official action.,ollama:qwen3.5:2b,strict-v2
+rss:f18b77ee365a311d5506f8ec,‘Google news’ that reportedly made Nvidia CEO Jensen Huang call OpenAI CEO Sam Altman,market_reaction,Reported CEO interaction without confirmed material action.,ollama:qwen3.5:2b,strict-v2
+rss:11572a4b9340036b7d0870ae,Lenovo ThinkStation P340 Tiny 230W Power Supply 1,irrelevant,Consumer electronics product announcement unrelated to NVIDIA.,ollama:qwen3.5:2b,strict-v2
+rss:47c83433d09fe4938a1b0a64,Nvidia Rubin CPX GPU powers intense AI workloads & smashes network limits,minor,NVIDIA announces new product with limited financial impact.,ollama:qwen3.5:2b,strict-v2
+rss:ff687c031ddc9aa115c2a17e,Nvidia chief seen as target of China spy plot: Report,market_reaction,Report suggests potential spy plot without confirmed action.,ollama:qwen3.5:2b,strict-v2
+rss:0a245a5d44b6646e0e3b14bd,Nvidia Doubles Y-O-Y Revenue and Profit Once More,event,NVIDIA reported doubled revenue and profit.,ollama:qwen3.5:2b,strict-v2
+rss:fa1440d77142f8c6199f6592,Why you need to pay attention to Sora 2 and our future AI unreality,non_event_discussion,Speculation on future unreality without official action.,ollama:qwen3.5:2b,strict-v2
+rss:630031e988600903adf83438,ReMoNet: Recurrent Multi-Output Network for Efficient Video Denoising,non_event_discussion,Research paper announcement without reported material action.,ollama:qwen3.5:2b,strict-v2
+rss:7d964c8a505eb7060eca455d,Adopt a Survivor: Meet Taz!,irrelevant,Unrelated to NVIDIA's business or financials.,ollama:qwen3.5:2b,strict-v2
+rss:5466e046c6f7c8711677ba55,Nvidia’s Jensen Huang: The incredible future of AI,non_event_discussion,Quote from CEO without material action or reported event.,ollama:qwen3.5:2b,strict-v2
+rss:14aa50fcb72559196fc76b82,NVIDIA Expects Upcoming Blackwell GPU Generation to be Capacity-Constrained,market_reaction,Market reaction based on expected capacity constraints without confirmed action.,ollama:qwen3.5:2b,strict-v2
+rss:42591836da92a27724b96000,Lenovo Accelerates Production-Ready Enterprise AI with NVIDIA—From AI Inferencing to Gigawatt-Scale AI Factories,minor,Lenovo partnership announcement without material financial impact.,ollama:qwen3.5:2b,strict-v2
+rss:afd3e387bb9f821b01d35312,"Reddit user tabulated the top most discussed graphics card on the platform, NVIDIA GeForce RTX 3070 at top of the list",non_event_discussion,Reddit ranking discussion without official action or material impact.,ollama:qwen3.5:2b,strict-v2
+rss:df936c9e10ce9bb0db6036d0,Samsung and Naver Developing an AI Chip Claiming to be 8x More Power Efficient than NVIDIA H100,minor,"Samsung-Naver partnership is a collaboration, not a material action or product launch.",ollama:qwen3.5:2b,strict-v2
+rss:62b09a6b14aa71b668c477b8,"Nvidia officially launches 12GB GeForce RTX 3080, full specs within",minor,NVIDIA product launch without material financial impact.,ollama:qwen3.5:2b,strict-v2
+rss:42d21bbbc3aa3b345c83582a,Nvidia shares soar 13% after Microsoft quells fears that AI buildout is too fast,market_reaction,Stock move reported without explicit new material event.,ollama:qwen3.5:2b,strict-v2
+rss:cbaed539de8cd85267cfc556,"Nvidia Q1 FY2027 earnings: record revenue, dividend hike",market_reaction,Stock market move without explicit new material action.,ollama:qwen3.5:2b,strict-v2
+rss:9b884cc8b9ea21bcb95563cc,Nvidia Investors Need to Be Paying Attention on July 16,market_reaction,Stock price movement without explicit material event.,ollama:qwen3.5:2b,strict-v2
+rss:7bde4f81363e2b1407228c7f,How Nvidia is dominating an AI-obsessed earnings season without even reporting yet,market_reaction,Stock move reported without explicit material event.,ollama:qwen3.5:2b,strict-v2
+rss:c7c1dc1832cc0026ea2f776e,"Nvidia stock hits record high, market cap nears $6 trillion",market_reaction,Stock price movement without explicit material event.,ollama:qwen3.5:2b,strict-v2
+rss:8f3b29b14c9ee36d133c2d6f,Nvidia GeForce RTX 4090 and RTX 4080 laptop graphics cards announced with significant performance and efficiency gains over Ampere,minor,Product announcement without material financial impact.,ollama:qwen3.5:2b,strict-v2
+rss:2d27febe5e2181e2ee4bbd04,"GeForce RTX 5050 Desktop & Laptops GPUs Bring Blackwell RTX To Gamers Everywhere, Starting At $249",minor,Product launch announcement with no reported financial impact or supply change.,ollama:qwen3.5:2b,strict-v2
+rss:538bb251bc8469eee69afa25,Prediction: Nvidia CEO Jensen Huang Will Shock Wall Street on Aug. 26,non_event_discussion,Prediction about future CEO speech without confirmed action.,ollama:qwen3.5:2b,strict-v2
+rss:2c50f9c78ea024f8f9b12874,Better Semiconductor Stock: ASML or Nvidia,market_reaction,Stock move without explicit material event.,ollama:qwen3.5:2b,strict-v2
+rss:4df9b176318fbf02378b6f6d,"Stock Market Outlook: Nvidia Earnings, Anthropic’s IPO, and the Fed Rate Decision",market_reaction,Market reaction to reported earnings and external events without new material actions.,ollama:qwen3.5:2b,strict-v2
+rss:e86db363b65eb682bb645894,Nvidia revenue falls 17% but data center growth remains strong,market_reaction,Stock market move reported without explicit new material event.,ollama:qwen3.5:2b,strict-v2
+rss:ae0a8ea5e33bc35224d18f7a,"I Sold NVIDIA, Google and Microsoft Over a $2 Trillion AI Gap. Was I Wrong?",market_reaction,Stock market move without explicit material event.,ollama:qwen3.5:2b,strict-v2
+rss:a7635ff5fac8fa9cb9aef13c,Trump’s tariffs are testing Nvidia’s chip supremacy. Can Jensen Huang weather the storm?,market_reaction,Report of tariff impact without confirmed material action.,ollama:qwen3.5:2b,strict-v2
+rss:52ef6b135dfddf117722d1e0,"Nvidia Orders 300,000 AI Chips as Sales Expected to Resume in China",event,"NVIDIA orders 300,000 AI chips with expected sales resumption in China.",ollama:qwen3.5:2b,strict-v2
+rss:e8fa1e4d0019d1cc489ca902,Bowen Yang plays ex-Nvidia CEO Jensen Huang in 'SNL' cold open,non_event_discussion,Comedy sketch performance unrelated to NVIDIA business.,ollama:qwen3.5:2b,strict-v2
+rss:b59173eda9f1123a0aadd068,"NVIDIA, Intel, & AMD at CES 2023: What To Expect",non_event_discussion,"CES is a conference, not a material action affecting NVIDIA.",ollama:qwen3.5:2b,strict-v2
+rss:8603fc91e0575d1b32c16780,Goldman Sachs has a message on Nvidia stock for investors,market_reaction,Goldman Sachs provides market commentary without new material action.,ollama:qwen3.5:2b,strict-v2
+rss:b5444ca10c6bde4209d3d07f,CEOs of NVIDIA and Lilly Share ‘Blueprint for What Is Possible’ in AI and Drug Discovery,non_event_discussion,"CEO collaboration on AI and drug discovery is a partnership discussion, not a material",ollama:qwen3.5:2b,strict-v2
+rss:7cfb63dfdce6a3fd1bafe0df,AMD rises as AI chip sales prediction bodes well for rivalry with Nvidia,market_reaction,Stock move without explicit material event.,ollama:qwen3.5:2b,strict-v2
+rss:7132159b7ccf7ad1fc7be168,Nvidia's $2 Trillion Wipeout: Ed Elson Says Howard Lutnick Blocked Chip Probes at Every Turn,market_reaction,Stock market move reported without explicit material causal event.,ollama:qwen3.5:2b,strict-v2
+rss:44e3bd6f2833de07bd9d4f39,First images of iQOO Neo 8 and Neo 8 Pro appear online,irrelevant,Consumer smartphone launch unrelated to NVIDIA.,ollama:qwen3.5:2b,strict-v2
+rss:2bd434973e61a6d7f8e7a669,NVIDIA Surprises with Open Source GPU Kernel Modules — and Partners for Upstreaming Into Linux,minor,Open source kernel modules are routine development activity.,ollama:qwen3.5:2b,strict-v2
+rss:9ec17b5955d0679f372b7e4f,Google unveils 2 specialized AI chip systems in growing Nvidia challenge: Report,market_reaction,Report of new chip systems without confirmed material impact.,ollama:qwen3.5:2b,strict-v2
+rss:99ba13882c5f0f37752a6cc3,"SpaceX, Nvidia, TSMC Traders Seek Protection as Cerebras' Buy Upside: Options Roundup",market_reaction,Options roundup implies market movement without stated material event.,ollama:qwen3.5:2b,strict-v2
+rss:1cae44ef85648e47ae424544,"Nvidia's next-gen AI GPUs could draw an astounding 1000 Watts each, a 40 percent increase — Dell spills the beans on B100 and B200 in its earnings call",event,Dell releases specific product details for B100 and B200 GPUs.,ollama:qwen3.5:2b,strict-v2
+rss:ebb5c8377b1f4253736000f8,"S&P 500, Nasdaq end barely changed as investors await Nvidia results",market_reaction,Stocks moved without explicit material event.,ollama:qwen3.5:2b,strict-v2
+rss:0e655bda86847ea90b91d6f2,"As San Diegans know, intelligence doesn’t guarantee good judgment",non_event_discussion,Opinion piece with no reported material action or event.,ollama:qwen3.5:2b,strict-v2
+rss:22a38ed84814b6171b60ac64,Nvidia Takes Ethernet Switching Crown,minor,Ethernet switching is a routine product development milestone.,ollama:qwen3.5:2b,strict-v2
+rss:2ffd4e3f42bc723c13ada1d6,Why Nvidia turned to Microsoft for one of its biggest leadership hires in years,minor,NVIDIA hired Microsoft executive; no material financial impact reported.,ollama:qwen3.5:2b,strict-v2
+rss:c35f2b5c3a1b443950916bcb,"Nvidia signals new pricing as Vera Rubin, CPUs and enterprise AI broaden growth",market_reaction,Market reaction due to reported CEO appointment without explicit material action.,ollama:qwen3.5:2b,strict-v2
+rss:3223b035f32878df7a173f1a,Euro area retail sales dive 1.2% in June,irrelevant,Euro area retail sales data has no material connection to NVIDIA.,ollama:qwen3.5:2b,strict-v2
+rss:f67e79e98b66e74b42c7e4e7,"NVIDIA CEO Jensen Huang Dismisses AI Fearmongering: ""AI is Not a Nuclear Weapon""",non_event_discussion,CEO statement on fearmongering without material action or financial impact.,ollama:qwen3.5:2b,strict-v2
+rss:d32e67ad6812a389b777eaeb,"Nvidia scientist praises Chinese humanoid robot, stoking interest",non_event_discussion,Scientific praise without material action or financial impact.,ollama:qwen3.5:2b,strict-v2
+rss:842d64857662970b5cf61514,"Security Firm Discovers 32 NVIDIA B300 GPUs Operating Inside China Telecom, Showing U.S. Export Controls Aren’t Curbing Top-Tier AI Hardware From Getting Out",market_reaction,Stock market move reported without explicit new material action.,ollama:qwen3.5:2b,strict-v2
+rss:b8f7d3d1d33a84808faf9ca0,"U.S. ban on Nvidia, AMD chips seen boosting Chinese rivals",market_reaction,Report of US chip ban without official action.,ollama:qwen3.5:2b,strict-v2
+rss:13d5e97f58840fb84d8cd6ab,DeepSeek research suggests Huawei's Ascend 910C delivers 60% of Nvidia H100 inference performance,market_reaction,Market reaction to deepseek research without official NVIDIA action.,ollama:qwen3.5:2b,strict-v2
+rss:788246a183504d17cd58203d,"AI means everyone can now be a programmer, Nvidia chief says",non_event_discussion,Chief's statement is opinion without new material action.,ollama:qwen3.5:2b,strict-v2
+rss:778ef922d1d2c4e5a12d508d,Amazon hits pause on Nvidia Grace Hopper superchip orders — reportedly waiting for Grace Blackwell to ship,market_reaction,Amazon paused orders without stated material impact.,ollama:qwen3.5:2b,strict-v2
+rss:b8d4f188b668171edbdd932f,Protesters halt construction at UC Berkeley’s People’s Park after clashing with police,irrelevant,Unrelated protest event has no material connection to NVIDIA.,ollama:qwen3.5:2b,strict-v2
+rss:91e2203f92f0a5ab052084a0,Not Too Close for Nvidia’s Comfort,market_reaction,Stock price movement without explicit material event.,ollama:qwen3.5:2b,strict-v2
+rss:a46881e2079c281036d53edc,Nvidia GPUs to Google TPUs: Breaking down all the AI chips,non_event_discussion,Generic comparison without material action or financial impact.,ollama:qwen3.5:2b,strict-v2
+rss:4f7aa3cc0b0545bba5fe2565,Nvidia's Huang says AI boom will create 'six-figure salaries' for those building chip factories,market_reaction,Stock market reaction to CEO salary claims without new material action.,ollama:qwen3.5:2b,strict-v2
+rss:aba3b70eb5ed6938aacf4969,"Nvidia CEO: You want AI to be super clever so it can perform tasks, but rights issues are key",market_reaction,Stock move reported without explicit material event.,ollama:qwen3.5:2b,strict-v2
+rss:045ddcbbdd305edd71a47086,Google Cloud and NVIDIA unveil Vera Rubin AI systems and new sovereign cloud tools,minor,Unveiling new tools is a routine product announcement with limited financial impact.,ollama:qwen3.5:2b,strict-v2
+rss:d316fdce9a88005bbd1521cc,Nvidia Halts H20 Chip Production Amid China’s Security Crackdown,event,NVIDIA halted production of H20 chips due to security crackdown.,ollama:qwen3.5:2b,strict-v2
+rss:e0e9337847713acd3d781a39,Nvidia Stock Outlook: What Is the Downside if AI Doesn’t Stick?,market_reaction,Stock outlook question without material event.,ollama:qwen3.5:2b,strict-v2
+rss:245ef7f77fb3f2c0bed4cbfa,NVIDIA Vera CPU Opens the Way for Agentic Scientific AI at Los Alamos National Laboratory,non_event_discussion,Report of a potential partnership without confirmed action.,ollama:qwen3.5:2b,strict-v2
+rss:d38f648ae0495ea536a1a498,Nvidia CEO Jensen Huang’s net worth passes $100B mark,market_reaction,Stock market move reported without explicit material causal event.,ollama:qwen3.5:2b,strict-v2
+rss:a6c5d5f5b350343fd3904b32,"Taiwan's Chip Show Will Go on, With or Without Jensen Huang",non_event_discussion,Speculation about an event without official action.,ollama:qwen3.5:2b,strict-v2
+rss:ea4994a98f66e28d32755810,TSMC vs. Nvidia: Which AI Stock is a Better Investment?,irrelevant,Comparing stocks without material action.,ollama:qwen3.5:2b,strict-v2
+rss:5415930a62d0395a1a25268c,Beyond Be-leaf: Immersive 3D Experience Transports Audiences to Natural Worlds With Augmented Reality,non_event_discussion,Generic product announcement without material impact or reported action.,ollama:qwen3.5:2b,strict-v2
+rss:ef870cf9f55551e941c4df26,Nvidia earnings preview: Q2 2027,non_event_discussion,Speculation about future earnings without official announcement.,ollama:qwen3.5:2b,strict-v2
+rss:c74d7833a871c014cffac54c,Nvidia Stock Is Below $200. What History Suggests Is the Floor.,market_reaction,Stock price movement without explicit material event.,ollama:qwen3.5:2b,strict-v2
+rss:6a88e804354c2507e1234004,"SK chief meets Nvidia, Google CEOs to explore AI cooperation",minor,SK Chief meeting with tech leaders is a minor collaboration without material impact.,ollama:qwen3.5:2b,strict-v2
+rss:2347e45532f1480b816ce41a,Here’s Why Nvidia Stock Will Reach $10 Trillion Market Cap By 2030,market_reaction,Stock price movement without new material event.,ollama:qwen3.5:2b,strict-v2
+rss:5c541e5b4b60e1163760dfd2,Chainalysis Staff Layoffs into Second Round — Blames Market Conditions,market_reaction,Staff layoffs reported without explicit material impact on NVIDIA earnings.,ollama:qwen3.5:2b,strict-v2
+rss:88099479a83871984ddf36b3,"First Xbox Title, ‘Gears 5,’ Joins GeForce NOW",minor,Xbox game release does not impact NVIDIA earnings or supply.,ollama:qwen3.5:2b,strict-v2
+rss:31a3763d2f37ed8d71258f35,TSMC rallies on deeper Nvidia partnership,minor,TSMC partnership is a routine collaboration without reported material financial impact.,ollama:qwen3.5:2b,strict-v2
+rss:8d9b4759e6e3b71f89ddb439,Should You Pick Nvidia Over Microsoft?,market_reaction,Stock comparison without material action.,ollama:qwen3.5:2b,strict-v2
+rss:0149e3f262c1c4e938f11bbf,Charts: Nvidia's China AI chip lead shrinks 80% as Huawei closes in,market_reaction,Stock market move due to reported geopolitical pressure on Huawei.,ollama:qwen3.5:2b,strict-v2
+rss:e13fef4e31251e205e0de607,Nvidia Earnings: Business as Usual as Forecasts Suggest That All Is Well and Shares Are Cheap,market_reaction,Stock move without explicit material event.,ollama:qwen3.5:2b,strict-v2
+rss:e06a627925608ec3087e405c,Apple-Nvidia Friends Again? Nvidia Says Its Chips In Google Cloud Are Powering Apple Intelligence,minor,NVIDIA reports partnership with Apple in AI chips.,ollama:qwen3.5:2b,strict-v2
+rss:532834252f5a1409fdcfd9df,A MediaTek-powered PC with an Nvidia GPU? It's not as crazy as it sounds,non_event_discussion,Speculation about a hypothetical product without official confirmation.,ollama:qwen3.5:2b,strict-v2
+rss:9be5c49a44081a8a6ca41cef,Nvidia AI chip share in China falls as Huawei catches up- Reuters,market_reaction,Stock move reported without explicit material event.,ollama:qwen3.5:2b,strict-v2
+rss:ed87c6f36c3be9cd933ab5fd,Shocking footage shows shooter charging toward agents at White House Correspondents’ Dinner,irrelevant,News about a shooting unrelated to NVIDIA.,ollama:qwen3.5:2b,strict-v2
+rss:37eb4ed68c40965997265cbc,NVIDIA Retained 80% Discrete GPU Market Share Versus AMD’s 20% In Q2 2022 Despite Gaming Revenue Losses,market_reaction,Stock market move reported without explicit new material causal event.,ollama:qwen3.5:2b,strict-v2
+rss:9e41061ebede4086667317d0,Nvidia Competitors: Who Are the AI Chip Alternatives?,irrelevant,Question about competitors does not report a material action or event.,ollama:qwen3.5:2b,strict-v2
+rss:218613eb832712d07faf8ac6,China's Huawei says AI chip demand outstrips supply as it steps up Nvidia challenge,market_reaction,Huawei claims higher demand but no confirmed action.,ollama:qwen3.5:2b,strict-v2
+rss:c2d17fd2c3ad9cb1bfede835,This Bitcoin Miner's Stock Is Soaring on a $9.7B AI Data Center Deal With Microsoft,market_reaction,Stock surge due to reported deal without explicit material action.,ollama:qwen3.5:2b,strict-v2
+rss:5e0b93aeb990d7a4a572e5e5,"If You Had Invested $5,000 in Nvidia Stock at Its IPO, Here's How Much You'd Have Now",market_reaction,Stock price movement without explicit material event.,ollama:qwen3.5:2b,strict-v2
+rss:c69bb0c320ee7b688771ea50,Nvidia Reels After China’s A.I. Breakthrough (Published 2025),market_reaction,Stock move reported without explicit material event.,ollama:qwen3.5:2b,strict-v2
+rss:bcc10f3c48707f58cf06c496,'I made the deal': Trump says he 'convinced' Nvidia board to reinstate Jensen Huang,market_reaction,Trump's statement about convincing Nvidia board is speculation without confirmed action.,ollama:qwen3.5:2b,strict-v2
+rss:3ebcf9402c0f473d5e157300,NVIDIA To Dominate AI Share In 2024 With An Estimated $46 Billion In Data Center Revenue,market_reaction,Stock move without explicit new material action.,ollama:qwen3.5:2b,strict-v2
+rss:7508b7d16d5311629ee84a6e,Nvidia Lives Up to the Hype - 5 Charts Show Why,market_reaction,Stock move without explicit material event.,ollama:qwen3.5:2b,strict-v2
+rss:eda8b1920e8ec1dda84147d0,"Nvidia CEO predicts AI will be a ‘net job creator,’ but warns of disruption",non_event_discussion,CEO prediction without new material action.,ollama:qwen3.5:2b,strict-v2
+rss:32836a058b643a021f2ddec0,RTX 5080 and other GeForce 50 series board MSRPs supposedly to blame for hefty AIB prices,market_reaction,Market reaction due to rumored price changes without confirmed action.,ollama:qwen3.5:2b,strict-v2
+rss:a77ce9f87999795f07104e68,Hopper and Blackwell boost Nvidia's third quarter revenues,event,NVIDIA reported Q3 revenue increase from new chip launches.,ollama:qwen3.5:2b,strict-v2
+rss:f2555813c89d41b1b8fb5289,‘An Act of War’: Inside America’s Silicon Blockade Against China (Published 2023),market_reaction,Reported stock market reaction to geopolitical sanctions.,ollama:qwen3.5:2b,strict-v2
+rss:a4b5a61f99613d634d81a730,Bay Area tech CEO worth $35 billion says 'suffering' wasn't worth it,market_reaction,Stock market move without explicit material event.,ollama:qwen3.5:2b,strict-v2
+rss:00217c5d7576b7e49b43b2fc,Quantum Computing Company Infleqtion Is Going Public. It's a Nvidia Partner and Already Has Sales.,non_event_discussion,Speculation about an unconfirmed partnership without official action.,ollama:qwen3.5:2b,strict-v2
+rss:b9b92fa1aa8802c27f656be6,"Jensen Huang pours cold water on an AI bubble, and says ‘Nvidia is unlike any other accelerator’ in the boom",market_reaction,Stock market move without explicit material event.,ollama:qwen3.5:2b,strict-v2
+rss:65daa495fd535e4eb730b525,The rise and rise of Nvidia stock,market_reaction,Stock movement without explicit material event.,ollama:qwen3.5:2b,strict-v2
+rss:9851834c1a1ae1ff85eb872d,"[News] SK hynix Starts Mass Production of 192GB SOCAMM2, Tapping 1c DRAM and NVIDIA Rubin Optimization",minor,SK hynix announces production using NVIDIA Rubin optimization.,ollama:qwen3.5:2b,strict-v2
+rss:06a6c9431eafdff2965c2d8a,"Zacks Investment Ideas feature highlights: Amazon, Alphabet, Meta Platforms and Nvidia",market_reaction,Stock market move without explicit material event.,ollama:qwen3.5:2b,strict-v2
+rss:2359210633617c0974676eee,"Who is Jensen Huang, Nvidia CEO and one of the world’s richest men?",non_event_discussion,Question about CEO identity without reported action.,ollama:qwen3.5:2b,strict-v2
+rss:7188cd6a666f3075fe66cd02,Kris Bernal reacts to memes following viral ‘Starstruck’ haircut,non_event_discussion,Celebrity reaction to internet memes is speculation without material impact.,ollama:qwen3.5:2b,strict-v2
+rss:fa968ac6ad332ec052a75548,NVDA Stock Soars Amid Tech Earnings; Is Nvidia A Buy?,market_reaction,Stock surge reported without explicit material event.,ollama:qwen3.5:2b,strict-v2
+rss:609675e7db513e91948d6bb6,Nvidia CEO downplays role in lifting US ban on chip sales to China,market_reaction,CEO statement does not constitute new material action.,ollama:qwen3.5:2b,strict-v2
+rss:4bd87b2991de8d4f86a48256,"Nvidia 'Blackwell' Architecture Rumored to Use TSMC 3nm, Up to 2.6X Faster Than RTX 40 Series",non_event_discussion,Rumor about architecture specs without official confirmation.,ollama:qwen3.5:2b,strict-v2
+rss:1227831d2e9f6b8c466a0af0,"What are Google TPUs, and why are they bad news for Nvidia?",non_event_discussion,Questioning the nature of TPU chips without official action.,ollama:qwen3.5:2b,strict-v2
+rss:4c40748a73803e0e1f8fd4b0,Nvidia earnings could test a fragile market. Five stocks are already offering clues,market_reaction,Stocks reacting to earnings report without new material action.,ollama:qwen3.5:2b,strict-v2
+rss:afe089c3ee29d63d6f564f74,"NVIDIA Reverses Course on Donation Matching for Gaza Charities, Causing Internal Rift",market_reaction,Stock market move without explicit material action.,ollama:qwen3.5:2b,strict-v2
+rss:19008d6bce3cf3021871b35d,The Best AI Stocks to Buy Now,market_reaction,Stock market move without explicit material event.,ollama:qwen3.5:2b,strict-v2
+rss:1b2a90fb77382b585e6475d4,Nvidia earnings preview: what to expect as Kress faces first test without Huang,market_reaction,Stock move reported without explicit material event.,ollama:qwen3.5:2b,strict-v2
+rss:e492db95356267dcaea510b5,Nvidia officially launches their RTX 4090D graphics card in China,event,NVIDIA officially launches new graphics card in China.,ollama:qwen3.5:2b,strict-v2
+rss:975cda84ea57c9f0b6d2f005,Charted: Nvidia’s Stock Performance (2019-2025),irrelevant,Historical performance summary without material new event.,ollama:qwen3.5:2b,strict-v2
+rss:fd8edd90a22df8ee966eb9c5,Social Security: You Could Lose Your Benefits If You Didn’t Report Your Marriage to the SSA,irrelevant,Social Security benefits claim unrelated to NVIDIA.,ollama:qwen3.5:2b,strict-v2
+rss:15c457b5327e16d4a787eb0f,"Nvidia Unveils RTX Spark, an Arm-Based Superchip for Windows PCs",minor,NVIDIA unveils new chip product.,ollama:qwen3.5:2b,strict-v2
+rss:ed1f288e1cc0d3598ace6b03,"Illegal Nvidia Blackwell Ultra B300 GPUs found inside state-owned China Telecom's network — Nvidia says chip smuggling is 'a drop in the bucket,' insists it remains a non-factor",market_reaction,Stock market move reported without explicit new material action.,ollama:qwen3.5:2b,strict-v2
+rss:a54c36a1e082324e8d0ae762,Jensen Huang's $75M gift to Vanderbilt argues art decides what technology is for,non_event_discussion,Speculation on CEO's personal donation without official action.,ollama:qwen3.5:2b,strict-v2
+rss:ee8643b0bab5c6f3ebdc53ab,Nvidia CEO rebuts bubble fears as he lines up partners,non_event_discussion,CEO rebutting fears is speculation without confirmed material action.,ollama:qwen3.5:2b,strict-v2
+rss:2813bc2b41118ad436a811dd,"NVIDIA Dividend: NVDA Yield, Payout History and Ex-Date",market_reaction,Stock price movement due to dividend announcement.,ollama:qwen3.5:2b,strict-v2
+rss:28df10a5d231a4c4eacbf36d,NVIDIA Sets Conference Call for Third-Quarter Financial Results,event,NVIDIA announces scheduled earnings conference call.,ollama:qwen3.5:2b,strict-v2
+rss:cd114582ee6b4309f9900bb3,Nvidia China Curbs Could Hit AMD and AI Chip Stocks - NVIDIA (NASDAQ:NVDA),market_reaction,Stocks likely reacting to potential regulatory action affecting chip supply.,ollama:qwen3.5:2b,strict-v2
+rss:94281f53f554c1540babd200,"Nvidia's Jensen Huang says ‘to be a CEO is a lifetime of sacrifice,' but his parents prepared him for the 'pain and suffering' of leadership",non_event_discussion,"CEO quote about personal sacrifice, not material action or financial impact.",ollama:qwen3.5:2b,strict-v2
+rss:aa73b5ac690b6b6969ea369b,"EXCLUSIVE: US DOJ is inquiring about Nvidia's purchase of Hugging Face, sources say",non_event_discussion,Reported inquiry without official action.,ollama:qwen3.5:2b,strict-v2
+rss:33b3af184bfd97a1037b3339,The $20 Billion Admission: Why NVIDIA Just Bought Into the ASIC Revolution with Groq,market_reaction,Stock market move without explicit new material action.,ollama:qwen3.5:2b,strict-v2
+rss:5393066b509c06c1c100efe8,Nvidia CEO Reveals Next-Gen Architecture Will Be Named Rubin,non_event_discussion,CEO announcement without material impact on NVIDIA earnings or supply.,ollama:qwen3.5:2b,strict-v2
+rss:a3e69616c5d1947db9ce5dc4,Reducing High-Bandwidth Memory Bottlenecks in JAX-Based LLM Training with Host Offloading,minor,"Host offloading is a routine technical optimization, not a material event.",ollama:qwen3.5:2b,strict-v2
+rss:bbf7e5695c837b82b05abd44,TSMC vs. Nvidia: Which AI Supercycle Growth Stock Is the Better Long-Term Buy?,irrelevant,Comparative analysis of growth stocks does not constitute a material event.,ollama:qwen3.5:2b,strict-v2
+rss:84669b04361855c5991428ed,Exclusive | SEC Is Probing Nvidia Amid Departure of CEO Jensen Huang,market_reaction,Stock move reported without explicit material event.,ollama:qwen3.5:2b,strict-v2
+rss:42a4588ab73926a870f94ef8,Jensen Huang reinstated as Nvidia CEO,event,CEO reinstatement is a material personnel change.,ollama:qwen3.5:2b,strict-v2
+rss:a777fb874619125c74ab25b6,"Trump Calls for Nvidia to Rehire Jensen Huang, but Prediction Markets Put Odds at Just 3%",market_reaction,Prediction markets indicate low odds of rehire without official confirmation.,ollama:qwen3.5:2b,strict-v2
+rss:eb98f5cda83b22e711da2bf0,Trump asks Nvidia to give Jensen Huang a ‘second chance’,market_reaction,Stock move reported without explicit material causal action.,ollama:qwen3.5:2b,strict-v2
+rss:e4172d8af25117ce4867623f,"Nvidia starts selling rebranded A100 data center GPUs in China, bypasses US export bans",event,NVIDIA releases new product with explicit bypass of export controls.,ollama:qwen3.5:2b,strict-v2
+rss:d60f5085cac0f312799a5d15,Nvidia CEO says AI boom far from over after tepid sales forecast,market_reaction,Stock move reported without explicit material event.,ollama:qwen3.5:2b,strict-v2
+rss:3f7016e20deaaf19abfe786a,Power the Next Wave of Applications with NVIDIA BlueField-3 DPUs | NVIDIA Technical Blog,non_event_discussion,Technical blog post about product features without material action.,ollama:qwen3.5:2b,strict-v2
+rss:ddd5e3ce1aa3aafa17463d7d,How Nvidia surpassed Microsoft and Apple to become world’s most valuable company,market_reaction,Stock market move without explicit material event.,ollama:qwen3.5:2b,strict-v2
+rss:61f41d42d17b9598f320e829,"Nancy Pelosi Sells Nvidia, Apple And Loads Up On Google-Parent Alphabet And Amazon Calls",market_reaction,Stocks reacted to reported sales of Nvidia and other companies.,ollama:qwen3.5:2b,strict-v2
+rss:7cd3faa4d4cc59918598426e,"NVIDIA GTC 2025 Unveils Revolutionary Chips, Systems, and Optical Networking for Hyperscale AI Data Centers",non_event_discussion,GTC conference announcement without concrete material action or reported impact.,ollama:qwen3.5:2b,strict-v2
+rss:d0ce2d92e88a809fe41d6eaa,Nvidia power players: Meet the 13 leaders driving the AI chip giant's massive success,non_event_discussion,Generic list of unnamed leaders without specific material action or reported event.,ollama:qwen3.5:2b,strict-v2
+rss:74dbb67ed0f5780157f06d97,AI: Nvidia Reigns,market_reaction,Stock move without explicit material event.,ollama:qwen3.5:2b,strict-v2
+rss:88f5943ce914b6e4eaeb3138,"Nvidia's Crash, Gold's China Boost and Gensler's AI Bubble Warning: This Week in Economics",market_reaction,Market reaction to economic news without material NVIDIA action.,ollama:qwen3.5:2b,strict-v2
+rss:a0ddf6ad067b1cdec8be338d,"NVIDIA B100 “Blackwell” GPUs To Be Made On TSMC 3nm Process, Launching In Q4 2024",event,NVIDIA confirms manufacturing process and launch date for Blackwell GPUs.,ollama:qwen3.5:2b,strict-v2
+rss:8ce45fd276f5980e66e4b3a2,"How Dell, Lenovo And Supermicro Are Adapting To Nvidia's Fast AI Chip Transitions",non_event_discussion,Reports on vendor adaptation strategies without material action.,ollama:qwen3.5:2b,strict-v2
+rss:26779c0b48d260a09ef26d71,"Big Tech AI race continues: Top announcements from Google, Nvidia, Adobe, & Microsoft this week",non_event_discussion,Generic tech news without material action.,ollama:qwen3.5:2b,strict-v2
+rss:4e3c01f0a1f425c9bb3f25a6,Nvidia CEO says its advanced packaging technology needs are changing,non_event_discussion,CEO statement without new material action or impact.,ollama:qwen3.5:2b,strict-v2
+rss:46840837f32fa2b015f35d46,Trump says Jensen Huang told him Monday he didn't know paramour 'was a spy',market_reaction,Stock market reaction to CEO statement about potential spy allegations.,ollama:qwen3.5:2b,strict-v2
+rss:140658752ddc4602ac93737b,Could Jensen Huang Land At Nvidia Rival Intel?,non_event_discussion,Speculation about a potential departure without official confirmation.,ollama:qwen3.5:2b,strict-v2
+rss:69e3b5fc425439170233c520,Stock Market Sectors: 11 Official GICS Groups,irrelevant,General stock market sector news without specific NVIDIA material impact.,ollama:qwen3.5:2b,strict-v2
+rss:07070a35f7a3199484e91517,MRVL Stock Is Ripping Overnight After Nvidia CEO Crowns It 'Next Trillion-Dollar Company',market_reaction,Stock move reported without explicit material event.,ollama:qwen3.5:2b,strict-v2
+rss:b68241c96d546e44bee57262,Exclusive: Nvidia's fastest AI chip ever is finally available for preorder — and you can get the GH200 for as little as $4.99 per hour,market_reaction,Stock price likely reacted to new product availability announcement.,ollama:qwen3.5:2b,strict-v2
+rss:abcb905f5d7bd10894ff43a9,NVIDIA GeForce RTX 4070 & 4060 Ti Founders Edition GPUs See Price Drop Below MSRP In China,market_reaction,Stock market move reported without explicit new material action.,ollama:qwen3.5:2b,strict-v2
+rss:484868b9b639d4a95d779b41,The two companies driving the modern economy : Planet Money,non_event_discussion,"Planet Money is a podcast discussing economics, not an official NVIDIA event.",ollama:qwen3.5:2b,strict-v2
+rss:b69ab1f0a13d9b3f5b6e8700,"Nvidia: Risk Building, Earnings Revisions Can Turn Negative (NASDAQ:NVDA)",market_reaction,Stock market move without explicit material event.,ollama:qwen3.5:2b,strict-v2
+rss:453458629efff7c49c67928e,Nvidia's Jensen Huang - the indispensable godfather of AI,non_event_discussion,"Subject is a person title, not an event.",ollama:qwen3.5:2b,strict-v2
+rss:02d953ca0dae81c2289f5168,Forest Whitaker to receive Palme d'Or at Cannes,irrelevant,Unrelated celebrity award announcement with no impact on NVIDIA.,ollama:qwen3.5:2b,strict-v2
+rss:165ca5417f711e6588cb1054,What’s going on with Nvidia CEO Jensen Huang’s daily selling of massive chunks of stock?,non_event_discussion,Speculation about CEO's personal stock sales without official action.,ollama:qwen3.5:2b,strict-v2
+rss:dc0ab4047e607f90ac4799d2,Benchmarks Show Cloud Users Can Get 3x Boost for Graphics Workloads With NVIDIA RTX Virtual Workstation,market_reaction,Stock move reported without explicit material causal event.,ollama:qwen3.5:2b,strict-v2
+rss:c42877178cb47f718eaf1bd4,NVIDIA To Become The Worlds Leading CPU Supplier With Vera Hitting $20 Billion Revenue This Year,market_reaction,Report of revenue target without confirmed new material action.,ollama:qwen3.5:2b,strict-v2
+rss:126207cbc0db976b1e94b66b,Mitch McConnell Votes with Democrats Against Tulsi Gabbard’s DNI Confirmation,irrelevant,Unrelated political event to NVIDIA.,ollama:qwen3.5:2b,strict-v2
+rss:47c192ba3129d41da01b2253,Accelerate agentic AI with NVIDIA Nemotron models on Amazon EKS and SageMaker HyperPod EKS,minor,NVIDIA announces new model deployment on existing services.,ollama:qwen3.5:2b,strict-v2
+rss:151cbdc70d0f5f8c6217bce7,Intel: our new Ponte Vecchio GPU is 2.5x faster than NVIDIA A100 GPU,irrelevant,Intel's Ponte Vecchio GPU comparison to NVIDIA A100 is unrelated to NVIDIA.,ollama:qwen3.5:2b,strict-v2
+rss:0a1177ea62ef45e2bbccd103,Nvidia reveal the GeForce RTX 4060 Ti and RTX 4060 – here’s everything you need to know,non_event_discussion,Routine product announcement without material impact or new action.,ollama:qwen3.5:2b,strict-v2
+rss:6780f43ac0f905b404ea167d,Apple pitches itself as a paragon of privacy. So why is it reportedly planning more ads on the iPhone?,market_reaction,Reported ad plans without confirmed material action.,ollama:qwen3.5:2b,strict-v2
+rss:16598394cc860a9a8599eeaa,Nvidia’s $4 Trillion Stock Rally Faces More Threats Than Ever,market_reaction,Stock rally faces threats without new material action.,ollama:qwen3.5:2b,strict-v2
+rss:9fbf358f2f7132a3385a0483,Visual Language Intelligence and Edge AI 2.0 with NVIDIA Cosmos Nemotron,non_event_discussion,News about new AI models without official action.,ollama:qwen3.5:2b,strict-v2
+rss:4b1bb682b9eb59cebd47c6e7,NVIDIA GeForce RTX 4060 Ti Name Gets Confirmed,non_event_discussion,Routine product name announcement without material financial impact.,ollama:qwen3.5:2b,strict-v2
+rss:57cb68596866e514d5a01140,'India will not only export CEOs but...': Reliance Industries' Mukesh Ambani and NVIDIA CEO Jensen Huang discuss India's role in AI revolution,non_event_discussion,No official action or material event reported.,ollama:qwen3.5:2b,strict-v2
+rss:cfd494e1e9de5c5a40994d44,Value Options: Nvidia Without Jensen: Does the Price Now Make Sense?,market_reaction,Stock price movement without explicit material event.,ollama:qwen3.5:2b,strict-v2
+rss:97356a33c046fb361b968e87,NVIDIA RTX Pro 6000 Blackwell Server Edition Liquid Cooled 1,non_event_discussion,Generic product announcement without material impact.,ollama:qwen3.5:2b,strict-v2
+rss:4352edc8275e462e72b4c8d7,Nvidia's CEO Huang says there's a ‘0% chance’ AI ends the world — 4 AI giants are sued over an alleged pact to slow it,market_reaction,Stock move reported without explicit material causal event.,ollama:qwen3.5:2b,strict-v2
+rss:a776492c50aa4fff266a7a85,"With IIT-Bombay dreams, Aseesjot tops Tricity with 99.8 pc in class 10",irrelevant,School performance unrelated to NVIDIA or AI industry.,ollama:qwen3.5:2b,strict-v2
+rss:2a119949d00b2670e9797110,Generating 3D models from text with Nvidia’s Magic3D,minor,Routine product development announcement without material financial impact.,ollama:qwen3.5:2b,strict-v2
+rss:e1afdccb38a906e13814a601,Skillsoft’s new legal chief brings 30 years of legal experience,non_event_discussion,Skillsoft's hiring announcement is unrelated to NVIDIA.,ollama:qwen3.5:2b,strict-v2
+rss:b1074d2671e766c2f1d8f478,Nvidia Vera Rubin Claims 30x Agentic AI Gains,market_reaction,Stock move reported without new material action.,ollama:qwen3.5:2b,strict-v2
+rss:b26553ce44bd180087b709a8,Meta Platforms (FB) Changes Ticker to META,market_reaction,Stock ticker change reported without material financial impact.,ollama:qwen3.5:2b,strict-v2
+rss:934c087ce1c092af007e72a9,"AI-focused manufacturing startup raises $106 million, from Nvidia and others",minor,Startup funding includes Nvidia but no material impact on NVIDIA earnings.,ollama:qwen3.5:2b,strict-v2
+rss:4cdbcced232cbf8bc80f18a2,"NVIDIA Blackwell B100 GPUs Coming This Year & Upgraded B200 For 2025’s AI Data Centers, Dell Confirms",event,Dell confirms new GPU specifications for 2025.,ollama:qwen3.5:2b,strict-v2
+rss:f3fb384f2117c49e36d3272d,"Key partner to Nvidia, ASML and TSMC brings next-gen RAM and NAND replacements even closer",minor,Partnership announcement with no material financial impact.,ollama:qwen3.5:2b,strict-v2
+rss:936db017840499b43e5b4d68,This Is Nvidia’s Price Prediction Heading Into 2026 According To This Market,market_reaction,Market move reported without explicit material event.,ollama:qwen3.5:2b,strict-v2
+rss:faca6144e247dfd51683f960,Nvidia GeForce RTX 4000 series could be launched earlier than initially anticipated,non_event_discussion,Speculation about launch timing without official announcement.,ollama:qwen3.5:2b,strict-v2
+rss:7f865a152ffed42def825946,Nvidia C.E.O. Is Not Worried About Rising A.I. Industry Competition (Published 2023),non_event_discussion,No new material action or event reported; speculation on CEO sentiment.,ollama:qwen3.5:2b,strict-v2
+rss:3bed87d88a49341e90a0c129,China rejects report alleging executive with ties to Nvidia CEO worked for Beijing,market_reaction,Stock market reaction reported without explicit material action.,ollama:qwen3.5:2b,strict-v2
+rss:1d8e911ddb5dc5a437ab2096,Nvidia's Chinese graphics card beats ban 'by overclocking',market_reaction,Stock move reported without explicit new material action.,ollama:qwen3.5:2b,strict-v2
+rss:1e509c8c2889324ebef93d86,"'Everyone is a programmer' with generative A.I., says Nvidia chief",non_event_discussion,CEO statement without new material action.,ollama:qwen3.5:2b,strict-v2
+rss:ccdd1be226091704b00689d7,Trump Imposes Limited Tariffs on Foreign Semiconductors,market_reaction,Trump imposes tariffs affecting semiconductor supply.,ollama:qwen3.5:2b,strict-v2
+rss:86bdf30a025574d6606cf471,"NVIDIA’s CEO Says You Shouldn’t Talk Bad About AI, Saying That Those Fueling the “Doomer Narrative” Are Deeply Conflicted People",non_event_discussion,CEO commentary on public sentiment regarding AI is speculation without new material action.,ollama:qwen3.5:2b,strict-v2
+rss:6ea64407478cf15660e81a0b,AI: Is Microsoft and Nvidia's dominance damaging?,market_reaction,Questioning market impact without new material action.,ollama:qwen3.5:2b,strict-v2
+rss:848036eccee8127dfeb497cc,Nvidia CEO embraces Trump as company soars,market_reaction,Stock surge without stated material action.,ollama:qwen3.5:2b,strict-v2
+rss:80c3a811cabe4be795581895,"Nvidia Sr. Director of AI Research: ""Israel must invest more in AI to reclaim a leadership position in this field""",non_event_discussion,Statement by senior director regarding Israel's AI investment.,ollama:qwen3.5:2b,strict-v2
+rss:919c2d46cc5a8785ac9bef9a,US takes step to halt Nvidia AI chip shipments to Chinese firms outside China,event,US government halts shipments of AI chips to Chinese firms.,ollama:qwen3.5:2b,strict-v2
+rss:e3efc9739f6f21568ac9845d,TU/e among first to acquire NVIDIA’s newest AI supercomputer powered by world’s most powerful AI platform,minor,TU/e acquired a new AI supercomputer using NVIDIA's platform.,ollama:qwen3.5:2b,strict-v2
+rss:10beaa2936f226bb48edaf21,"NVIDIA GeForce RTX 3090 SUPER teased: black cooler, but never released",non_event_discussion,Tease without release is speculation.,ollama:qwen3.5:2b,strict-v2
+rss:d164017d9741a0fd87674090,"NVIDIA AI Turbocharges Industrial Research, Scientific Discovery in the Cloud on Rescale HPC-as-a-Service Platform",minor,NVIDIA announces cloud platform for industrial research without material financial impact.,ollama:qwen3.5:2b,strict-v2
+rss:cae25479fd22c4cbbb0e4f25,Trump says FBI is investigating Nvidia CEO Jensen Huang’s relationship with alleged Chinese spy,market_reaction,Report of investigation without official action.,ollama:qwen3.5:2b,strict-v2
+rss:c8b68b3a60cb05207941131f,Nvidia CEO Jensen Huang takes a $2.5 million pay cut after disappointing sales,market_reaction,Stock market move reported without explicit new material action.,ollama:qwen3.5:2b,strict-v2
+rss:1f074ae18ac50f2d7f66e822,Nvidia CEO Jensen Huang returns to Vietnam,non_event_discussion,CEO return is a personnel update without reported material action.,ollama:qwen3.5:2b,strict-v2
+rss:12f306e905a4288aaff2474b,Trump Will Allow China To Buy Nvidia Chips But Not Its ‘Most Advanced’,market_reaction,Trump's policy announcement without confirmed action.,ollama:qwen3.5:2b,strict-v2
+rss:7df671e5c903b23aa17b58f9,Groq and Nvidia Enter Non-Exclusive Inference Technology Licensing Agreement to Accelerate AI Inference at Global Scale,minor,Licensing agreement with no exclusivity terms.,ollama:qwen3.5:2b,strict-v2
+rss:e39782e9bed6ee832178f62a,Nvidia: AI boom not dead yet,market_reaction,Stock move without explicit material event.,ollama:qwen3.5:2b,strict-v2
+rss:6a42a9c8fcc0e5a2a73f9f10,Nvidia tweaks flagship H100 chip for export to China as H800,market_reaction,Stock move reported without explicit new material action.,ollama:qwen3.5:2b,strict-v2
+rss:f8c57fcc6a46ba2b3181396d,"Google Leverages NVIDIA Blackwell GB200 NVL Racks For Its AI Cloud Platform, Liquid Cooled Computing",event,Google announced using NVIDIA Blackwell racks for AI cloud platform.,ollama:qwen3.5:2b,strict-v2
+rss:228d4fc4a5bf22ab8cbf7511,CNBC: ByteDance building AI chip capacity outside China using Nvidia Blackwell,market_reaction,Market reaction to news about ByteDance's potential use of NVIDIA chips.,ollama:qwen3.5:2b,strict-v2
+rss:4e7e4e1b6f4cfe84e79b9b9b,Shining Brighter Together: Google’s Gemma Optimized to Run on NVIDIA GPUs,minor,Google's Gemma optimized for NVIDIA GPUs is a routine product collaboration.,ollama:qwen3.5:2b,strict-v2
+rss:3c42140eb4fd2b37472c1932,Nvidia earnings: TSM's results may give 'a clue' on what to expect,market_reaction,Market reaction based on potential TSMC results without confirmed material action.,ollama:qwen3.5:2b,strict-v2
+rss:3bd75732b509df89dd1019b6,Nvidia's CEO says China is still finalising licence for H200 chip,market_reaction,Report of potential export controls without official action.,ollama:qwen3.5:2b,strict-v2
+rss:a67f06ebb2ad7b6d952530f8,NVIDIA Unveils Next-Generation HGX H200 AI Chip,event,NVIDIA unveils new chip with concrete product launch.,ollama:qwen3.5:2b,strict-v2
+rss:8c137f69f81f0e1c51f330e0,Disney tops Netflix on streaming subscribers,irrelevant,Disney's subscriber ranking is unrelated to NVIDIA.,ollama:qwen3.5:2b,strict-v2
+rss:2c84685b3a2d98e1afcd0f97,How to spot the warning signs of a potential mass shooter,irrelevant,Topic is unrelated to NVIDIA earnings or AI business.,ollama:qwen3.5:2b,strict-v2
+rss:397638062099469d8efe1a6e,Nvidia Faces a New China Reality After Trump's Latest AI Chip Comments,market_reaction,Trump comments imply regulatory action affecting NVIDIA.,ollama:qwen3.5:2b,strict-v2
+rss:57cea939c40d950337d7b919,"NVIDIA kills NVLink support for Ada Lovelace, a silent death for SLI",market_reaction,Stock market move without explicit material action.,ollama:qwen3.5:2b,strict-v2
+rss:905460e2d0e646073de64c90,India accuses China's Huawei of tax evasion - government source,irrelevant,Tax dispute between countries does not impact NVIDIA earnings or supply.,ollama:qwen3.5:2b,strict-v2
+rss:4ee6673738f86bbaa988ea58,NVIDIA and SK hynix Announce Multiyear Technology Partnership to Advance Memory for AI Factories,minor,"NVIDIA announces partnership with SK hynix for memory, limited financial impact.",ollama:qwen3.5:2b,strict-v2
+rss:17d639c8196d017108d1b53f,"Why Michael Burry of 'The Big Short' is betting against Nvidia, Palantir, and AI",market_reaction,Market reaction to analyst speculation without confirmed material action.,ollama:qwen3.5:2b,strict-v2
+rss:8a55f85df2f9ea7715a2ce98,"Wall Street indexes end lower; investors brace for jobs data, Nvidia results",market_reaction,Stocks reacted to reported earnings and upcoming jobs data.,ollama:qwen3.5:2b,strict-v2
+rss:faee781e1c14a41d780f9b54,"Nvidia To Invest US$3 Billion In Meta, Expand Muse AI Partnership",minor,NVIDIA announces partnership with Meta and expands AI collaboration.,ollama:qwen3.5:2b,strict-v2
+rss:aab6edbf801b5e2782bba140,NVIDIA's market share in China's AI chip market drops to 55% as domestic brands capture 41%,market_reaction,Market share drop reported without explicit new material action.,ollama:qwen3.5:2b,strict-v2
+rss:1ebf03d0056993a2f8245228,"Nvidia CEO Jensen Huang Warns ‘Everyone’s Job Will be Affected by AI,’ But Hopes It Will ‘Enhance’ Most Jobs, Not Destroy Them",non_event_discussion,CEO statement without new material action or reported impact.,ollama:qwen3.5:2b,strict-v2
+rss:0f9ef78e61ad6ad38d65ecfd,Microsoft bets big on new Maia 300 AI chip to reduce reliance on NVIDIA GPUs,market_reaction,Microsoft bet on new chip without explicit material action.,ollama:qwen3.5:2b,strict-v2
+rss:ca69575bfc288924246503a4,The Unsung Kings of AI: Why NVIDIA Can’t Build GPUs Without TSMC and SK Hynix,non_event_discussion,Speculation on supply chain dependencies without official action.,ollama:qwen3.5:2b,strict-v2
+rss:a7ea18d7876fd10cbe57347e,Nvidia’s Huang Says Mythos Shows Need for US-China AI Dialogue,non_event_discussion,CEO statement on dialogue is speculation without official action.,ollama:qwen3.5:2b,strict-v2
+rss:055a7c295d07459c86215efe,Quantum computing stocks take a hit as Nvidia CEO predicts long road ahead,market_reaction,Stocks reacted to CEO prediction without new material action.,ollama:qwen3.5:2b,strict-v2
+rss:1d428055722895aec3169d35,"NVIDIA Blackwell AI Chips Reportedly Delayed By Several Months, Culprit Being A Design Flaw",market_reaction,Report of delay without confirmed new action.,ollama:qwen3.5:2b,strict-v2
+rss:eb147723c3fac110dd45e583,NVIDIA RTX 6000 Ada Generation Top-End Workstation GPU Review - Page 2 of 7,non_event_discussion,Review article does not report material action or event.,ollama:qwen3.5:2b,strict-v2
+rss:4ab63f8167217fce110b02f5,"Nvidia’s financing risks could keep AI chip stocks under pressure, analyst says",market_reaction,Market move without explicit material event.,ollama:qwen3.5:2b,strict-v2
+rss:341e2909acec0e326bcb79cb,Nvidia chips pile up in Hong Kong as China withholds import approval,market_reaction,Stock market reaction to reported regulatory action.,ollama:qwen3.5:2b,strict-v2
+rss:7f5a7da812bf8ff585ab7082,"CNBC-TV18 #AIPulse | OpenAI Revenue Concerns, Google’s Gemini Agent & SpaceX’s Spectrum Deal * OpenAI tells investors annualised revenue approaching $50 bn vs earlier reports of $70 bn * Google Cloud launches Gemini Agent for tasks, content and",market_reaction,Market reaction to reported revenue figures and competitor announcements.,ollama:qwen3.5:2b,strict-v2
+rss:974e96bfad4e3c150e1dc2ac,Nvidia CEO Jensen Huang Says the ‘Single Worst Outcome’ for Any Country Is Being Left Behind in AI: Don't Regulate 'Theoretical Harm',market_reaction,Stock market move without explicit material action.,ollama:qwen3.5:2b,strict-v2
+rss:95e9b76b42ef6364c2940407,EY’s ethical dilemma is costing the firm millions,non_event_discussion,EY's ethical dilemma is a reported issue without confirmed material impact on NVIDIA.,ollama:qwen3.5:2b,strict-v2
+rss:432bddc5e5c562a6b794ebe1,Google's decade-long bet on custom chips is turning into company's secret weapon in AI race,non_event_discussion,Reports about Google's chip strategy are speculation without official action.,ollama:qwen3.5:2b,strict-v2
+rss:7d93f7884ce022a4e948d973,"GeForce GTX 1630 Specs Leaked: 512 CUDA Cores, 4GB GDDR6",non_event_discussion,Specs leak without official confirmation or material impact.,ollama:qwen3.5:2b,strict-v2
+rss:125616e2c4f1f757de808e33,Nvidia ousts CEO following extramarital affairs; Whoop launches social network; United Airlines blocks AI-powered travel bookings,market_reaction,Stock market reaction to reported CEO departure and unrelated news.,ollama:qwen3.5:2b,strict-v2
+rss:3389ec5a06e02c6f8ce510ab,Confused about sell by dates? You’re not alone | CNN Business,non_event_discussion,CNN Business article discussing consumer confusion about product dates.,ollama:qwen3.5:2b,strict-v2
+rss:76c8c6e6719540140a152034,"NVIDIA GTC 2023 Keynote: AI Everywhere, All At Once",non_event_discussion,GTC keynote is a conference event without reported material action.,ollama:qwen3.5:2b,strict-v2
+rss:01024defc06784588dd871ee,Nvidia takes the gloves off with sharp words for Biden’s AI export control rules while trumpeting Trump's return,market_reaction,Stock move reported without explicit material action.,ollama:qwen3.5:2b,strict-v2
+rss:7a3b6d319bc4a742119f7371,Nvidia is abandoning China after Jensen Huang’s ouster,market_reaction,Stock market move without confirmed material action.,ollama:qwen3.5:2b,strict-v2
+rss:539848e87de8a40a47ca5c36,Shakawath Hossain reappointed as CEO of Unique Hotel and Resorts PLC,non_event_discussion,CEO appointment unrelated to NVIDIA.,ollama:qwen3.5:2b,strict-v2
+rss:f3d05c1294d584fe738a87c8,"Microsoft’s chief scientific officer, one of the world’s leading A.I. experts, doesn’t think a 6 month pause will fix A.I.—but has some ideas of how to safeguard it",market_reaction,Stock move reported without explicit material event.,ollama:qwen3.5:2b,strict-v2
+rss:f4206a4bb54ce5270e7924a3,Nvidia’s Rise Carries Stevens Past NBA Ban to $9 Billion Fortune,market_reaction,Stock price movement without explicit material event.,ollama:qwen3.5:2b,strict-v2
+rss:8e4203b1a2ff4845b4c14fd6,US official says Nvidia has begun shipping powerful H200 AI chips to China,event,US official reports concrete shipment of H200 chips to China.,ollama:qwen3.5:2b,strict-v2
+rss:59f8b1012a6628d659472cec,Prediction: Nvidia Stock Will Skyrocket After May 20,market_reaction,Stock prediction without material event.,ollama:qwen3.5:2b,strict-v2
+rss:845ae6a9f1c59af6039e5071,Exclusive: Behind Google’s TPU Ground War to Lure Nvidia’s Most Loyal Customers,non_event_discussion,Report of potential customer acquisition without official action.,ollama:qwen3.5:2b,strict-v2
+rss:d8442a0cbfb9bb5c5520cf43,"At ISC, JUPITER Shows What Exascale Science Looks Like",non_event_discussion,"Jupiter's exascale science demonstration is a research showcase, not a material action affecting NVIDIA.",ollama:qwen3.5:2b,strict-v2
+rss:e43e4d0bab57856da7619440,"Meta, Amazon, and Goolge Lead a $700 Billion Capex Wave: What Stocks Win Beyond NVIDIA?",market_reaction,Stocks reacting to capex wave without explicit material action.,ollama:qwen3.5:2b,strict-v2
+rss:f3b3c1997fe7cb8e62205303,Supermicro launches new GPU systems based on Nvidia reference architecture,minor,Supermicro uses NVIDIA reference architecture without reported material action.,ollama:qwen3.5:2b,strict-v2
+rss:ac63fb248c2e376445d6ff91,Mercedes-Benz Taking Vehicle Product Lifecycle Digital With NVIDIA AI and Omniverse,minor,NVIDIA partnership with Mercedes for digital lifecycle tools.,ollama:qwen3.5:2b,strict-v2
+rss:cdcfe5f44829aa294cbda925,Nvidia responds to report claiming China's DeepSeek that wiped billions from US stock market in January 2,market_reaction,Stock move reported without explicit material action.,ollama:qwen3.5:2b,strict-v2
+rss:dfc8276679e5a136a10d9f49,"Nilgiri Biosphere Reserve, Tamil Nadu/Kerala - ​Top 6 places in India to spot the elusive black panther​",irrelevant,Topic is wildlife conservation unrelated to NVIDIA.,ollama:qwen3.5:2b,strict-v2
+rss:979a63ba723b8c2b821a2182,"Nvidia's mainstream GPUs might increase in price worldwide, as the demand in China outstrips supply",market_reaction,Market reaction due to potential price increase from China demand.,ollama:qwen3.5:2b,strict-v2
+rss:30820c96dd676ca00bf62900,AI Just Helped Nvidia Crush Q2 Earnings Expectations -- and the Chip Giant's Massive Artificial Intelligence Transformation Is Just Heating Up,market_reaction,Stock move reported without explicit new material event.,ollama:qwen3.5:2b,strict-v2
+rss:3bbd4997ec5ef7a1c03de072,Nvidia CEO Jensen Huang Not Taking OpenAI's 'Jalapeño' Chip Personally: 'Lots of Projects Get Started. Lots of Projects Get Canceled',non_event_discussion,Reported speculation about project status without official action.,ollama:qwen3.5:2b,strict-v2
+rss:5d792d04a0ed457d884ecf5c,China’s AI Chip Deficit: Why Huawei Can’t Catch Nvidia and U.S. Export Controls Should Remain,market_reaction,Report of export controls without official action.,ollama:qwen3.5:2b,strict-v2
+rss:4460f54efc46def008d09fc4,Nvidia and other big chipmaker stocks are tanking as AI competition from Google heats up,market_reaction,Stocks tanked due to heated AI competition without new material action.,ollama:qwen3.5:2b,strict-v2
+rss:12506b38bef8bd0fe032b0bb,The Top 10 Richest People In The World | October 2025,irrelevant,Topic is unrelated to NVIDIA earnings or business.,ollama:qwen3.5:2b,strict-v2
+rss:b3b6f8a6b0d94a167c314f56,On GPS: Nvidia CEO on the US-China AI race,non_event_discussion,CEO interview about geopolitical competition without material action.,ollama:qwen3.5:2b,strict-v2
+rss:e57d3961cbe8fe1ae8832f74,Machine learning the hard way: IBM Watson's fatal misdiagnosis,non_event_discussion,Reports on AI failures are speculation without official action.,ollama:qwen3.5:2b,strict-v2
+rss:a84aa12fd983a2ec047b87de,“Mellanox makes Nvidia world’s biggest communications co”,minor,NVIDIA's earnings are not reported; this is a partnership announcement.,ollama:qwen3.5:2b,strict-v2
+rss:1307d542eaff2960304a87ba,NVIDIA Spends Nearly $1 Million On CEO’s Security For 756% Increase In 2023,market_reaction,Stock market move without explicit new material action.,ollama:qwen3.5:2b,strict-v2
+rss:e956163c24d13d9222ce2c01,GTC 2026: The Christmas where you already knew the presents (but stayed for the merch),non_event_discussion,GTC conference announcement without material NVIDIA action or financial impact.,ollama:qwen3.5:2b,strict-v2
+rss:6276b0ce4d5d2701fae9076b,"Google TV's new update adds dedicated destinations for Movies, Shows, Family and Español",irrelevant,Google TV is unrelated to NVIDIA.,ollama:qwen3.5:2b,strict-v2
+rss:11bd64cf43a9657ddb3687de,"Startups find Amazon's AI chips 'less competitive' than Nvidia GPUs, internal document shows",market_reaction,Stock market reaction to startup sentiment regarding NVIDIA.,ollama:qwen3.5:2b,strict-v2
+rss:0f721db76fe240aba2354b05,America is easing chip-export controls at exactly the wrong time,market_reaction,Reported regulatory easing without explicit material impact on NVIDIA.,ollama:qwen3.5:2b,strict-v2
+rss:b57569d99b2f7e4e71b10da8,NVIDIA CEO Jensen Huang Visits China,non_event_discussion,CEO visit reported without official action or material impact.,ollama:qwen3.5:2b,strict-v2
+rss:94a61822b0b5b55e1b3f5790,Foxconn To Supply And Use Nvidia ECUs In Its Electric Vehicles,minor,Foxconn supplying EVs is a minor partnership without reported material impact.,ollama:qwen3.5:2b,strict-v2
+rss:9cb3eebf1b5e68fa195aee7a,NexGen Nears Deals to Sell Uranium to US Utilities Despite Trade Tensions,irrelevant,NexGen uranium deal unrelated to NVIDIA.,ollama:qwen3.5:2b,strict-v2
+rss:a4d9f55f8ff4ddb70af48f0d,Nvidia reportedly faces a U.S. DOJ antitrust probe after complaints from rivals,market_reaction,Reported complaint without confirmed action.,ollama:qwen3.5:2b,strict-v2
+rss:315dadfcfe2f23595dda8d6b,Nvidia says AI chip sales strong despite DeepSeek fears,market_reaction,Stock move reported without explicit material event.,ollama:qwen3.5:2b,strict-v2
+rss:119b669a17cc89dec771dc22,Two massive trades just happened in Micron and Nvidia. What they could mean for chips,market_reaction,Stocks move without explicit material action.,ollama:qwen3.5:2b,strict-v2
+rss:9e450f5573004bf344c0f746,Michael Burry Just Sent a Warning to Artificial Intelligence (AI) Stocks. Should Nvidia Investors Be Worried?,market_reaction,Stock market move without explicit material event.,ollama:qwen3.5:2b,strict-v2
+rss:1951ccd8166b77e64b6b48ab,US and China 'have more in common than we have differences' over Iran: Scott Bessent,non_event_discussion,Reported diplomatic statement with no material action or impact on NVIDIA.,ollama:qwen3.5:2b,strict-v2
+rss:3a485c93f6df86abb32ad505,Nvidia said a new product every year was the key to winning the Gen AI race. Now it's faltering at the first hurdle.,non_event_discussion,"Statement about product strategy and performance, not reported material action.",ollama:qwen3.5:2b,strict-v2
+rss:1580e4c24dc6cb4af9633dd6,NN Shares Soar After Winning New NVIDIA AI Data Centre Contracts (NNBR),market_reaction,Stock surge due to new contracts without explicit material action.,ollama:qwen3.5:2b,strict-v2
+rss:b879beed74a16011a2dc2675,"Markets brace for Nvidia results and PCE data as oil slides on Hormuz hopes: Dow Jones, S&P, Nasdaq, Wall Street Futures",market_reaction,Stocks reacting to reported economic data without new material NVIDIA action.,ollama:qwen3.5:2b,strict-v2
+rss:154fdac0de0dcd082482e2cb,TSMC to Charge up to 30% More for Chips Made in the U.S.,minor,TSMC chip manufacturing expansion is a routine development with limited financial impact.,ollama:qwen3.5:2b,strict-v2
+rss:d1d6c9ce35bb7d69767ff9b3,Scaling AI Factories with Co-Packaged Optics for Better Power Efficiency | NVIDIA Technical Blog,non_event_discussion,Technical blog post about product efficiency without reported material action.,ollama:qwen3.5:2b,strict-v2
+rss:4a6c4e79454fdcbbe953829e,"Nvidia Is Down Over 10% From Its Record High. Is This the Ultimate ""Buy the Dip"" Moment of 2026?",market_reaction,Stock price movement without new material event.,ollama:qwen3.5:2b,strict-v2
+rss:7e6ffb02f4c812c7fac921c4,The Stock Market Has Problems Even Anthropic Can’t Solve,market_reaction,Stock market issues reported without specific NVIDIA material action.,ollama:qwen3.5:2b,strict-v2
+rss:25fd557b084c2869e533aaa4,Nvidia halves Asia buyer list in China chip crackdown,market_reaction,Stock market reaction to reported regional buyer list reduction.,ollama:qwen3.5:2b,strict-v2
+rss:b0af30e2bb824ee1b50b7fa5,Trump says FBI probing Nvidia CEO Huang as China controversy deepens,market_reaction,Reported investigation without confirmed material action.,ollama:qwen3.5:2b,strict-v2
+rss:4de3f40df07a2c8508058487,Leaked Nvidia CEO Memo Assures No Layoffs After Disappointing Q2,market_reaction,Stock move reported without explicit material action.,ollama:qwen3.5:2b,strict-v2
+rss:b3a3cda651622f8ab5b846fc,What Nvidia CEO Jensen Huang told RIL chairman Mukesh Ambani about his first meeting with PM Narendra Mod,non_event_discussion,Report of a private meeting without official action or material impact.,ollama:qwen3.5:2b,strict-v2
+rss:b849d0d7cbdf9f7780cc80a5,Nvidia Stock Drops on Report of Snag With Blackwell Chip Servers,market_reaction,Stock drop reported without explicit material action.,ollama:qwen3.5:2b,strict-v2
+rss:0c8151a55f4d8d32d6eae304,"China close to shipping 5 nm chips, despite Western curbs",market_reaction,Report of potential chip shipment without confirmed action.,ollama:qwen3.5:2b,strict-v2
+rss:c0bc313b07e7fefb0b6931c0,Sometimes You Don’t Want A GPU: Groq Cofounder Explains Whirlwind Deal With Nvidia,market_reaction,Stock move reported without explicit material causal event.,ollama:qwen3.5:2b,strict-v2
+rss:19fa0b13234ffd3f0ab07942,"Nvidia lays out RTX Spark roadmap for laptops and desktop PCs at Computex 2026 — three generations outlined, Rubin with LPDDR6 memory, followed by Rosa Feynman",minor,NVIDIA announces product roadmap details at Computex.,ollama:qwen3.5:2b,strict-v2
+rss:8360925b5feb50013c3e7a04,Cerebras Files for IPO Again. Its AI Chip Has Big Backers—and Big Risks.,non_event_discussion,Rumor about potential IPO without official announcement.,ollama:qwen3.5:2b,strict-v2
+rss:cc6f51b366c06fddad96471d,Market Chatter: Nvidia Former CEO Jensen Huang May Testify Before US Senate,market_reaction,Report of potential testimony without confirmed action.,ollama:qwen3.5:2b,strict-v2
+rss:b549ece7fe309bc124382aa0,Inside Amazon’s Struggle to Crack Nvidia’s AI-Chip Dominance,non_event_discussion,Speculation on Amazon's struggle without official action.,ollama:qwen3.5:2b,strict-v2
+rss:af38ed0f656499628c15ff57,Nvidia's Rubin Chip Arrives in Late 2026. Is Now the Time to Buy This Artificial Intelligence (AI) Stock?,non_event_discussion,Speculation about future chip release without confirmed action.,ollama:qwen3.5:2b,strict-v2
+rss:a2ada91680715d4b672b7f4d,Why China Has Banned Domestic Firms from Buying Nvidia’s AI Chips,market_reaction,Report of a new export ban affecting AI chip supply.,ollama:qwen3.5:2b,strict-v2
+rss:6351e71bb86839b3352a2645,"NVIDIA Options Spot-On: On July 14th, 3.15 Million Contracts Were Traded, With 14.38 Million Open Interest",market_reaction,Stock market move reported without explicit material event.,ollama:qwen3.5:2b,strict-v2
+rss:523b3bed25aa36fa0adfbcd2,Nvidia Blackwell server cabinets could cost somewhere around $2 to $3 million each,market_reaction,Stock price likely reacted to new pricing estimates for Blackwell servers.,ollama:qwen3.5:2b,strict-v2

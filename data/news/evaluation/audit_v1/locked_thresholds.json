@@ -1,0 +1,10 @@
+{
+  "original_labels": {
+    "event_threshold": 1.0,
+    "binary_threshold": 0.15
+  },
+  "audited_labels": {
+    "event_threshold": 1.0,
+    "binary_threshold": 0.2
+  }
+}
